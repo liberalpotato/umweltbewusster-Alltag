@@ -10,6 +10,7 @@ preis: "150,00 € im Ortlieb-Shop (November 2026)"
 shop:
   name: ortlieb.com
   url: https://de.ortlieb.com/en/products/commuter-daypack
+punkte: 6
 kriterien:
   kreislauf:
     status: fehlt
@@ -36,8 +37,8 @@ kriterien:
     status: fehlt
     text: "150 €. Rucksäcke kosten bei großen Modeketten meist rund 40 € (Stand November 2026). Das ist fast viermal so viel. Dafür wasserdicht und in Deutschland gefertigt."
   aussehen:
-    status: offen
-    text: "Wie er aussieht und sich trägt, trage ich noch ein."
+    status: teilweise
+    text: "Funktional, mit Rolltop. Die Urban-Variante wirkt textiler und alltagstauglicher. Einschätzung nach Fotos, ich habe ihn nicht selbst getragen."
 pluspunkte:
   - "Komplett in Deutschland gefertigt, Ökostrom"
   - "5 Jahre Garantie"

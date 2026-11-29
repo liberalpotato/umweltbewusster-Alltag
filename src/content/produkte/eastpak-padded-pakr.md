@@ -10,6 +10,7 @@ preis: "27,50 € statt 55,00 € im Eastpak-Shop (November 2026)"
 shop:
   name: eastpak.com
   url: https://eu.eastpak.com/en-de/products/padded-pak-r-ek0006202w2
+punkte: 2
 kriterien:
   kreislauf:
     status: fehlt
@@ -36,8 +37,8 @@ kriterien:
     status: gut
     text: "UVP 55 €, im Angebot 27,50 €. Rucksäcke kosten bei großen Modeketten meist rund 40 € (Stand November 2026). Damit liegt er im Rahmen."
   aussehen:
-    status: offen
-    text: "Wie er aussieht und sich trägt, trage ich noch ein."
+    status: teilweise
+    text: "Einfacher Schulrucksack-Look. Einschätzung nach Fotos, ich habe ihn nicht selbst getragen."
 pluspunkte:
   - "30 Jahre Garantie auf Herstellungsfehler"
   - "Günstig"

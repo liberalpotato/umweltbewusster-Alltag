@@ -10,6 +10,7 @@ preis: "79,96 € statt 99,95 € bei Bergfreunde, Re-Kånken 87,96 € statt 10
 shop:
   name: bergfreunde.de
   url: https://www.bergfreunde.de/fjaellraeven-kaanken-daypack/
+punkte: 3
 kriterien:
   kreislauf:
     status: fehlt
@@ -36,8 +37,8 @@ kriterien:
     status: teilweise
     text: "UVP 99,95 €, im Angebot 79,96 €. Rucksäcke kosten bei großen Modeketten meist rund 40 € (Stand November 2026). Im Angebot ist das genau das Doppelte."
   aussehen:
-    status: offen
-    text: "Wie er aussieht und sich trägt, trage ich noch ein."
+    status: gut
+    text: "Bekannter Klassiker, sieht gut aus, ist aber sehr schmal geschnitten und wenig gepolstert. Einschätzung nach Fotos, ich habe ihn nicht selbst getragen."
 pluspunkte:
   - "Leicht und robust"
   - "Variante aus recyceltem Polyester"

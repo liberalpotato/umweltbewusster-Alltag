@@ -10,6 +10,7 @@ preis: "79,00 € bei Kauri Store (November 2026), bei Airpaq selbst gerade ausv
 shop:
   name: kauristore.com
   url: https://kauristore.com/products/moon-bag-black
+punkte: 8
 kriterien:
   kreislauf:
     status: teilweise
@@ -21,8 +22,8 @@ kriterien:
     status: gut
     text: "Airpaq nennt die Näherei (Cottontex, Timișoara), die Färberei (Intercolor) und den Reißverschluss-Lieferanten (YKK), sagt, welche Teile upgecycelt und welche zugekauft sind, und dass alle Lieferanten 20 bis 150 km auseinanderliegen. Die Zertifikate der Näherei (ISO 14001, GRS) gelten laut Airpaq für den Betrieb, nicht für das Produkt."
   haltbarkeit:
-    status: teilweise
-    text: "Airbag-Stoff und Sicherheitsgurt sind für hohe Belastung gebaut. Laut Airpaq hält die Tasche Regen und Spritzwasser ab. Wie lange sie bei mir hält, trage ich noch ein."
+    status: gut
+    text: "Ich nutze meinen Moonbaq seit einem Jahr und bin sehr zufrieden. Airbag-Stoff und Sicherheitsgurt sind für hohe Belastung gebaut, laut Airpaq hält die Tasche Regen und Spritzwasser ab."
   klima:
     status: fehlt
     text: "Airpaq nennt keine CO₂-Zahlen und gleicht nichts aus. Laut Airpaq spart die regionale Lieferkette CO₂, die Fertigung nutzt Solarstrom, und die Färberei braucht rund 5 Liter Wasser je 50 kg Stoff statt üblicher 300 bis 400 Liter (Herstellerangaben)."
@@ -36,9 +37,10 @@ kriterien:
     status: fehlt
     text: "79 €. Einfache Taschen kosten bei großen Modeketten ab rund 30 € (Stand November 2026). Das ist mehr als das Doppelte."
   aussehen:
-    status: offen
-    text: "Wie sie aussieht und sich trägt, trage ich noch ein."
+    status: gut
+    text: "Ich trage meinen Moonbaq seit einem Jahr und bin sehr zufrieden. Er sieht modern aus, und man sieht ihm die Airbags nicht an."
 pluspunkte:
+  - "Bei mir nach einem Jahr noch top"
   - "Upcycling aus Airbags und Sicherheitsgurten"
   - "Sehr offene Lieferkette, alles in Europa"
   - "Rücknahme gegen Gutschein"
@@ -47,6 +49,13 @@ minuspunkte:
   - "Keine CO₂-Zahlen"
   - "Wert des Gutscheins und Weg der Materialien unklar"
   - "Bei Airpaq selbst gerade ausverkauft"
+bilder:
+  - src: /produkte/airpaq-moonbaq-1.webp
+    alt: "Airpaq Moonbaq in Schwarz von vorn, Halbmondform mit Gurt aus Sicherheitsgurt"
+  - src: /produkte/airpaq-moonbaq-2.webp
+    alt: "Airpaq Moonbaq von oben mit Reißverschluss und Airpaq-Etikett"
+  - src: /produkte/airpaq-moonbaq-3.webp
+    alt: "Airpaq Moonbaq von der Seite"
 entwurf: true
 stand: 2026-11-29
 quellen:

@@ -10,6 +10,7 @@ preis: "295,00 € bei Manufactum, CHF 295 bei QWSTION (November 2026)"
 shop:
   name: manufactum.com
   url: https://www.manufactum.com/backpack-daypack-bananatex-a214100/
+punkte: 6
 kriterien:
   kreislauf:
     status: teilweise
@@ -36,8 +37,21 @@ kriterien:
     status: fehlt
     text: "295 €. Rucksäcke kosten bei großen Modeketten meist rund 40 € (Stand November 2026). Das ist mehr als siebenmal so viel."
   aussehen:
-    status: offen
-    text: "Wie er aussieht und sich trägt, trage ich noch ein."
+    status: gut
+    text: "Sehr schlicht und modern, wirkt hochwertig. Einschätzung nach Fotos, ich habe ihn nicht selbst getragen."
+leder:
+  chromfrei:
+    status: gut
+    text: "Laut QWSTION pflanzlich gegerbt (Herstellerangabe), in China."
+  beschichtung:
+    status: gut
+    text: "Laut QWSTION gewachst, eine Kunststoffbeschichtung wird nicht genannt."
+  abbautest:
+    status: fehlt
+    text: "Einen Test, dass sich das Leder abbaut, nennt QWSTION nicht."
+  ruecknahme:
+    status: fehlt
+    text: "QWSTION nimmt nichts zurück, man soll sich per Mail melden."
 pluspunkte:
   - "Hauptstoff aus Bananenpflanze, Cradle to Cradle Gold"
   - "Sehr offene Angaben zur Herkunft jedes Teils"
@@ -46,7 +60,7 @@ pluspunkte:
 minuspunkte:
   - "Reißverschluss, Schaum und Metall nicht abbaubar"
   - "Keine Rücknahme"
-  - "Enthält Leder (Leder-Check offen)"
+  - "Kleine Lederteile erfüllen nur 2 von 4 Leder-Bedingungen"
   - "Keine CO₂-Zahlen, sehr teuer"
 entwurf: true
 stand: 2026-11-29

@@ -33,7 +33,7 @@ const kriterien = kriterienFuer(d.bereich, d.unterkategorie).flatMap((k) => {
   const kr = d.kriterien[k.key];
   return kr ? [{ ...k, ...kr }] : [];
 });
-const leder = d.leder ? lederKriterien.map((k) => ({ ...k, ...d.leder![k.key] })) : [];
+const leder = d.leder ? lederKriterien.flatMap((k) => (d.leder![k.key] ? [{ ...k, ...d.leder![k.key]! }] : [])) : [];
 const lederErfuellt = leder.filter((k) => k.status === 'gut').length;
 const erfahrungen = await sichtbareErfahrungen(eintrag.id);
 const teilenLink = `/erfahrung-teilen/?${new URLSearchParams({ produkt: d.name, marke: d.marke, bereich: d.bereich, seite: eintrag.id })}`;
@@ -65,6 +65,15 @@ const woerter: Record<Status, string> = { gut: 'erfüllt', teilweise: 'teilweise
 
   <article class:list={['produkt-seite', `farbe-${farbe}`]}>
     {d.tipp && <p class="tipp"><strong>Tipp:</strong> {d.tipp}</p>}
+
+    {d.bilder.length > 0 && (
+      <figure class="produkt-fotos">
+        <ul class="erfahrung-bilder">
+          {d.bilder.map((b) => <li><img src={b.src} alt={b.alt} loading="lazy" /></li>)}
+        </ul>
+        <figcaption>Meine eigenen Fotos.</figcaption>
+      </figure>
+    )}
 
     <div class="abschnitt-kopf abschnitt-kopf-oben">
       <h2>Auf einen Blick</h2>
@@ -108,7 +117,7 @@ const woerter: Record<Status, string> = { gut: 'erfüllt', teilweise: 'teilweise
       <section class="leder-check" aria-labelledby="leder-check">
         <div class="abschnitt-kopf">
           <h2 id="leder-check">Leder-Check</h2>
-          <p>Leder ist für mich nur in Ordnung, wenn alle fünf Bedingungen erfüllt sind. Hier: {lederErfuellt} von 5.</p>
+          <p>Leder ist für mich nur in Ordnung, wenn alle {leder.length === 5 ? 'fünf' : leder.length} Bedingungen erfüllt sind. Hier: {lederErfuellt} von {leder.length}.</p>
         </div>
         <ol class="kriterien">
           {leder.map((k) => (

@@ -10,6 +10,7 @@ preis: "160,00 € bei Kauri Store (November 2026)"
 shop:
   name: kauristore.com
   url: https://kauristore.com/products/jamie-multicolor-crossbody-bag-3
+punkte: 5
 kriterien:
   kreislauf:
     status: fehlt
@@ -36,8 +37,8 @@ kriterien:
     status: fehlt
     text: "160 €. Einfache Taschen kosten bei großen Modeketten ab rund 30 € (Stand November 2026). Das ist mehr als fünfmal so viel."
   aussehen:
-    status: offen
-    text: "Wie sie aussieht und sich trägt, trage ich noch ein."
+    status: gut
+    text: "Jede Tasche ist ein Unikat mit eigenem Muster. Einschätzung nach Fotos, ich habe sie nicht selbst getragen."
 pluspunkte:
   - "Upcycling aus LKW-Plane, Sicherheitsgurt und Fahrradschlauch"
   - "Kostenlose Ersatzteile, Reparatur in FREITAG-Läden"

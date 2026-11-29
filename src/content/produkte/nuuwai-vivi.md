@@ -10,6 +10,7 @@ preis: "289,00 €, im Angebot 115,60 € bei Shop Like You Give a Damn über Pr
 shop:
   name: projectcece.com
   url: https://www.projectcece.com/catalog/product/8129152/handbag-vivi-soft-taupe/
+punkte: 3
 kriterien:
   kreislauf:
     status: fehlt
@@ -36,8 +37,8 @@ kriterien:
     status: fehlt
     text: "UVP 289 €, im Angebot 115,60 €. Einfache Taschen kosten bei großen Modeketten ab rund 30 € (Stand November 2026). Auch im Angebot fast viermal so viel."
   aussehen:
-    status: offen
-    text: "Wie sie aussieht und sich trägt, trage ich noch ein."
+    status: gut
+    text: "Elegante, moderne Handtasche. Einschätzung nach Fotos, ich habe sie nicht selbst getragen."
 pluspunkte:
   - "Vegan, in Spanien gefertigt"
   - "Futter aus recycelten PET-Flaschen"

@@ -10,6 +10,7 @@ preis: "335,00 € bei Cultizm (November 2026)"
 shop:
   name: cultizm.com
   url: https://cultizm.com/products/freitag-monopa6-backpack-black
+punkte: 8
 kriterien:
   kreislauf:
     status: gut
@@ -36,8 +37,8 @@ kriterien:
     status: fehlt
     text: "335 €. Rucksäcke kosten bei großen Modeketten meist rund 40 € (Stand November 2026). Der Mono[PA6] ist mehr als achtmal so teuer."
   aussehen:
-    status: offen
-    text: "Wie er aussieht und sich trägt, trage ich noch ein."
+    status: gut
+    text: "Schlichter, moderner Rolltop-Rucksack. Einschätzung nach Fotos, ich habe ihn nicht selbst getragen."
 pluspunkte:
   - "Alle 17 Teile aus demselben Kunststoff, nichts muss getrennt werden"
   - "Rücknahme in allen FREITAG-Läden, Recycling zu neuem Granulat"

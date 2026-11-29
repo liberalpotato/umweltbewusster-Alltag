@@ -10,6 +10,7 @@ preis: "86,36 € statt 119,95 € bei Bergfreunde (November 2026)"
 shop:
   name: bergfreunde.de
   url: https://www.bergfreunde.de/vaude-mineo-backpack-23-daypack/
+punkte: 6
 kriterien:
   kreislauf:
     status: fehlt
@@ -36,8 +37,8 @@ kriterien:
     status: teilweise
     text: "UVP 119,95 €, im Angebot 86,36 €. Rucksäcke kosten bei großen Modeketten meist rund 40 € (Stand November 2026). Im Angebot ist das etwas mehr als das Doppelte."
   aussehen:
-    status: offen
-    text: "Wie er aussieht und sich trägt, trage ich noch ein."
+    status: teilweise
+    text: "Eher sportlich-funktional als modisch. Einschätzung nach Fotos, ich habe ihn nicht selbst getragen."
 pluspunkte:
   - "Grüner Knopf und bluesign"
   - "Sehr gute Reparatur, auch in Globetrotter-Filialen"

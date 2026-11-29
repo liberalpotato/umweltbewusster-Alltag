@@ -10,6 +10,7 @@ preis: "239,00 € bei Zara (November 2026)"
 shop:
   name: zara.com
   url: https://www.zara.com/at/de/handtasche-aus-leder-p13328720.html
+punkte: 2
 kriterien:
   kreislauf:
     status: fehlt
@@ -36,14 +37,27 @@ kriterien:
     status: fehlt
     text: "239 €. Einfache Taschen kosten bei großen Modeketten ab rund 30 € (Stand November 2026). Für eine Ledertasche einer großen Modekette ist das viel."
   aussehen:
-    status: offen
-    text: "Wie sie aussieht und sich trägt, trage ich noch ein."
+    status: gut
+    text: "Große, moderne Ledertasche. Einschätzung nach Fotos, ich habe sie nicht selbst getragen."
+leder:
+  chromfrei:
+    status: fehlt
+    text: "Zara sagt nicht, wie das Leder gegerbt wurde."
+  beschichtung:
+    status: fehlt
+    text: "Zara sagt nicht, ob das Leder beschichtet ist."
+  abbautest:
+    status: fehlt
+    text: "Einen Abbautest gibt es nicht."
+  ruecknahme:
+    status: fehlt
+    text: "Eine Rücknahme zum Recycling gibt es nicht, nur Spenden über Zara Pre-Owned."
 pluspunkte:
   - "Echtes Leder statt Kunststoff"
   - "Zara Pre-Owned für Weiterverkauf und Reparatur"
 minuspunkte:
   - "Keine Angaben zu Gerbung und Herkunft"
-  - "Leder-Bedingungen nicht belegt"
+  - "Keine der 4 Leder-Bedingungen belegt"
   - "Keine CO₂-Zahlen"
 entwurf: true
 stand: 2026-11-29

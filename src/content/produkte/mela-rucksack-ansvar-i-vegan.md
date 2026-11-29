@@ -10,6 +10,7 @@ preis: "99,90 € bei MELA (November 2026)"
 shop:
   name: melawear.de
   url: https://melawear.de/en/products/rucksack-ansvar-i-vegan
+punkte: 5
 kriterien:
   kreislauf:
     status: teilweise
@@ -36,8 +37,8 @@ kriterien:
     status: fehlt
     text: "99,90 €. Rucksäcke kosten bei großen Modeketten meist rund 40 € (Stand November 2026). Das ist etwa zweieinhalbmal so viel."
   aussehen:
-    status: offen
-    text: "Wie er aussieht und sich trägt, trage ich noch ein."
+    status: teilweise
+    text: "Klassischer Canvas-Rolltop, eher schlicht als modern. Einschätzung nach Fotos, ich habe ihn nicht selbst getragen."
 pluspunkte:
   - "100 % Bio-Baumwolle, für einen biologischen Kreislauf geeignet"
   - "GOTS, Fairtrade und Grüner Knopf"

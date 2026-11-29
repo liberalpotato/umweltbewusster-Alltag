@@ -10,6 +10,7 @@ preis: "29,95 € bei Zara (November 2026)"
 shop:
   name: zara.com
   url: https://www.zara.com/at/de/umhangetasche-strukturmuster-p13516820.html
+punkte: 1
 kriterien:
   kreislauf:
     status: fehlt
@@ -36,8 +37,8 @@ kriterien:
     status: gut
     text: "29,95 €. Das ist der Preis, mit dem ich die anderen Taschen vergleiche."
   aussehen:
-    status: offen
-    text: "Wie sie aussieht und sich trägt, trage ich noch ein."
+    status: teilweise
+    text: "Sieht neu modern aus. Kunstleder wirkt aber schnell abgenutzt (Einschätzung, nicht selbst getestet)."
 pluspunkte:
   - "Günstig"
 minuspunkte:

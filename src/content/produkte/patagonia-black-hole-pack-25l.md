@@ -10,6 +10,7 @@ preis: "149,95 € bei Sport Conrad (November 2026)"
 shop:
   name: sport-conrad.com
   url: https://www.sport-conrad.com/en/products/patagonia-black-hole-pack-25-l-backpack
+punkte: 7
 kriterien:
   kreislauf:
     status: teilweise
@@ -36,8 +37,8 @@ kriterien:
     status: fehlt
     text: "149,95 €. Rucksäcke kosten bei großen Modeketten meist rund 40 € (Stand November 2026). Das ist fast viermal so viel. Gebraucht bei Worn Wear günstiger."
   aussehen:
-    status: offen
-    text: "Wie er aussieht und sich trägt, trage ich noch ein."
+    status: gut
+    text: "Modern und sportlich, bekannter Look. Einschätzung nach Fotos, ich habe ihn nicht selbst getragen."
 pluspunkte:
   - "Außenstoff und Futter 100 % recycelt"
   - "Reparatur zurzeit kostenlos, auch für Ware aus zweiter Hand"
