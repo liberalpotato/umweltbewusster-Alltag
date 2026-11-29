@@ -23,7 +23,7 @@ kriterien:
     text: "Airpaq nennt die Näherei (Cottontex, Timișoara), die Färberei (Intercolor) und den Reißverschluss-Lieferanten (YKK) und sagt, welche Teile upgecycelt und welche zugekauft sind. Die Zertifikate (ISO 14001, SA 8000, Global Recycled Standard) gelten für die Näherei, nicht für das Produkt."
   haltbarkeit:
     status: teilweise
-    text: "Airbag-Stoff und Sicherheitsgurte sind für hohe Belastung gebaut. Laut Airpaq hält der Stoff eine Wassersäule von über 1.150 mm aus. Laut Airpaq gibt es 2 Jahre Garantie. Meinen Moonbaq aus demselben Stoff nutze ich seit einem Jahr ohne Probleme, den Rucksack selbst habe ich nicht getestet."
+    text: "Airbag-Stoff und Sicherheitsgurte sind für hohe Belastung gebaut. Laut Airpaq hält der Stoff eine Wassersäule von über 1.150 mm aus. Laut Airpaq gibt es 2 Jahre Garantie. Ich habe selbst einen Airpaq Rolltop (Foto oben), meinen Moonbaq aus demselben Stoff nutze ich seit einem Jahr ohne Probleme."
   klima:
     status: fehlt
     text: "Airpaq nennt keine CO₂-Zahlen und gleicht nichts aus. Laut Airpaq braucht die Färberei nur rund 5 Liter Frischwasser je 50 kg Stoff statt üblicher 300 bis 400 Liter (Herstellerangabe)."
@@ -38,7 +38,7 @@ kriterien:
     text: "159 €. Rucksäcke kosten bei großen Modeketten rund 40 € (Stand November 2026). Das ist fast das Vierfache."
   aussehen:
     status: gut
-    text: "Modern und sportlich, man sieht ihm die Airbags kaum an. Einschätzung nach Fotos und meinem Moonbaq, den Rucksack selbst habe ich nicht getragen."
+    text: "Modern und schlicht, der knittrige Airbag-Stoff und das Gurtschloss aus dem Auto machen ihn unverwechselbar. Das Foto oben zeigt meinen eigenen Rolltop."
 pluspunkte:
   - "Upcycling aus Airbags und Sicherheitsgurten"
   - "Rücknahme gegen 50-€-Gutschein"
@@ -48,6 +48,8 @@ minuspunkte:
   - "Teuer"
   - "Keine CO₂-Zahlen"
   - "Reparaturkosten nach der Garantie unklar"
+foto: /produkte/airpaq-rolltop.webp
+fotoAlt: "Airpaq Rolltop in Dunkelblau mit Sicherheitsgurt und rotem Gurtschloss als Verschluss"
 entwurf: true
 stand: 2026-11-29
 quellen:
