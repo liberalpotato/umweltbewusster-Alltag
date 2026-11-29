@@ -54,7 +54,8 @@ const produkte = defineCollection({
     kurz: z.string(),
     material: z.string(),
     preis: z.string(),
-    shop: z.object({ name: z.string(), url: z.string().url() }),
+    /** Optional: fehlt z. B. bei älteren Modellen, die Florian bewusst zum Vergleich zeigt (Florian, 2026-11-29). */
+    shop: z.object({ name: z.string(), url: z.string().url() }).optional(),
     /** Punktzahl 0–10, vergibt ausschließlich Florian. Leer = „Bewertung folgt“. */
     punkte: z.number().min(0).max(10).optional(),
     /** Kurzer Tipp von Florian, erscheint auf der Produktseite unter dem Shop-Knopf. */

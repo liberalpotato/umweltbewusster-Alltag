@@ -46,10 +46,14 @@ const woerter: Record<Status, string> = { gut: 'erfüllt', teilweise: 'teilweise
       <div><dt>Preis</dt><dd>{d.preis}</dd></div>
       <div><dt>Stand</dt><dd>{datum(d.stand)}</dd></div>
     </dl>
-    <div class="knopf-reihe">
-      <a class="knopf knopf-hell" href={d.shop.url} rel="noopener" target="_blank">Bei {d.shop.name} ansehen <Icon name="extern" size={18} /></a>
-    </div>
-    <p class="kein-affiliate">Kein Affiliate-Link: Ich verdiene nichts an diesem Link.</p>
+    {d.shop && (
+      <>
+        <div class="knopf-reihe">
+          <a class="knopf knopf-hell" href={d.shop.url} rel="noopener" target="_blank">Bei {d.shop.name} ansehen <Icon name="extern" size={18} /></a>
+        </div>
+        <p class="kein-affiliate">Kein Affiliate-Link: Ich verdiene nichts an diesem Link.</p>
+      </>
+    )}
     <div slot="rechts" class="bewertung-box">
       <p class="bewertung-titel">Meine Bewertung</p>
       <Punkte punkte={d.punkte} gross />

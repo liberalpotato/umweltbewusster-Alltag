@@ -37,7 +37,19 @@ export const alltagsBereiche: AlltagsBereich[] = [
       { slug: 't-shirts', name: 'T-Shirts' },
       { slug: 'pullover-hoodies', name: 'Pullover & Hoodies' },
       { slug: 'hosen-jeans', name: 'Hosen & Jeans' },
-      { slug: 'jacken', name: 'Jacken' },
+      {
+        slug: 'jacken',
+        name: 'Jacken',
+        wunsch: {
+          text: 'Eine Jacke soll lange halten und am Ende in einen echten Kreislauf gehen, biologisch oder technisch. Der Hersteller erklärt offen, wie dieser Kreislauf funktioniert.',
+          schritte: [
+            'Die Jacke ist so gebaut, dass sie viele Jahre hält.',
+            'Technischer Kreislauf: Die Jacke bleibt Eigentum des Herstellers. Nur so ist sicher, dass sie am Ende wirklich zu neuem Material wird.',
+            'Biologischer Kreislauf: Der Hersteller sagt genau, wie die Jacke zurück in die Natur kommt.',
+            'In beiden Fällen zeigt der Hersteller transparent, was mit der Jacke passiert.',
+          ],
+        },
+      },
       {
         slug: 'schuhe',
         name: 'Schuhe',
@@ -147,7 +159,7 @@ export const kriterienKleidung = [
   { key: 'reparatur', name: 'Reparatur', frage: 'Nur bei Hosen, Jacken, Taschen und Schuhen: Wie einfach und transparent lässt sich das Produkt reparieren?' },
   { key: 'transparenz', name: 'Transparenz', frage: 'Erfährt man, wie das Produkt hergestellt wurde und was später damit passiert?' },
   { key: 'haltbarkeit', name: 'Haltbarkeit', frage: 'Hält das Produkt lange, mindestens ein Jahr in gutem Zustand?' },
-  { key: 'klima', name: 'Klimabilanz', frage: 'Werden Emissionen gesenkt und der Rest nachvollziehbar und wirksam ausgeglichen?' },
+  { key: 'klima', name: 'Klima & Umweltkosten', frage: 'Wie viel CO₂ verursacht das Unternehmen, auch bei der Herstellung? Welche weiteren Umweltkosten entstehen, zum Beispiel Wasserverbrauch? Werden Emissionen gesenkt und der Rest wirksam ausgeglichen?' },
   { key: 'siegel', name: 'Siegel', frage: 'Gibt es unabhängige Siegel wie Cradle to Cradle oder Grüner Knopf?' },
   { key: 'versand', name: 'Versand & Verpackung', frage: 'Wie ressourcenschonend ist der Versand?' },
   { key: 'preis', name: 'Preis', frage: 'Höchstens doppelt so teuer wie vergleichbare Ware großer Modeketten? Gibt es ein Abo, bei dem der Hersteller Eigentümer bleibt?' },
