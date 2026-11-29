@@ -3,7 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import Icon from '../../../components/Icon.astro';
 import BeitragKarte from '../../../components/BeitragKarte.astro';
 import SeitenKopf from '../../../components/SeitenKopf.astro';
-import { alltagsBereiche, kriterienKleidung, type AlltagsBereich } from '../../../data/alltag';
+import { alltagsBereiche, kriterienBereich, type AlltagsBereich } from '../../../data/alltag';
 import { sichtbareProdukte, veroeffentlichteRatgeber } from '../../../data/inhalte';
 
 export function getStaticPaths() {
@@ -17,7 +17,8 @@ const { bereich } = Astro.props;
 const produkte = (await sichtbareProdukte()).filter((p) => p.data.bereich === bereich.slug);
 const beitraege = (await veroeffentlichteRatgeber()).filter((r) => r.data.bereich === bereich.slug);
 const anzahl = (slug: string) => produkte.filter((p) => p.data.unterkategorie === slug).length;
-const kriterien = bereich.slug === 'kleidung' ? kriterienKleidung : [];
+const kriterien = kriterienBereich(bereich.slug);
+const kriterienTitel = bereich.slug === 'kleidung' ? 'Worauf ich bei Kleidung achte' : bereich.slug === 'wohnen' ? 'Worauf ich bei Lampen achte' : 'Worauf ich achte';
 ---
 
 <Base titel={bereich.name} beschreibung={`${bereich.name} nachhaltig: Beiträge und Produkte im ehrlichen Check. ${bereich.beschreibung}`} weit>
@@ -64,7 +65,7 @@ const kriterien = bereich.slug === 'kleidung' ? kriterienKleidung : [];
   {kriterien.length > 0 && (
     <>
       <div class="abschnitt-kopf">
-        <h2>Worauf ich bei Kleidung achte</h2>
+        <h2>{kriterienTitel}</h2>
         <p>In dieser Reihenfolge, das Wichtigste zuerst.</p>
       </div>
       <ol class:list={["kriterien-kurz", `farbe-${bereich.farbe}`]}>

@@ -16,9 +16,9 @@ export interface AlltagsBereich {
   slug: string;
   name: string;
   beschreibung: string;
-  icon: 'kleidung' | 'bad' | 'haushalt' | 'kueche' | 'garten' | 'reisen';
+  icon: 'kleidung' | 'bad' | 'haushalt' | 'kueche' | 'garten' | 'reisen' | 'wohnen';
   /** Erkennungsfarbe des Bereichs (Magazin-Look), siehe .farbe-* in global.css */
-  farbe: 'beere' | 'himmel' | 'orange' | 'sonne' | 'mint' | 'lila';
+  farbe: 'beere' | 'himmel' | 'orange' | 'sonne' | 'mint' | 'lila' | 'petrol';
   aktiv: boolean;
   unterkategorien: Unterkategorie[];
 }
@@ -54,6 +54,29 @@ export const alltagsBereiche: AlltagsBereich[] = [
       { slug: 'sportkleidung', name: 'Sportkleidung' },
       { slug: 'accessoires', name: 'Accessoires' },
       { slug: 'taschen', name: 'Taschen' },
+    ],
+  },
+  {
+    slug: 'wohnen',
+    name: 'Wohnen & Licht',
+    beschreibung: 'Lampen, Möbel und alles, was in der Wohnung lange halten soll.',
+    icon: 'wohnen',
+    farbe: 'petrol',
+    aktiv: true,
+    unterkategorien: [
+      {
+        slug: 'stehlampen',
+        name: 'Stehlampen',
+        wunsch: {
+          text: 'Am besten bleibt die Lampe im Eigentum des Herstellers. Nur so ist sicher, dass alle Teile der Lampe wirklich nachverfolgbar recycelt werden. Ein Programm für gebrauchte oder generalüberholte Lampen lässt sich damit gut verbinden. Philips hat so etwas am Flughafen Schiphol schon gemacht: Philips bleibt Eigentümer der Leuchten, der Flughafen zahlt für das Licht.',
+          schritte: [
+            'Du bekommst das Licht, die Lampe gehört weiter dem Hersteller.',
+            'Geht ein Teil kaputt, auch die LED, tauscht der Hersteller es aus und bringt das alte Teil zurück in den technischen Kreislauf.',
+            'Brauchst du die Lampe nicht mehr, geht sie zurück. Der Hersteller bereitet sie auf und gibt sie generalüberholt weiter.',
+            'Was gar nicht mehr geht, recycelt er nachverfolgbar. Die Stehkonstruktion ist dafür aus sortenreinem Material, nicht aus Mischmaterial.',
+          ],
+        },
+      },
     ],
   },
   {
@@ -150,9 +173,30 @@ export const lederKriterien = [
 
 export type LederKey = (typeof lederKriterien)[number]['key'];
 
+/** Florians Kriterien für Stehlampen und Leuchten (2026-11-22 und 2026-11-29), in seiner Reihenfolge. */
+export const kriterienLicht = [
+  { key: 'material', name: 'Material im Kreislauf', frage: 'Bleibt das Material der Stehkonstruktion im technischen Kreislauf? Kein Mischmaterial, das niemand mehr sinnvoll recyceln kann.' },
+  { key: 'ersatzteile', name: 'Ersatzteile & Reparatur', frage: 'Gibt es Ersatzteile, damit die Lampe repariert werden kann und lange genutzt wird?' },
+  { key: 'ruecknahme', name: 'Rücknahme defekter Teile', frage: 'Hat der Hersteller eine Lösung, damit defekte Teile wieder in den technischen Kreislauf kommen und nicht im Restmüll landen?' },
+  { key: 'leuchtmittel', name: 'LED & Leuchtmittel', frage: 'Lässt sich die LED tauschen? Nimmt der Hersteller die alte zurück oder hilft bei der Rückgabe über Lightcycle?' },
+  { key: 'strom', name: 'Stromverbrauch', frage: 'Wie viel Licht gibt die Lampe pro Watt, und wie viel braucht sie im Standby?' },
+  { key: 'licht', name: 'Licht für den Raum', frage: 'Reicht das Licht, um einen ganzen Raum zu beleuchten?' },
+  { key: 'preis', name: 'Preis', frage: 'Wie teuer ist sie im Vergleich zu einer normalen, günstigen Stehlampe?' },
+] as const;
+
+/** Die Kriterien eines Bereichs (alle, ohne Ausnahmen für Unterkategorien). */
+export function kriterienBereich(bereich: string) {
+  if (bereich === 'kleidung') return kriterienKleidung;
+  if (bereich === 'wohnen') return kriterienLicht;
+  return [];
+}
+
 /** Die Kriterien, die für eine Unterkategorie gelten. */
-export function kriterienFuer(unterkategorie: string) {
-  return kriterienKleidung.filter((k) => k.key !== 'reparatur' || reparaturUnterkategorien.includes(unterkategorie));
+export function kriterienFuer(bereich: string, unterkategorie: string): readonly { key: string; name: string; frage: string }[] {
+  if (bereich === 'kleidung') {
+    return kriterienKleidung.filter((k) => k.key !== 'reparatur' || reparaturUnterkategorien.includes(unterkategorie));
+  }
+  return kriterienBereich(bereich);
 }
 
 export type Status = 'gut' | 'teilweise' | 'fehlt' | 'offen';

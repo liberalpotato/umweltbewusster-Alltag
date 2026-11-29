@@ -22,8 +22,8 @@ export async function getStaticPaths() {
 }
 
 const { bereich, unterkategorie, produkte } = Astro.props;
-const zeigeVergleich = bereich.slug === 'kleidung' && produkte.length > 1;
-const kriterien = kriterienFuer(unterkategorie.slug);
+const zeigeVergleich = produkte.length > 1;
+const kriterien = kriterienFuer(bereich.slug, unterkategorie.slug);
 ---
 
 <Base titel={`Nachhaltige ${unterkategorie.name}`} beschreibung={`${unterkategorie.name} im ehrlichen Nachhaltigkeits-Check: ${produkte.map((p) => p.data.marke).join(', ')} im Vergleich, mit Punktzahl und Quellen.`} weit>

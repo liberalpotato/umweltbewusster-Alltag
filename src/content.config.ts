@@ -1,6 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
-import { alltagSlugs } from './data/alltag';
+import { alltagSlugs, kriterienFuer } from './data/alltag';
 
 const quelle = z.object({
   titel: z.string(),
@@ -59,18 +59,11 @@ const produkte = defineCollection({
     punkte: z.number().min(0).max(10).optional(),
     /** Kurzer Tipp von Florian, erscheint auf der Produktseite unter dem Shop-Knopf. */
     tipp: z.string().optional(),
-    kriterien: z.object({
-      kreislauf: kriterium,
-      /** Nur bei Hosen, Jacken, Taschen und Schuhen (siehe reparaturUnterkategorien). */
-      reparatur: kriterium.optional(),
-      transparenz: kriterium,
-      haltbarkeit: kriterium,
-      klima: kriterium,
-      siegel: kriterium,
-      versand: kriterium,
-      preis: kriterium,
-      aussehen: kriterium,
-    }),
+    /**
+     * Status je Kriterium. Welche Kriterien Pflicht sind, hängt vom Bereich ab
+     * (kriterienKleidung bzw. kriterienLicht in src/data/alltag.ts), geprüft unten.
+     */
+    kriterien: z.record(z.string(), kriterium),
     /** Leder-Check mit Florians fünf Bedingungen (nur bei Produkten mit Leder, siehe lederKriterien). */
     leder: z
       .object({
@@ -87,6 +80,15 @@ const produkte = defineCollection({
     /** Entwürfe erscheinen nur lokal und in Netlify-Vorschauen, nicht auf der Live-Seite. */
     entwurf: z.boolean().default(true),
     quellen: z.array(quelle).min(1),
+  }).superRefine((d, ctx) => {
+    const pflicht = kriterienFuer(d.bereich, d.unterkategorie).map((k) => k.key);
+    for (const key of pflicht) {
+      if (!d.kriterien[key]) ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['kriterien', key], message: `Kriterium „${key}“ fehlt` });
+    }
+    const erlaubt = new Set([...pflicht, ...(d.bereich === 'kleidung' ? ['reparatur'] : [])]);
+    for (const key of Object.keys(d.kriterien)) {
+      if (!erlaubt.has(key)) ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['kriterien', key], message: `Kriterium „${key}“ gibt es im Bereich ${d.bereich} nicht` });
+    }
   }),
 });
 
