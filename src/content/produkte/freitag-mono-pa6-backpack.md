@@ -1,8 +1,8 @@
 ---
 name: Mono[PA6] Backpack
 marke: FREITAG
-bereich: kleidung
-unterkategorie: taschen
+bereich: freizeit-reisen
+unterkategorie: rucksaecke-sporttaschen
 beschreibung: "FREITAG Mono[PA6] im Check: Rucksack aus nur einem Kunststoff, mit Rücknahme zum Recycling und kostenlosen Ersatzteilen, aber teuer."
 kurz: "Ein Rolltop-Rucksack, bei dem alle 17 Teile aus demselben Kunststoff sind: Polyamid 6. Stoff, Reißverschluss, Schnallen, Gurte und Garn. FREITAG nimmt ihn zurück und lässt ihn als Ganzes zu neuem Granulat verarbeiten. Das ist das stimmigste Kreislauf-Konzept im Vergleich. CO₂-Zahlen nennt FREITAG nicht."
 material: "Alle 17 Teile aus Polyamid 6 (PA6), davon laut Händler 26,8 % recyceltes PA6; wasserabweisendes Gewebe ohne fremde Beschichtung oder Membran (Herstellerangabe)"

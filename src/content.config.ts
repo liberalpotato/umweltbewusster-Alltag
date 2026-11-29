@@ -86,7 +86,7 @@ const produkte = defineCollection({
     for (const key of pflicht) {
       if (!d.kriterien[key]) ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['kriterien', key], message: `Kriterium „${key}“ fehlt` });
     }
-    const erlaubt = new Set([...pflicht, ...(d.bereich === 'kleidung' ? ['reparatur'] : [])]);
+    const erlaubt = new Set([...pflicht, ...(d.bereich === 'kleidung' || d.bereich === 'freizeit-reisen' ? ['reparatur'] : [])]);
     for (const key of Object.keys(d.kriterien)) {
       if (!erlaubt.has(key)) ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['kriterien', key], message: `Kriterium „${key}“ gibt es im Bereich ${d.bereich} nicht` });
     }

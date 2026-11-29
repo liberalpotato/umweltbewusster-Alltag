@@ -1,8 +1,8 @@
 ---
 name: Bananatex® Daypack
 marke: QWSTION
-bereich: kleidung
-unterkategorie: taschen
+bereich: freizeit-reisen
+unterkategorie: rucksaecke-sporttaschen
 beschreibung: "QWSTION Bananatex Daypack im Check: Stoff aus Bananenpflanze mit C2C Gold, sehr transparent, aber teuer und ohne Rücknahme."
 kurz: "Ein schlichter Rucksack aus Bananatex, einem Stoff aus der Faser der Abacá-Bananenpflanze, innen mit Naturwachs abgedichtet. Der Stoff ist Cradle to Cradle Gold zertifiziert. Reißverschluss, Schaum und Metallteile sind aber nicht abbaubar, und eine Rücknahme gibt es nicht. QWSTION legt für jedes Teil offen, woher es kommt."
 material: "Außen 100 % Abacá (Bananatex®) mit PFC-freiem Finish und Naturwachs innen, Futter EVA mit GOTS-Baumwolle, Gurte Bananatex®, YKK-Reißverschluss aus Polyamid, Metallteile aus Zink, Stahl und Messing, pflanzlich gegerbtes Leder, Garn aus Holzzellstoff (FSC)"

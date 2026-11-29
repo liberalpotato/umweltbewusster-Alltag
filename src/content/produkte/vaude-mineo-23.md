@@ -1,8 +1,8 @@
 ---
 name: Mineo Backpack 23
 marke: Vaude
-bereich: kleidung
-unterkategorie: taschen
+bereich: freizeit-reisen
+unterkategorie: rucksaecke-sporttaschen
 beschreibung: "Vaude Mineo 23 im Check: Grüner Knopf und sehr gute Reparatur, aber Mischmaterial mit Beschichtung und ohne Rücknahme."
 kurz: "Ein Alltags- und Laptoprucksack mit Grünem Knopf und bluesign. Bei der Reparatur ist Vaude stark: eigene Werkstatt, Ersatzteile und Annahme in neun Globetrotter-Filialen. Für einen Kreislauf taugt er kaum, weil Polyester mit PU- und TPE-Beschichtung verbunden ist und Vaude ihn nicht zurücknimmt."
 material: "Polyester mit PU- und TPE-Beschichtung, enthält recycelte Materialien (Anteil nicht genannt), DWR-Imprägnierung, PVC-frei; 23 l, 800 g"

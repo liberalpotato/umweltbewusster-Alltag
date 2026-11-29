@@ -1,8 +1,8 @@
 ---
 name: Padded Pak'r®
 marke: Eastpak
-bereich: kleidung
-unterkategorie: taschen
+bereich: freizeit-reisen
+unterkategorie: rucksaecke-sporttaschen
 beschreibung: "Eastpak Padded Pak'r im Check: günstig und 30 Jahre Garantie auf Herstellungsfehler, aber Polyester ohne Recyclinganteil und ohne Klimazahlen."
 kurz: "Der Schulrucksack-Klassiker, hier als Vergleich zu den nachhaltigen Marken. Eastpak gibt 30 Jahre Garantie, aber nur auf Herstellungsfehler, nicht auf Verschleiß. Das Material ist Polyester ohne genannten Recyclinganteil. Eine Rücknahme gibt es nicht, und Zahlen zu CO₂ nennt Eastpak nicht."
 material: "100 % Polyester, wasserabweisend; Recyclinganteil nicht genannt; 24 l"

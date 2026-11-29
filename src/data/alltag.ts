@@ -77,7 +77,7 @@ export const alltagsBereiche: AlltagsBereich[] = [
       },
       { slug: 'sportkleidung', name: 'Sportkleidung' },
       { slug: 'accessoires', name: 'Accessoires' },
-      { slug: 'taschen', name: 'Taschen & Rucksäcke' },
+      { slug: 'taschen', name: 'Taschen' },
     ],
   },
   {
@@ -145,8 +145,8 @@ export const alltagsBereiche: AlltagsBereich[] = [
     beschreibung: 'Reisetasche, Rucksack, Sport- und Freizeitbedarf.',
     icon: 'reisen',
     farbe: 'lila',
-    aktiv: false,
-    unterkategorien: [],
+    aktiv: true,
+    unterkategorien: [{ slug: 'rucksaecke-sporttaschen', name: 'Rucksäcke & Sporttaschen' }],
   },
 ];
 
@@ -181,7 +181,7 @@ export const kriterienKleidung = [
 export type KriteriumKey = (typeof kriterienKleidung)[number]['key'];
 
 /** Reparatur bewertet Florian nur bei hochwertigen Teilen (Hosen, Jacken, Rucksäcke und Taschen, Schuhe). */
-export const reparaturUnterkategorien = ['hosen-jeans', 'jacken', 'taschen', 'schuhe'];
+export const reparaturUnterkategorien = ['hosen-jeans', 'jacken', 'taschen', 'schuhe', 'rucksaecke-sporttaschen'];
 
 /**
  * Florians Leder-Check (2026-11-15): Leder ist nur in Ordnung, wenn alle fünf Bedingungen erfüllt sind.
@@ -210,14 +210,15 @@ export const kriterienLicht = [
 
 /** Die Kriterien eines Bereichs (alle, ohne Ausnahmen für Unterkategorien). */
 export function kriterienBereich(bereich: string) {
-  if (bereich === 'kleidung') return kriterienKleidung;
+  // Rucksäcke & Sporttaschen bewertet Florian wie Kleidung (2026-11-29).
+  if (bereich === 'kleidung' || bereich === 'freizeit-reisen') return kriterienKleidung;
   if (bereich === 'wohnen') return kriterienLicht;
   return [];
 }
 
 /** Die Kriterien, die für eine Unterkategorie gelten. */
 export function kriterienFuer(bereich: string, unterkategorie: string): readonly { key: string; name: string; frage: string }[] {
-  if (bereich === 'kleidung') {
+  if (bereich === 'kleidung' || bereich === 'freizeit-reisen') {
     return kriterienKleidung.filter((k) => k.key !== 'reparatur' || reparaturUnterkategorien.includes(unterkategorie));
   }
   return kriterienBereich(bereich);

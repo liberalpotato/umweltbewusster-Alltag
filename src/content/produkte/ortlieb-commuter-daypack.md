@@ -1,8 +1,8 @@
 ---
 name: Commuter-Daypack 21 l
 marke: Ortlieb
-bereich: kleidung
-unterkategorie: taschen
+bereich: freizeit-reisen
+unterkategorie: rucksaecke-sporttaschen
 beschreibung: "Ortlieb Commuter-Daypack im Check: in Deutschland gefertigt, 5 Jahre Garantie und gute Reparatur, aber beschichteter Stoff ohne Rücknahme."
 kurz: "Ein wasserdichter Pendler-Rucksack, komplett in Heilsbronn (Franken) gefertigt. Ortlieb gibt 5 Jahre Garantie, verkauft Ersatzteile und repariert per Post. Der Stoff ist PU-beschichtetes Nylon, das lässt sich kaum im Kreislauf führen, und eine Rücknahme gibt es heute nicht."
 material: "PU-beschichtetes Nylon (PS33), verschweißte Nähte, wasserdicht nach IP64; 21 l, 750 g. Urban-Variante mit textiler Oberfläche"

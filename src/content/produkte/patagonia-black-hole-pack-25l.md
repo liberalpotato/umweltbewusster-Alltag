@@ -1,8 +1,8 @@
 ---
 name: Black Hole® Pack 25 l
 marke: Patagonia
-bereich: kleidung
-unterkategorie: taschen
+bereich: freizeit-reisen
+unterkategorie: rucksaecke-sporttaschen
 beschreibung: "Patagonia Black Hole Pack im Check: ganz aus recyceltem Polyester, Reparatur zurzeit kostenlos, aber mit Folienlaminat und steigenden Emissionen."
 kurz: "Ein robuster Alltagsrucksack, Außenstoff und Futter aus 100 % recyceltem Polyester. Patagonia repariert zurzeit kostenlos und verkauft gebrauchte Rucksäcke über Worn Wear. Der Stoff ist aber mit einer TPU-Folie laminiert, und Patagonias Emissionen steigen weiter."
 material: "Außen 300D-Ripstop aus 100 % recyceltem Polyester mit TPU-Folienlaminat und DWR, Futter 100 % recyceltes Polyester mit PU-Beschichtung; ca. 650 g"

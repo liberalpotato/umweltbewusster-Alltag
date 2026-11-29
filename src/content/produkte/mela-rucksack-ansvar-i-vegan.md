@@ -1,8 +1,8 @@
 ---
 name: Rucksack ANSVAR I vegan
 marke: MELA
-bereich: kleidung
-unterkategorie: taschen
+bereich: freizeit-reisen
+unterkategorie: rucksaecke-sporttaschen
 beschreibung: "MELA ANSVAR I im Check: Canvas aus 100 % Bio-Baumwolle mit Grünem Knopf, aber ohne Rücknahme, Reparatur und Klimazahlen."
 kurz: "Ein Rolltop-Rucksack aus schwerem Canvas, ganz aus Fairtrade-Bio-Baumwolle, genäht in Indien. Mit GOTS, Fairtrade und Grünem Knopf hat er die stärksten Siegel im Vergleich. Für einen biologischen Kreislauf ist das Material gut, aber MELA sagt nicht, woraus Schnallen, Reißverschlüsse und Polster sind, und nimmt nichts zurück."
 material: "Heavy Canvas aus 100 % Bio-Baumwolle (Fairtrade), Schultergurte aus Baumwolle, gepolsterter Rücken; Schnallen, Reißverschlüsse und Polster ohne Materialangabe; 14 + 5 l"
