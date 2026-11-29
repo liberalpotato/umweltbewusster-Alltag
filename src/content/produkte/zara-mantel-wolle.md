@@ -11,6 +11,8 @@ shop:
   name: zara.com
   url: https://www.zara.com/de/de/mantel-in-regular-fit-mit-wolle-p02949001.html
 punkte: 1
+foto: /produkte/zara-mantel-wolle.webp
+fotoAlt: "Mein schwarzer Zara Wollmantel nach zwei Jahren, auf einem Bügel"
 kriterien:
   kreislauf:
     status: fehlt

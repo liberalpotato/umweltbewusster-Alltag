@@ -16,7 +16,7 @@ kriterien:
     text: "Biologischer Kreislauf: Das Shirt besteht ganz aus Bio-Baumwolle und gehört zu Trigemas Cradle-to-Cradle-Kollektion „Change“. Laut Trigema kann man benutzte C2C-Produkte zum Recycling und zum Kompostieren an Trigema zurückschicken. Das kann kein anderes Shirt im Vergleich. Wie die Rücksendung funktioniert, was sie kostet und was danach genau passiert, erklärt Trigema aber nicht. Knöpfe soll man vor dem Kompostieren abtrennen, dieses Shirt hat keine."
   transparenz:
     status: teilweise
-    text: "Laut Händler genäht in Deutschland, Trigema fertigt nach eigener Angabe nur in drei Werken auf der Schwäbischen Alb. Woher die Baumwolle kommt und wie gefärbt wird, steht weder beim Händler noch auf Trigemas C2C-Seite."
+    text: "Genäht in Deutschland: Das sagt der Händler, und auf dem Etikett meines Shirts steht „Made in Germany“. Trigema fertigt nach eigener Angabe nur in drei Werken auf der Schwäbischen Alb. Woher die Baumwolle kommt und wie gefärbt wird, steht weder beim Händler noch auf Trigemas C2C-Seite."
   haltbarkeit:
     status: gut
     text: "Meine Trigema-Shirts halten gut. Bei den Boxershorts aus dem gleichen Material waren es bei mir rund 2 Jahre, bis man Spuren sah. Eine Garantie gibt Trigema nicht. Waschen bis 40 °C, nicht in den Trockner."
@@ -46,6 +46,8 @@ minuspunkte:
   - "Drei- bis viermal so teuer wie bei großen Modeketten"
   - "Keine Zahlen zu CO₂ und Wasser"
 punkte: 9
+foto: /produkte/trigema-t-shirt-c2c.webp
+fotoAlt: "Mein weißes Trigema T-Shirt aus Bio-Baumwolle, flach hingelegt"
 entwurf: false
 stand: 2026-11-29
 quellen:
