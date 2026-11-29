@@ -57,9 +57,17 @@ const woerter: Record<Status, string> = { gut: 'erfüllt', teilweise: 'teilweise
         <p class="kein-affiliate">Kein Affiliate-Link: Ich verdiene nichts an diesem Link.</p>
       </>
     )}
-    <div slot="rechts" class="bewertung-box">
-      <p class="bewertung-titel">Meine Bewertung</p>
-      <Punkte punkte={d.punkte} gross />
+    <div slot="rechts" class="produkt-kopf-rechts">
+      {d.foto && (
+        <figure class="produkt-foto">
+          <img src={d.foto} alt={d.fotoAlt ?? `${d.marke} ${d.name}`} loading="eager" />
+          <figcaption>Mein eigenes Foto</figcaption>
+        </figure>
+      )}
+      <div class="bewertung-box">
+        <p class="bewertung-titel">Meine Bewertung</p>
+        <Punkte punkte={d.punkte} gross />
+      </div>
     </div>
   </SeitenKopf>
 
