@@ -47,7 +47,7 @@ minuspunkte:
   - "Keine Rücknahme, keine Reparatur"
   - "Material von Schnallen, Reißverschlüssen und Polster unbekannt"
   - "Keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "MELA: Rucksack ANSVAR I vegan"

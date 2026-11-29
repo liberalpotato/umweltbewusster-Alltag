@@ -47,7 +47,7 @@ minuspunkte:
   - "PU-beschichteter Stoff, kein Kreislauf"
   - "Keine Rücknahme"
   - "Keine CO₂-Zahlen, Umweltangaben veraltet"
-entwurf: true
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Ortlieb: Commuter-Daypack (Produktseite)"

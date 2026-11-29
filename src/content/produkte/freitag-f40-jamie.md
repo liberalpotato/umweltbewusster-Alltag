@@ -47,7 +47,7 @@ minuspunkte:
   - "PVC mit Weichmachern"
   - "Keine Rücknahme, kein Kreislauf"
   - "Keine CO₂-Zahlen, teuer"
-entwurf: true
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "FREITAG: F40 Jamie"

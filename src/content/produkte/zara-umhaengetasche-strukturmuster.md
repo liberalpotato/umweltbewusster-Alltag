@@ -45,7 +45,7 @@ minuspunkte:
   - "Ganz aus Kunststoff"
   - "Kein Kreislauf, keine Herkunftsangaben"
   - "Kunstleder hält oft nicht lange"
-entwurf: true
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Zara: Umhängetasche Strukturmuster"

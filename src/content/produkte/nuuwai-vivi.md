@@ -47,7 +47,7 @@ minuspunkte:
   - "Apfelleder besteht zu 58 % aus Kunststoff"
   - "Kein Kreislauf, keine Rücknahme, keine Reparatur"
   - "Keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Project Cece: nuuwaï Handbag VIVÏ Soft Taupe"

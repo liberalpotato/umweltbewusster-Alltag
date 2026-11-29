@@ -59,7 +59,7 @@ minuspunkte:
   - "Keine Angaben zu Gerbung und Herkunft"
   - "Keine der 4 Leder-Bedingungen belegt"
   - "Keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Zara: Handtasche aus Leder"

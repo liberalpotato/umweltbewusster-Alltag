@@ -47,7 +47,7 @@ minuspunkte:
   - "Keine Rücknahme, keine Reparatur"
   - "Material von Reißverschluss und Versteller unbekannt"
   - "Keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "memo: MELA Bio-Umhängetasche PATNI"

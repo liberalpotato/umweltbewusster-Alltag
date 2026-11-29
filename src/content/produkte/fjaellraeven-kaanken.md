@@ -47,7 +47,7 @@ minuspunkte:
   - "Keine Rücknahme, kein Kreislauf"
   - "In Deutschland keine Reparatur nach der Gewährleistung"
   - "Kaum Angaben zu Material und Herstellung"
-entwurf: true
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Bergfreunde: Fjällräven Kånken"

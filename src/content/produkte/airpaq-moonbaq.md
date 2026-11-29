@@ -56,7 +56,7 @@ bilder:
     alt: "Airpaq Moonbaq von oben mit Reißverschluss und Airpaq-Etikett"
   - src: /produkte/airpaq-moonbaq-3.webp
     alt: "Airpaq Moonbaq von der Seite"
-entwurf: true
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Airpaq: Moonbaq"
