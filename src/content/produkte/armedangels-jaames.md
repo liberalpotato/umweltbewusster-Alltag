@@ -44,6 +44,8 @@ minuspunkte:
   - "Keine Zahlen zu CO₂ und Wasser für das Shirt"
   - "Neu etwas mehr als doppelt so teuer wie bei großen Modeketten"
   - "Läuft laut einigen Käufern ein"
+punkte: 7
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Armedangels: JAAMES T-Shirt schwarz (deutsche Seite)"

@@ -44,6 +44,8 @@ minuspunkte:
   - "Polyester aus Erdöl"
   - "Sehr teuer"
   - "Klima nur über Bäume und Versandausgleich"
+punkte: 8
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "NIKIN: TreeShirt Circular"

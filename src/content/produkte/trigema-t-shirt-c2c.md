@@ -45,6 +45,8 @@ minuspunkte:
   - "C2C-Zertifikat laut Register seit April 2026 abgelaufen"
   - "Drei- bis viermal so teuer wie bei großen Modeketten"
   - "Keine Zahlen zu CO₂ und Wasser"
+punkte: 9
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Baur: TRIGEMA T-Shirt aus Biobaumwolle (aubergine-C2C)"

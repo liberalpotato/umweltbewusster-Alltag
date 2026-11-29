@@ -43,6 +43,8 @@ minuspunkte:
   - "Mischung mit Polyester: kein Kreislauf möglich"
   - "Herstellungsort nicht genannt"
   - "Drei- bis viermal so teuer wie bei großen Modeketten"
+punkte: 6
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "bike24: Vaude Redmont Hemp T-Shirt (dark sea)"

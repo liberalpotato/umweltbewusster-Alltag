@@ -6,7 +6,7 @@ fazit: "Am nachhaltigsten sind die T-Shirts, die du schon hast: lange tragen und
 stand: 2026-11-29
 titelbild: /bilder/nachhaltigste-t-shirts.svg
 titelbildAlt: "Illustration: Ein T-Shirt mit Blatt, daneben eine Baumwollblüte"
-entwurf: true
+entwurf: false
 quellen:
   - titel: "Stiftung Warentest: Ökobilanz von Textilien, Bio ist etwas besser, doch Lebensdauer ist entscheidend"
     url: https://www.test.de/presse/pressemitteilungen/Oekobilanz-von-Textilien-Bio-ist-etwas-besser-doch-Lebensdauer-ist-entscheidend-5973200-0/
@@ -111,7 +111,7 @@ Auch die Färbung zählt. Laut Umweltbundesamt gehört das Färben und Veredeln 
 - **Grüner Knopf:** das staatliche Siegel für Kleidung. Trigema, MELA und Vaude haben es.
 - **Cradle to Cradle:** prüft vor allem, ob alle Stoffe unbedenklich sind und in einen Kreislauf passen. Dazu gleich mehr.
 - **OEKO-TEX® Standard 100:** prüft nur, ob im fertigen Shirt Schadstoffe stecken. Wie umweltfreundlich hergestellt wurde, sagt es nicht.
-- **Regenagri:** Zalando schreibt, die Eigenmarke Pier One habe sich zu diesem Programm für regenerative Landwirtschaft verpflichtet. Es soll Böden verbessern und CO₂ im Boden binden. Die genauen Kriterien veröffentlicht der Zertifizierer auf seiner Seite nicht, und ein Zertifikat für das Shirt nennt Zalando nicht.
+- **Regenagri:** Zalando schreibt, die Eigenmarke Pier One habe sich zu diesem Programm für regenerative Landwirtschaft verpflichtet. Regenagri ist ein unabhängiges Prüfprogramm, zertifiziert wird über Control Union. Es soll Böden verbessern, die Artenvielfalt erhöhen und CO₂ im Boden binden. Eine Zertifikatsnummer für das Shirt nennt Zalando nicht. Meine Einschätzung: ein erster Schritt.
 
 ## Gibt es T-Shirts mit Cradle-to-Cradle-Zertifikat?
 

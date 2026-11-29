@@ -22,10 +22,10 @@ kriterien:
     text: "Keine Garantie und keine Zahlen zur Haltbarkeit. Laut Zalando gehört das Pack zu den am seltensten zurückgeschickten Artikeln, das sagt aber nichts über die Haltbarkeit. Waschen bei 30 °C im Schonwaschgang, nicht in den Trockner. Nach meinem Test passe ich die Bewertung an."
   klima:
     status: fehlt
-    text: "Keine Angaben zu CO₂ oder Wasser. Laut Zalando hat sich die Marke zu Regenagri verpflichtet, einem Programm für regenerative Landwirtschaft. Es soll Böden verbessern und CO₂ im Boden binden. Einschätzung: „Regenerativ“ ist kein geschützter Begriff, und die Kriterien von Regenagri sind auf der Seite des Zertifizierers nicht veröffentlicht."
+    text: "Keine Angaben zu CO₂ oder Wasser. Laut Zalando hat sich die Marke zu Regenagri verpflichtet. Das ist ein unabhängiges Prüfprogramm für regenerative Landwirtschaft, zertifiziert wird über Control Union. Es soll Böden verbessern, die Artenvielfalt erhöhen und CO₂ im Boden binden. Wie viel das bei diesem Shirt bringt, beziffert Zalando nicht. Einschätzung: ein erster Schritt."
   siegel:
     status: teilweise
-    text: "Zalando schreibt nur, das Produkt enthalte Materialien, die unabhängige Standards erfüllen, und nennt dazu Regenagri. Ein Zertifikat für genau dieses Shirt wird nicht genannt. GOTS, Grüner Knopf oder Cradle to Cradle hat es nicht."
+    text: "Zalando schreibt, das Produkt enthalte Materialien, die unabhängige Standards erfüllen, und nennt dazu Regenagri, ein unabhängiges Prüfprogramm. Eine Zertifikatsnummer für genau dieses Shirt wird nicht genannt. GOTS, Grüner Knopf oder Cradle to Cradle hat es nicht."
   versand:
     status: fehlt
     text: "Zur Verpackung macht Zalando auf der Produktseite keine Angaben. Eine wiederverwendbare Versandverpackung gibt es nicht. Versand und Rückversand sind kostenlos."
@@ -41,9 +41,11 @@ pluspunkte:
   - "Moderner Schnitt"
   - "Laut Zalando regenerative Landwirtschaft (Regenagri)"
 minuspunkte:
-  - "Kein Zertifikat für das Shirt genannt"
+  - "Keine Zertifikatsnummer für das Shirt genannt"
   - "Herkunft unbekannt"
   - "Keine Rücknahme, keine Klimaangaben"
+punkte: 6
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Zalando: Pier One 7 PACK Basic-T-Shirt black"

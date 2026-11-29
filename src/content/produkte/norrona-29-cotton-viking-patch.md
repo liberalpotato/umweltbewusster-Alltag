@@ -43,6 +43,8 @@ minuspunkte:
   - "Keine Rücknahme"
   - "Widersprüchliche Angaben zum Material beim Händler"
   - "Sehr teuer"
+punkte: 7
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Norrøna: /29 cotton viking patch T-Shirt M's"
