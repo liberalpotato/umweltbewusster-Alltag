@@ -77,7 +77,7 @@ export const alltagsBereiche: AlltagsBereich[] = [
       },
       { slug: 'sportkleidung', name: 'Sportkleidung' },
       { slug: 'accessoires', name: 'Accessoires' },
-      { slug: 'taschen', name: 'Taschen' },
+      { slug: 'taschen', name: 'Taschen & Rucksäcke' },
     ],
   },
   {
