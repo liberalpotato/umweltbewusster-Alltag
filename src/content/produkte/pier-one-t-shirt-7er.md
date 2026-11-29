@@ -33,11 +33,12 @@ kriterien:
     status: gut
     text: "36,19 € für 7 Stück im Angebot, also 5,17 € pro Shirt, regulär 6,43 €. Einfache Baumwoll-Shirts kosten bei großen Modeketten 6 bis 8 € pro Stück im Mehrfachpack (Stand November 2026). Pier One liegt damit gleichauf oder darunter."
   aussehen:
-    status: teilweise
-    text: "Schlichte Basic-Shirts im Slim Fit mit Rundhals. Wie sie sich tragen, teste ich noch."
+    status: gut
+    text: "Schlichte Basic-Shirts im Slim Fit mit Rundhals. Moderner Schnitt, gefällt mir gut. Wie sie sich tragen, teste ich noch."
 pluspunkte:
   - "Sehr günstig: rund 5 € pro Shirt"
   - "Reine Baumwolle ohne Kunstfaser"
+  - "Moderner Schnitt"
   - "Laut Zalando regenerative Landwirtschaft (Regenagri)"
 minuspunkte:
   - "Kein Zertifikat für das Shirt genannt"

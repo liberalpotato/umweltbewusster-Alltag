@@ -33,11 +33,12 @@ kriterien:
     status: fehlt
     text: "34,99 €. Einfache Baumwoll-Shirts kosten bei großen Modeketten 7,99 bis 12,99 € einzeln (Stand November 2026). Vaude liegt damit beim Drei- bis Vierfachen."
   aussehen:
-    status: teilweise
-    text: "Sportliches Shirt mit weichem Griff, laut Vaude kühlend und geruchshemmend. Wie es sich trägt, teste ich noch."
+    status: gut
+    text: "Sportliches Shirt mit weichem Griff, laut Vaude kühlend und geruchshemmend. Für ein Basic-Shirt ein sehr moderner Schnitt und ein modernes Aussehen. Wie es sich trägt, teste ich noch."
 pluspunkte:
   - "Mehr als die Hälfte Hanf"
   - "Grüner Knopf und Green Shape"
+  - "Sehr moderner Schnitt"
 minuspunkte:
   - "Mischung mit Polyester: kein Kreislauf möglich"
   - "Herstellungsort nicht genannt"

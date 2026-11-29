@@ -34,7 +34,7 @@ kriterien:
     text: "54,95 € bei Bergfreunde, bei anderen Händlern teils um 40 €. Einfache Baumwoll-Shirts kosten bei großen Modeketten 7,99 bis 12,99 € einzeln (Stand November 2026). Norrøna liegt damit beim Vier- bis Siebenfachen."
   aussehen:
     status: teilweise
-    text: "Shirt mit kleinem Wikinger-Aufnäher, normale Passform. Wie es sich trägt, teste ich noch."
+    text: "Shirt mit kleinem Wikinger-Aufnäher, normale Passform. Nicht besonders modern, aber auch nicht hässlich, so mittel. Wie es sich trägt, teste ich noch."
 pluspunkte:
   - "100 % Bio-Baumwolle mit GOTS (Herstellerangabe)"
   - "5 Jahre Garantie"

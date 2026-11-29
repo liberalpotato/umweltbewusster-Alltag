@@ -9,7 +9,7 @@ material: "100 % Bio-Baumwolle, Jersey"
 preis: "29,90 €, gebraucht ab 18,90 €"
 shop:
   name: armedangels.com
-  url: https://armedangels.com/eu-en/produkte/jaames-black-70960
+  url: https://www.armedangels.com/products/jaames-black-1
 kriterien:
   kreislauf:
     status: teilweise
@@ -25,16 +25,16 @@ kriterien:
     text: "Armedangels ist nicht CO₂-negativ und nennt für das Shirt keine CO₂- oder Wasserzahlen. Allgemein schreibt Armedangels, Bio-Baumwolle habe 18 % weniger Treibhauswirkung als andere Anbausysteme, mit Verweis auf Textile Exchange (Herstellerangabe)."
   siegel:
     status: gut
-    text: "GOTS (Lizenz CU-1085700, zertifiziert von Control Union) und PETA-Approved Vegan. Den Grünen Knopf habe ich für dieses Shirt nicht gefunden."
+    text: "GOTS (auf der deutschen Produktseite Lizenz GOTS-21304, auf der EU-Seite CU-1085700, beide Control Union) und PETA-Approved Vegan. Den Grünen Knopf habe ich für dieses Shirt nicht gefunden."
   versand:
     status: fehlt
     text: "Zur Verpackung macht Armedangels auf der Produktseite keine Angaben. Eine wiederverwendbare Versandverpackung gibt es nicht. Versand 4,95 €, für Mitglieder des Kundenclubs ab 39 € kostenlos."
   preis:
     status: teilweise
-    text: "29,90 €, im 3er-Pack 26,63 € pro Stück, gebraucht ab 18,90 €. Einfache Baumwoll-Shirts kosten bei großen Modeketten 7,99 bis 12,99 € einzeln (Stand November 2026). Neu liegt Armedangels damit knapp über dem Doppelten, gebraucht darunter."
+    text: "29,90 €, beim Kauf von drei Stück 10 % Rabatt, gebraucht ab 18,90 €. Einfache Baumwoll-Shirts kosten bei großen Modeketten 7,99 bis 12,99 € einzeln (Stand November 2026). Neu liegt Armedangels damit knapp über dem Doppelten, gebraucht darunter."
   aussehen:
     status: teilweise
-    text: "Basic-Shirt im Regular Fit mit Rundhals, in vielen Farben. Laut Käufern eher klein geschnitten. Wie es sich trägt, teste ich noch."
+    text: "Basic-Shirt im Regular Fit mit Rundhals, in vielen Farben. Laut Käufern eher klein geschnitten. Für ein Basic-Shirt finde ich das Aussehen ok. Wie es sich trägt, teste ich noch."
 pluspunkte:
   - "100 % Bio-Baumwolle mit GOTS"
   - "Näherei in Portugal genannt"
@@ -46,7 +46,10 @@ minuspunkte:
   - "Läuft laut einigen Käufern ein"
 stand: 2026-11-29
 quellen:
-  - titel: "Armedangels: JAAMES black"
+  - titel: "Armedangels: JAAMES T-Shirt schwarz (deutsche Seite)"
+    url: https://www.armedangels.com/products/jaames-black-1
+    hinweis: "Herstellerangaben zu Preis, Material, GOTS, Näherei, Schnitt und Versand, abgerufen am 29.11.2026"
+  - titel: "Armedangels: JAAMES black (EU-Seite)"
     url: https://armedangels.com/eu-en/produkte/jaames-black-70960
     hinweis: "Herstellerangaben zu Preis, Material, Siegel, Näherei und Pflege, abgerufen am 29.11.2026"
   - titel: "Armedangels: JAAMES gebraucht"

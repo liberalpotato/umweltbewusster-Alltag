@@ -33,8 +33,8 @@ kriterien:
     status: fehlt
     text: "79,90 CHF. Einfache Baumwoll-Shirts kosten bei großen Modeketten 7,99 bis 12,99 € einzeln (Stand November 2026). NIKIN liegt damit beim Sechs- bis Zehnfachen. Mit der Rücknahme bekommt man bis zu 20 CHF zurück, ein Abo mit Eigentum beim Hersteller ist es aber nicht."
   aussehen:
-    status: teilweise
-    text: "Schlichtes Shirt mit kleinem orangefarbenem Kreis am Saum statt Etikett, Damen- und Herrenschnitt. Wie es sich trägt, teste ich noch."
+    status: gut
+    text: "Schlichtes Shirt mit kleinem orangefarbenem Kreis am Saum statt Etikett, Damen- und Herrenschnitt. Für ein Basic-Shirt sieht es gut aus. Wie es sich trägt, teste ich noch."
 pluspunkte:
   - "Rücknahme mit Geld zurück, kostenlose Rücksendung, auch kaputte Shirts"
   - "Material laut Hersteller im Meer abbaubar, Garn mit C2C Gold"

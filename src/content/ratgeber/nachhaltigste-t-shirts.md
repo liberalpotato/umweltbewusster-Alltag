@@ -41,8 +41,8 @@ quellen:
   - titel: "FashionUnited: Marc Cain lanciert erstes biologisch abbaubares T-Shirt"
     url: https://fashionunited.de/press/mode/kreislaufwirtschaft-marc-cain-lanciert-erstes-biologisch-abbaubares-t-shirt/2025071762576
     hinweis: "Pressemitteilung, Stand Juli 2025"
-  - titel: "Organic Basics: Premium Tee"
-    url: https://organicbasics.com/de/products/mens-soft-touch-tee-black
+  - titel: "Organic Basics: Soft Touch Boxy Tee"
+    url: https://organicbasics.com/de/products/womens-soft-touch-boxy-tee-black
     hinweis: "Herstellerangaben zu Material und Ökobilanz"
   - titel: "Control Union: Regenagri"
     url: https://nl.controlunion.com/en/certification-program/regenagri/
@@ -145,7 +145,7 @@ Einschätzung: Beide sind weiter als der Rest. Was mir fehlt, ist bei beiden der
 
 <aside class="rand randzitat"><p>92,8 % des T-Shirts waren nach 24 Wochen im Boden abgebaut.</p><small>Herstellerangabe Marc Cain, Bodentest der Hohenstein Laboratories</small></aside>
 
-- **Lyocell (TENCEL™):** eine Faser aus Holz, sehr weich. Beim Shirt von Organic Basics werden laut Hersteller 99,8 % des Lösungsmittels zurückgewonnen. Die beigemischten 5 % Elasthan sind aber Kunststoff.
+- **Lyocell (TENCEL™):** eine Faser aus Holz, sehr weich. Beim Shirt von Organic Basics werden laut Hersteller über 99 % des Lösungsmittels zurückgewonnen. Die beigemischten 5 % Elasthan sind aber Kunststoff.
 - **Hanf:** wächst schnell und gilt als reißfest. Das Vaude-Shirt mischt ihn aber mit 35 % Polyester. Für den Kreislauf ist das die schlechteste Lösung im Vergleich.
 - **naNea:** ein Polyester, der sich laut Hersteller im Meerwasser zu über 93 % in 99 Tagen abbaut. NIKIN nutzt ihn. Er wird aber noch aus Erdöl hergestellt.
 - **Marc Cain** hat 2026 ein Shirt aus GOTS-Bio-Baumwolle gebracht, mit Nähgarn aus Lyocell, Etikett aus Baumwolle und Druckfarben nach Cradle-to-Cradle-Regeln. Im Bodentest der Hohenstein Laboratories waren nach 24 Wochen 92,8 % abgebaut, die Reste galten als unbedenklich (Herstellerangabe). Das ist der beste Beleg für ein abbaubares Shirt, den ich gefunden habe. Im Shop gibt es das Shirt aber nicht mehr, deshalb hat es keine eigene Produktseite.
@@ -178,12 +178,12 @@ Ganz so gibt es das heute nicht. Am nächsten kommen:
 | T-Shirt | Material | Siegel | Rücknahme | Preis |
 |---|---|---|---|---|
 | [Trigema C2C](/produkte/trigema-t-shirt-c2c/) | 100 % Bio-Baumwolle | Grüner Knopf, C2C abgelaufen | ja | 36 € |
-| [MELA AVAN](/produkte/mela-t-shirt-avan/) | 100 % Bio-Baumwolle | GOTS, Fairtrade, Grüner Knopf | nein | 17,99 € |
+| [MELA AVAN](/produkte/mela-t-shirt-avan/) | 100 % Bio-Baumwolle | GOTS, Fairtrade, Grüner Knopf | nein | 29,90 € |
 | [Armedangels JAAMES](/produkte/armedangels-jaames/) | 100 % Bio-Baumwolle | GOTS | nein | 29,90 € |
 | [Norrøna /29 Viking Patch](/produkte/norrona-29-cotton-viking-patch/) | 100 % Bio-Baumwolle | GOTS | nein | 54,95 € |
 | [Pier One 7er-Pack](/produkte/pier-one-t-shirt-7er/) | 100 % Baumwolle | Regenagri laut Zalando | nein | 5,17 € pro Stück |
 | [NIKIN TreeShirt Circular](/produkte/nikin-treeshirt-circular/) | 96 % naNea, 4 % Elasthan | C2C laut Hersteller | ja, mit Geld zurück | 79,90 CHF |
-| [Organic Basics Premium Tee](/produkte/organic-basics-premium-tee/) | 95 % Lyocell, 5 % Elasthan | keins | nein | 35 € |
+| [Organic Basics Soft Touch Boxy Tee](/produkte/organic-basics-soft-touch-boxy-tee/) | 95 % Lyocell, 5 % Elasthan | keins | nein | 44 € |
 | [Vaude Redmont Hemp](/produkte/vaude-redmont-hemp/) | Hanf, Polyester, Lyocell | Grüner Knopf, Green Shape | nein | 34,99 € |
 
 Zum Vergleich: Einfache Baumwoll-Shirts kosten bei großen Modeketten 7,99 bis 12,99 € (Stand November 2026).
@@ -200,6 +200,6 @@ Seit Januar 2025 müssen Alttextilien in der EU getrennt gesammelt werden. Kaput
 
 **„Lyocell ist ein Naturstoff.“** Lyocell entsteht aus Holz, wird aber in einem chemischen Verfahren hergestellt. Mit Elasthan gemischt passt es in keinen sauberen Kreislauf.
 
-**„Ein teures Shirt ist automatisch nachhaltiger.“** Nicht unbedingt. Das günstige MELA-Shirt hat mehr Siegel als manche teure Marke. Entscheidend ist, wie lange du es trägst.
+**„Ein teures Shirt ist automatisch nachhaltiger.“** Nicht unbedingt. Das MELA-Shirt hat für 29,90 € drei Siegel, das fast doppelt so teure Norrøna-Shirt nur eins. Entscheidend ist, wie lange du es trägst.
 
 **„Regenerativ ist besser als Bio.“** Das lässt sich nicht pauschal sagen. „Bio“ ist ein geschützter Begriff, „regenerativ“ nicht, und dafür gibt es noch keine einheitlichen Regeln.
