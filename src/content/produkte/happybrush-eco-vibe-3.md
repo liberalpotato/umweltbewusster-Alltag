@@ -43,10 +43,10 @@ pluspunkte:
   - "Köpfe aus Bambus"
   - "Günstigste elektrische im Check"
   - "Akku hält etwa vier Wochen"
+  - "Arbeitet beim Klimaschutz mit ClimatePartner zusammen"
 minuspunkte:
   - "Kein Kreislauf, Köpfe in den Restmüll"
   - "Akku nur über den Kundendienst"
-  - "Klimaausgleich nicht nachprüfbar"
 stand: 2026-11-29
 quellen:
   - titel: "Rossmann: happybrush StarterKit Schallzahnbürste Eco VIBE 3+"

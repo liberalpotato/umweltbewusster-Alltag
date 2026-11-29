@@ -4,16 +4,18 @@ marke: SURI
 bereich: bad-koerperpflege
 unterkategorie: elektrische-zahnbuersten
 beschreibung: "SURI im Check: Alu-Griff, Köpfe aus Maisstärke und Rizinus, Reparatur durch den Hersteller. Aber Akku nicht selbst tauschbar, Kopf-Rücknahme nur in UK und USA."
-kurz: "SURI aus London will die nachhaltige Alternative zu den großen Marken sein. Der Griff ist aus Aluminium, die Köpfe aus Pflanzenmaterial. SURI repariert defekte Zahnbürsten selbst und gibt sie aufbereitet weiter. Die kostenlose Rücknahme der Köpfe gibt es aber nur in Großbritannien und den USA."
+kurz: "Meine eigene Zahnbürste und mein Favorit. SURI aus London will die nachhaltige Alternative zu den großen Marken sein. Der Griff ist aus Aluminium, die Köpfe aus Pflanzenmaterial. SURI repariert defekte Zahnbürsten selbst und gibt sie aufbereitet weiter. Die kostenlose Rücknahme der Köpfe gibt es aber nur in Großbritannien und den USA."
 material: "Griff Aluminium, Köpfe aus Maisstärke, Borsten auf Rizinusöl-Basis, Kupferklammer, Lithium-Akku"
 preis: "85 €, 3 Bürstenköpfe 17,35 €, Versand nach Deutschland 10 £ (trysuri.com, November 2026)"
 shop:
   name: trysuri.com
   url: https://www.trysuri.com/en-de/pages/suri-sustainable-electric-toothbrush-lp_t_v2_uk
+foto: /produkte/suri-schallzahnbuerste.webp
+fotoAlt: "Meine SURI in Schwarz mit dem weißen Reise-Etui"
 kriterien:
   kreislauf:
     status: teilweise
-    text: "Der Ansatz stimmt: Der Alu-Griff soll lange halten, defekte Geräte repariert SURI und gibt sie aufbereitet weiter. Alte Köpfe schickt man gesammelt im Umschlag zurück, SURI macht daraus Granulat für neue Köpfe und trennt die Kupferklammer. Diese Rücknahme ist laut SURI aber nur in Großbritannien und den USA kostenlos. Für Deutschland fehlt sie."
+    text: "Der Ansatz stimmt: Der Alu-Griff soll lange halten, defekte Geräte repariert SURI und gibt sie aufbereitet weiter. Alte Köpfe schickt man gesammelt im Umschlag zurück, SURI macht daraus Granulat für neue Köpfe und trennt die Kupferklammer. Diese Rücknahme ist laut SURI aber nur in Großbritannien und den USA kostenlos. Für Deutschland fehlt sie. Ich habe selbst noch keine Köpfe zurückgeschickt."
   akku:
     status: teilweise
     text: "Du kannst den Akku nicht selbst tauschen. iFixit kritisiert: keine Anleitung, keine Ersatzteile. SURI tauscht den Akku aber selbst: Du schickst die Zahnbürste ein und bekommst einen aufbereiteten Griff. In der Garantie kostenlos, danach gegen eine Gebühr (Herstellerangabe)."
@@ -30,14 +32,14 @@ kriterien:
     status: teilweise
     text: "SURI erklärt Material, Reparatur und Kopf-Recycling ausführlich und ist B Corp. Wo die Zahnbürste hergestellt wird, steht nicht da. Woraus der Akku besteht, auch nicht."
   verpackung:
-    status: teilweise
-    text: "SURI nennt eine vollständig recycelbare Verpackung und einen kompostierbaren Rücksende-Umschlag (Herstellerangabe). Wie das Paket wirklich ankommt, habe ich nicht geprüft."
+    status: gut
+    text: "Meine SURI kam ganz normal in einem farbigen Karton. SURI nennt die Verpackung vollständig recycelbar und den Rücksende-Umschlag für Köpfe kompostierbar (Herstellerangabe)."
   preis:
     status: fehlt
     text: "Gerät 85 € und 20 Köpfe zu je 5,78 € ergeben in 5 Jahren rund 200 €, dazu Versand. Normale Handzahnbürsten aus dem Drogeriemarkt kosten in 5 Jahren laut Öko-Test 11 bis 66 €."
   handhabung:
     status: gut
-    text: "Der Akku hält laut SURI 3 bis 5 Wochen. Klein und leicht, iFixit lobt sie als gut für Reisen. Es gibt ein Reise-Etui mit USB-C-Ladung."
+    text: "Der Akku hält laut SURI 3 bis 5 Wochen. Klein und leicht, iFixit lobt sie als gut für Reisen. Ich nutze sie seit drei Monaten mit dem Reise-Etui, das per USB-C lädt und mit UV-Licht reinigt. Beim Putzen fühlt sie sich für mich gleich an wie jede andere elektrische Zahnbürste."
 pluspunkte:
   - "Langlebiger Griff aus Aluminium"
   - "Köpfe aus Pflanzenmaterial"

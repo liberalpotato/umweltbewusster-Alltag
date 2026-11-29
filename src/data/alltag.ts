@@ -111,8 +111,31 @@ export const alltagsBereiche: AlltagsBereich[] = [
     farbe: 'himmel',
     aktiv: true,
     unterkategorien: [
-      { slug: 'elektrische-zahnbuersten', name: 'Elektrische Zahnbürsten' },
-      { slug: 'handzahnbuersten', name: 'Handzahnbürsten' },
+      {
+        slug: 'elektrische-zahnbuersten',
+        name: 'Elektrische Zahnbürsten',
+        wunsch: {
+          text: 'Das Wichtigste zuerst: Eine Zahnbürste muss die Zähne zuverlässig sauber machen. Erst danach kommt die Nachhaltigkeit. Ideal ist ein Griff, der viele Jahre hält, und Köpfe, die in einen echten Kreislauf gehen.',
+          schritte: [
+            'Die Zahnbürste macht die Zähne zuverlässig sauber.',
+            'Der Griff hält viele Jahre, den Akku tauschst du selbst.',
+            'Alte Köpfe schickst du dem Hersteller zurück, und er macht daraus neue. Alles bleibt im technischen Kreislauf.',
+            'Auch möglich: Die Köpfe gehen in den biologischen Kreislauf, nur der Griff bleibt im technischen.',
+          ],
+        },
+      },
+      {
+        slug: 'handzahnbuersten',
+        name: 'Handzahnbürsten',
+        wunsch: {
+          text: 'Auch hier gilt: Die Zahnbürste muss die Zähne zuverlässig sauber machen, erst danach kommt die Nachhaltigkeit. Für Reisen ist eine Handzahnbürste meistens praktischer.',
+          schritte: [
+            'Die Zahnbürste macht die Zähne zuverlässig sauber.',
+            'Der Griff hält lange, nur der Kopf wird getauscht.',
+            'Alte Köpfe gehen in einen echten Kreislauf: zurück zum Hersteller oder in den biologischen Kreislauf.',
+          ],
+        },
+      },
     ],
   },
   {

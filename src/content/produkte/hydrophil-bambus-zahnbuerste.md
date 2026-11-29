@@ -22,7 +22,7 @@ kriterien:
     text: "Eine Zahnbürste hält wie jede andere etwa drei Monate. Bambus muss nach dem Putzen gut trocknen, sonst können sich Keime bilden (Öko-Test)."
   klima:
     status: fehlt
-    text: "hydrophil nennt auf den Seiten, die ich gelesen habe, keine CO₂- oder Wasserzahlen und gleicht nichts aus. Laut Ökobilanz im British Dental Journal (2020) verursacht eine elektrische Zahnbürste aber etwa 11-mal so viel CO₂ wie eine aus Bambus."
+    text: "hydrophil nennt auf den Seiten, die ich gelesen habe, keine CO₂- oder Wasserzahlen und gleicht nichts aus."
   transparenz:
     status: teilweise
     text: "Das Material ist klar benannt. Wo die Zahnbürste hergestellt wird, steht nicht da."
@@ -54,7 +54,7 @@ quellen:
     hinweis: "Griff Bambus, Borsten biobasiertes Nylon auf Rizinusöl-Basis. Herstellerangabe."
   - titel: "Lyne et al. (2020): Ökobilanz von Zahnbürsten, British Dental Journal"
     url: https://doi.org/10.1038/s41415-020-1981-0
-    hinweis: "Zusammenfassung: Bambus und Wechselkopf am besten, elektrisch etwa 11-mal so viel CO₂ wie Bambus"
+    hinweis: "Zusammenfassung: Bambus und Wechselkopf mit der geringsten Umweltwirkung"
   - titel: "Öko-Test: Bambus & Co.: Tipps zum Kauf nachhaltiger Zahnbürsten"
     url: https://www.oekotest.de/kosmetik-wellness/Bambus-Co-Tipps-zum-Kauf-nachhaltiger-Zahnbuersten-_13102_1.html
     hinweis: "Borsten nicht abbaubar, Kopf getrennt entsorgen, Transportwege (BUND Hessen), gut trocknen"

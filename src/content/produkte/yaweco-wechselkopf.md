@@ -22,7 +22,7 @@ kriterien:
     text: "Der Griff hat keine Technik, die kaputtgehen kann, und kann nach meiner Einschätzung viele Jahre halten."
   klima:
     status: fehlt
-    text: "Yaweco nennt keine CO₂- oder Wasserzahlen und gleicht nichts aus. Eine Ökobilanz im British Dental Journal (2020) fand aber: Handzahnbürsten mit Wechselkopf und Bambus-Zahnbürsten haben die geringste Umweltwirkung, eine elektrische etwa 11-mal so viel CO₂ wie eine aus Bambus."
+    text: "Yaweco nennt keine CO₂- oder Wasserzahlen und gleicht nichts aus."
   transparenz:
     status: teilweise
     text: "Yaweco nennt die Materialien genau. Wo die Zahnbürste hergestellt wird und wie die Köpfe entsorgt werden sollen, steht nicht da. Vertrieben wird sie aus Bernau im Schwarzwald."
@@ -53,7 +53,7 @@ quellen:
     hinweis: "4 Köpfe 4,79 €, Versandgewicht 17 g"
   - titel: "Lyne et al. (2020): Ökobilanz von Zahnbürsten, British Dental Journal"
     url: https://doi.org/10.1038/s41415-020-1981-0
-    hinweis: "Zusammenfassung: Bambus und Wechselkopf am besten, elektrisch etwa 11-mal so viel CO₂ wie Bambus"
+    hinweis: "Zusammenfassung: Bambus und Wechselkopf mit der geringsten Umweltwirkung"
   - titel: "Öko-Test: Bambus & Co.: Tipps zum Kauf nachhaltiger Zahnbürsten"
     url: https://www.oekotest.de/kosmetik-wellness/Bambus-Co-Tipps-zum-Kauf-nachhaltiger-Zahnbuersten-_13102_1.html
   - titel: "Öko-Test: Was ist teurer: 5 Jahre Elektro-Zahnbürste oder 5 Jahre Hand-Zahnbürste?"
