@@ -1,0 +1,49 @@
+---
+import Base from '../../layouts/Base.astro';
+import SeitenKopf from '../../components/SeitenKopf.astro';
+import ErfahrungKarte from '../../components/ErfahrungKarte.astro';
+import Icon from '../../components/Icon.astro';
+import { alltagsBereiche } from '../../data/alltag';
+import { sichtbareErfahrungen } from '../../data/inhalte';
+
+const berichte = await sichtbareErfahrungen();
+const gruppen = [
+  ...alltagsBereiche.map((b) => ({ slug: b.slug, name: b.name, farbe: b.farbe, berichte: berichte.filter((e) => e.data.bereich === b.slug) })),
+  { slug: 'weitere', name: 'Weitere Produkte', farbe: 'mint' as const, berichte: berichte.filter((e) => !e.data.bereich) },
+].filter((g) => g.berichte.length > 0);
+---
+
+<Base titel="Erfahrungen von Lesern" beschreibung="Erfahrungsberichte von Leserinnen und Lesern: Wie halten Produkte im Alltag, wie reagieren Hersteller bei Reparatur, Rückgabe und Entsorgung?" weit>
+  <SeitenKopf
+    slot="kopf"
+    farbe="orange"
+    rubrik="Mitmachen"
+    titel="Erfahrungen von Leserinnen und Lesern"
+    lead="Wie hält ein Produkt wirklich? Wie reagiert der Hersteller, wenn etwas kaputtgeht? Hier berichten Menschen aus ihrem Alltag. So wächst die Produktliste Stück für Stück."
+    icon="stimme"
+  >
+    <div class="knopf-reihe">
+      <a class="knopf knopf-hell" href="/erfahrung-teilen/">Eigene Erfahrung teilen <Icon name="pfeil" size={18} /></a>
+    </div>
+  </SeitenKopf>
+
+  {gruppen.length === 0 ? (
+    <div class="leer-karte seiten-start">
+      <p>Noch gibt es hier keine Berichte. Mach den Anfang: <a href="/erfahrung-teilen/">Teile deine Erfahrung</a> mit einem Produkt, egal welchem.</p>
+    </div>
+  ) : (
+    gruppen.map((g) => (
+      <section class={`farbe-${g.farbe}`} aria-labelledby={`gruppe-${g.slug}`}>
+        <div class="abschnitt-kopf">
+          <h2 id={`gruppe-${g.slug}`}>{g.name}</h2>
+          <p>{g.berichte.length} {g.berichte.length === 1 ? 'Bericht' : 'Berichte'}</p>
+        </div>
+        <div class="erfahrungen-liste">
+          {g.berichte.map((e) => <ErfahrungKarte eintrag={e} />)}
+        </div>
+      </section>
+    ))
+  )}
+
+  <p class="hinweis">Alle Berichte sind persönliche Erfahrungen. Ich lese jeden Bericht, kürze und korrigiere ihn bei Bedarf und veröffentliche ihn erst nach Zustimmung der Person. Die Punktzahlen auf den Produktseiten vergebe nur ich nach meinen Kriterien.</p>
+</Base>

@@ -697,3 +697,65 @@ main.breite .artikel-text ol li { margin-bottom: 0.4rem; }
 .wunsch-schritte { margin: 0.4rem 0 0.8rem; padding-left: 1.4rem; }
 .wunsch-schritte li { margin: 0.25rem 0; }
 .wunsch-kasten .wunsch-hinweis { margin: 0; font-size: 0.92rem; opacity: 0.85; }
+
+/* ---------- Erfahrungsberichte von Lesern (2026-11-29) ---------- */
+.mitmach-schritte { list-style: none; counter-reset: mitmach; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 0.75rem; margin: 0 0 2rem; padding: 0; }
+.mitmach-schritte li { counter-increment: mitmach; position: relative; padding: 1rem 1.1rem 1rem 3.4rem; border-radius: 18px; background: var(--b-hell); font-size: 0.95rem; line-height: 1.45; }
+.mitmach-schritte li::before { content: counter(mitmach); position: absolute; left: 1rem; top: 0.95rem; display: grid; place-items: center; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--b); color: var(--b-auf); font-family: var(--titel-schrift); font-weight: 800; }
+.mitmach-schritte strong { display: block; font-family: var(--titel-schrift); font-size: 1.05rem; }
+
+.formular { display: grid; gap: 1.5rem; }
+.formular fieldset { margin: 0; padding: 1.25rem 1.25rem 1.4rem; border: 3px solid var(--tinte); border-radius: 22px; background: var(--karte); box-shadow: 5px 5px 0 var(--tinte); display: grid; gap: 1rem; min-width: 0; }
+.formular legend { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.2rem 0.8rem; border-radius: 999px; background: var(--b); color: var(--b-auf); font-family: var(--titel-schrift); font-weight: 750; font-size: 1.05rem; }
+.feld-reihe { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+.feld { display: grid; gap: 0.35rem; min-width: 0; }
+.feld > span { font-weight: 600; font-size: 0.95rem; }
+.stern { font-style: normal; font-weight: 800; color: var(--orange); margin-left: 0.15rem; }
+.formular input:not([type=checkbox]):not([type=file]), .formular select, .formular textarea { width: 100%; padding: 0.65rem 0.8rem; border: 2px solid var(--linie); border-radius: 12px; background: var(--grund); color: var(--text); font: inherit; font-size: 1rem; }
+.formular textarea { resize: vertical; line-height: 1.5; }
+.formular textarea[name=erfahrung] { min-height: 16rem; }
+.formular input:focus, .formular select:focus, .formular textarea:focus { outline: 3px solid var(--b); outline-offset: 1px; border-color: var(--tinte); }
+.formular input[type=file] { width: 100%; font: inherit; font-size: 0.9rem; }
+.foto-felder { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 0.75rem; }
+.foto-feld { padding: 0.85rem; border: 2px dashed var(--linie); border-radius: 14px; background: var(--b-hell); }
+.feld-hilfe { margin: 0; font-size: 0.92rem; color: var(--text-leise); }
+.feld-hilfe:empty { display: none; }
+#foto-meldung { color: var(--fehlt); font-weight: 600; }
+.haken-feld { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.65rem; align-items: start; font-size: 0.95rem; line-height: 1.5; }
+.haken-feld input { width: 1.3rem; height: 1.3rem; margin-top: 0.15rem; accent-color: var(--b); }
+.mehr-fragen { display: grid; gap: 1rem; }
+.mehr-fragen summary { cursor: pointer; font-weight: 650; color: var(--b-ton); }
+.mehr-fragen[open] summary { margin-bottom: 1rem; }
+.mehr-fragen .feld + .feld { margin-top: 1rem; }
+.falle { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.formular button[type=submit] { justify-self: start; font-size: 1.05rem; cursor: pointer; }
+.formular button[disabled] { opacity: 0.7; cursor: wait; }
+@media (prefers-color-scheme: dark) { .formular fieldset { border-color: var(--linie); box-shadow: 5px 5px 0 var(--linie); } }
+
+.erfahrungen-liste { display: grid; gap: 1.25rem; }
+.erfahrung { position: relative; padding: 1.4rem 1.5rem 1.25rem; border: 3px solid var(--tinte); border-radius: 22px; background: var(--karte); box-shadow: 5px 5px 0 var(--tinte); }
+@media (prefers-color-scheme: dark) { .erfahrung { border-color: var(--linie); box-shadow: 5px 5px 0 var(--linie); } }
+.erfahrung-kopf { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1rem; align-items: start; }
+.erfahrung-symbol { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 14px; background: var(--b); color: var(--b-auf); }
+.erfahrung-kopf h3 { margin: 0.1rem 0 0.25rem; font-size: 1.3rem; }
+.erfahrung .produkt-marke { color: var(--b-ton) !important; }
+.erfahrung-meta { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin: 0; font-size: 0.88rem; color: var(--text-leise); }
+.erfahrung-wartet { display: inline-block; margin: 1rem 0 0; padding: 0.3rem 0.8rem; border-radius: 999px; background: var(--teil-hell); color: var(--teil); font-size: 0.85rem; font-weight: 650; }
+.erfahrung-bilder { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(7.5rem, 10.5rem)); gap: 0.75rem; margin: 1.1rem 0 0; padding: 0; }
+.erfahrung-bilder li { aspect-ratio: 1; display: grid; place-items: center; padding: 0.6rem; border-radius: 16px; background: var(--b-hell); }
+.erfahrung-bilder img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+.erfahrung-text { max-width: 46rem; margin-top: 0.75rem; }
+.erfahrung-text p { margin: 0.6rem 0; }
+.erfahrung-punkte { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 0.6rem; margin: 1rem 0 0; }
+.erfahrung-punkte div { padding: 0.7rem 0.9rem; border-radius: 14px; background: var(--flaeche); }
+.erfahrung-punkte dt { font-weight: 700; font-size: 0.85rem; color: var(--b-ton); }
+.erfahrung-punkte dd { margin: 0.15rem 0 0; font-size: 0.93rem; }
+.erfahrung-fuss { margin: 1rem 0 0; padding-top: 0.75rem; border-top: 1px solid var(--linie); font-size: 0.82rem; color: var(--text-leise); }
+.erfahrung-entwurf { top: -0.8rem; left: 1.25rem; }
+
+.teilen-kasten { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 1.5rem; margin: 1.5rem 0 0; padding: 1.25rem 1.5rem; border-radius: 22px; background: var(--orange-hell); border: 3px solid var(--tinte); box-shadow: 6px 6px 0 var(--tinte); }
+.teilen-kasten p { margin: 0; max-width: 40rem; }
+.teilen-kasten .knopf { margin: 0; }
+@media (prefers-color-scheme: dark) { .teilen-kasten { border-color: var(--orange-ton); box-shadow: 6px 6px 0 var(--orange-ton); } }
+main > .teilen-kasten { margin-top: 2.5rem; }
+@media (max-width: 26rem) { .kopf ul { gap: 0; } .kopf nav a { padding: 0.3rem 0.4rem; font-size: 0.86rem; } }

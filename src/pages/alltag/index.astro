@@ -22,4 +22,9 @@ const anzahl = (slug: string) => produkte.filter((p) => p.data.bereich === slug)
       <li><BereichKachel bereich={b} anzahlProdukte={anzahl(b.slug)} /></li>
     ))}
   </ul>
+
+  <div class="teilen-kasten farbe-orange">
+    <p><strong>Dein Produkt fehlt?</strong> Teile deine Erfahrung mit einem Produkt, egal welchem. So wächst die Liste Stück für Stück.</p>
+    <a class="knopf knopf-hell" href="/erfahrung-teilen/">Erfahrung teilen <Icon name="pfeil" size={18} /></a>
+  </div>
 </Base>

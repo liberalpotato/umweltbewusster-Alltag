@@ -1,0 +1,205 @@
+---
+import Base from '../../layouts/Base.astro';
+import SeitenKopf from '../../components/SeitenKopf.astro';
+import Icon from '../../components/Icon.astro';
+import { alltagsBereiche } from '../../data/alltag';
+import { erfahrungsPunkte } from '../../data/inhalte';
+---
+
+<Base titel="Erfahrung teilen" beschreibung="Teile deine Erfahrung mit einem Produkt: Haltbarkeit, Reparatur, Rückgabe, Entsorgung. Jede Erfahrung hilft anderen, nachhaltiger einzukaufen.">
+  <SeitenKopf
+    slot="kopf"
+    farbe="orange"
+    rubrik="Mitmachen"
+    titel="Teile deine Erfahrung"
+    lead="Egal welches Produkt, egal welche Marke: Erzähl, wie umweltbewusst es sich im Alltag geschlagen hat. Jede Erfahrung ist wertvoll, auch eine halbe Geschichte."
+    icon="stimme"
+    klein
+  />
+
+  <div class="seiten-start farbe-orange">
+    <ol class="mitmach-schritte" aria-label="So läuft es ab">
+      <li><strong>Du schreibst</strong> Erzähl von deiner Erfahrung, gern mit Fotos.</li>
+      <li><strong>Ich bearbeite</strong> Ich kürze bei Bedarf und stelle die Fotos frei: Nur das Produkt bleibt, der Hintergrund kommt weg.</li>
+      <li><strong>Du sagst Ja</strong> Ich frage dich, ob alles so passt. Erst mit deinem Ja erscheint der Bericht.</li>
+    </ol>
+
+    <form
+      class="formular"
+      name="erfahrungsbericht"
+      method="POST"
+      action="/erfahrung-teilen/danke/"
+      enctype="multipart/form-data"
+      data-netlify="true"
+      netlify-honeypot="hinweis-feld"
+    >
+      <input type="hidden" name="form-name" value="erfahrungsbericht" />
+      <input type="hidden" name="produktseite" value="" />
+      <p class="falle" aria-hidden="true">
+        <label>Bitte leer lassen: <input name="hinweis-feld" tabindex="-1" autocomplete="off" /></label>
+      </p>
+
+      <fieldset>
+        <legend>Um welches Produkt geht es?</legend>
+        <div class="feld-reihe">
+          <label class="feld">
+            <span>Produkt oder Dienstleistung <em class="stern" aria-hidden="true">*</em></span>
+            <input name="produkt" required maxlength="150" placeholder="z. B. Winterjacke, Zahnbürste, Schuhreparatur" />
+          </label>
+          <label class="feld">
+            <span>Marke oder Hersteller <em class="stern" aria-hidden="true">*</em></span>
+            <input name="marke" required maxlength="100" placeholder="z. B. Vaude" />
+          </label>
+        </div>
+        <div class="feld-reihe">
+          <label class="feld">
+            <span>Bereich</span>
+            <select name="bereich">
+              <option value="">Bitte wählen</option>
+              {alltagsBereiche.map((b) => <option value={b.slug}>{b.name}</option>)}
+              <option value="anderes">Etwas anderes</option>
+            </select>
+          </label>
+          <label class="feld">
+            <span>Gekauft bei</span>
+            <input name="verkaeufer" maxlength="100" placeholder="Shop oder Laden, falls wichtig" />
+          </label>
+        </div>
+        <label class="feld">
+          <span>Wie lange nutzt du es schon?</span>
+          <input name="nutzung" maxlength="80" placeholder="z. B. seit 2 Jahren, fast täglich" />
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Deine Erfahrung</legend>
+        <label class="feld">
+          <span>Erzähl frei heraus, wie es war <em class="stern" aria-hidden="true">*</em></span>
+          <textarea name="erfahrung" required rows="12" maxlength="8000" placeholder="Was hat dich überzeugt, was hat dich geärgert? Wie hat der Hersteller reagiert, als etwas kaputtging? Wie lief eine Rückgabe? Wohin mit dem Produkt am Ende? Alles rund um die Umwelt zählt."></textarea>
+        </label>
+        <label class="haken-feld">
+          <input type="checkbox" name="wartet-auf-antwort" value="ja" />
+          <span>Ich warte noch auf eine Antwort des Herstellers oder Verkäufers. (Kein Problem, das ist auch eine Erfahrung.)</span>
+        </label>
+
+        <details class="mehr-fragen">
+          <summary>Möchtest du zu einzelnen Punkten etwas sagen? (freiwillig)</summary>
+          {erfahrungsPunkte.map((p) => (
+            <label class="feld">
+              <span>{p.name}</span>
+              <textarea name={p.key} rows="3" maxlength="1500" placeholder={p.frage}></textarea>
+            </label>
+          ))}
+        </details>
+      </fieldset>
+
+      <fieldset>
+        <legend><Icon name="kamera" size={22} /> Fotos (sehr willkommen)</legend>
+        <p class="feld-hilfe">Fotos helfen anderen sehr, zum Beispiel vom Produkt, von einer Naht, die gerissen ist, oder von der Verpackung. Bitte nur eigene Fotos und keine Personen. Keine Sorge wegen des Hintergrunds: Ich stelle das Produkt frei und frage dich vor der Veröffentlichung, ob es so passt.</p>
+        <div class="foto-felder">
+          {[1, 2, 3].map((n) => (
+            <label class="feld foto-feld">
+              <span>Foto {n}</span>
+              <input type="file" name={`foto${n}`} accept="image/*" />
+            </label>
+          ))}
+        </div>
+        <p class="feld-hilfe" id="foto-meldung" role="status"></p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Wer bist du?</legend>
+        <div class="feld-reihe">
+          <label class="feld">
+            <span>Vorname oder Spitzname</span>
+            <input name="name" maxlength="60" autocomplete="given-name" placeholder="Leer lassen = anonym" />
+          </label>
+          <label class="feld">
+            <span>E-Mail oder Handynummer <em class="stern" aria-hidden="true">*</em></span>
+            <input name="kontakt" required maxlength="120" autocomplete="email" placeholder="Wird nie veröffentlicht" />
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset class="einwilligung">
+        <legend>Deine Zustimmung (freiwillig)</legend>
+        <label class="haken-feld">
+          <input type="checkbox" name="zustimmung-rueckfrage" value="ja" />
+          <span>Ich bin einverstanden, dass Florian mich über die angegebene E-Mail-Adresse oder Handynummer kontaktiert. Bericht und Fotos werden erst veröffentlicht, wenn er mich gefragt und ich zugestimmt habe.</span>
+        </label>
+        <label class="haken-feld">
+          <input type="checkbox" name="zustimmung-fotos" value="ja" />
+          <span>Die Fotos habe ich selbst gemacht, und es sind keine Personen darauf zu erkennen. Text und Fotos dürfen gekürzt, korrigiert und freigestellt auf umweltbewusster-alltag.de gezeigt werden. Ich kann jederzeit verlangen, dass alles gelöscht wird.</span>
+        </label>
+        <p class="feld-hilfe">Auch ohne Häkchen frage ich dich, bevor etwas veröffentlicht wird. Mehr dazu in der <a href="/datenschutz/#erfahrungsberichte">Datenschutzerklärung</a>.</p>
+      </fieldset>
+
+      <p class="feld-hilfe"><span class="stern">*</span> Pflichtfeld</p>
+      <button class="knopf knopf-hell" type="submit">Erfahrung abschicken <Icon name="pfeil" size={18} /></button>
+    </form>
+  </div>
+</Base>
+
+<script>
+  // Produkt vorausfüllen, wenn man von einer Produktseite kommt (?produkt=…&marke=…&bereich=…&seite=…).
+  const form = document.querySelector<HTMLFormElement>('form.formular');
+  if (form) {
+    const p = new URLSearchParams(location.search);
+    const setze = (name: string, wert: string | null) => {
+      const feld = form.elements.namedItem(name) as HTMLInputElement | HTMLSelectElement | null;
+      if (feld && wert) feld.value = wert.slice(0, 150);
+    };
+    setze('produkt', p.get('produkt'));
+    setze('marke', p.get('marke'));
+    setze('bereich', p.get('bereich'));
+    setze('produktseite', p.get('seite'));
+
+    // Fotos vor dem Hochladen verkleinern: Netlify nimmt höchstens 8 MB pro Einsendung an.
+    const GRENZE = 7.5 * 1024 * 1024;
+    const meldung = document.getElementById('foto-meldung');
+    const verkleinern = async (datei: File): Promise<File> => {
+      if (!datei.type.startsWith('image/') || datei.size < 900 * 1024) return datei;
+      try {
+        const bild = await createImageBitmap(datei);
+        const faktor = Math.min(1, 2000 / Math.max(bild.width, bild.height));
+        const leinwand = document.createElement('canvas');
+        leinwand.width = Math.round(bild.width * faktor);
+        leinwand.height = Math.round(bild.height * faktor);
+        leinwand.getContext('2d')!.drawImage(bild, 0, 0, leinwand.width, leinwand.height);
+        const blob = await new Promise<Blob | null>((ok) => leinwand.toBlob(ok, 'image/jpeg', 0.85));
+        if (!blob || blob.size >= datei.size) return datei;
+        return new File([blob], datei.name.replace(/\.[^.]+$/, '') + '.jpg', { type: 'image/jpeg' });
+      } catch {
+        return datei; // z. B. HEIC in Browsern, die es nicht lesen können
+      }
+    };
+
+    let fertig = false;
+    form.addEventListener('submit', async (e) => {
+      if (fertig) return;
+      e.preventDefault();
+      const knopf = form.querySelector<HTMLButtonElement>('button[type=submit]');
+      if (knopf) { knopf.disabled = true; knopf.textContent = 'Wird gesendet …'; }
+      let summe = 0;
+      for (const feld of form.querySelectorAll<HTMLInputElement>('input[type=file]')) {
+        const datei = feld.files?.[0];
+        if (!datei) continue;
+        const klein = await verkleinern(datei);
+        if (klein !== datei) {
+          const dt = new DataTransfer();
+          dt.items.add(klein);
+          feld.files = dt.files;
+        }
+        summe += klein.size;
+      }
+      if (summe > GRENZE) {
+        if (meldung) meldung.textContent = 'Die Fotos sind zusammen leider zu groß (höchstens etwa 7 MB). Bitte lass ein Foto weg oder wähle kleinere Fotos.';
+        if (knopf) { knopf.disabled = false; knopf.textContent = 'Erfahrung abschicken'; }
+        meldung?.scrollIntoView({ block: 'center' });
+        return;
+      }
+      fertig = true;
+      form.submit();
+    });
+  }
+</script>

@@ -23,6 +23,27 @@ export async function sichtbareProdukte() {
   });
 }
 
+/**
+ * Sichtbare Leserberichte, neueste zuerst. Live nur mit Zusage der Person und ohne Entwurf.
+ * Optional nur die Berichte zu einer Produktseite.
+ */
+export async function sichtbareErfahrungen(produktSeite?: string) {
+  const alle = await getCollection('erfahrungen', ({ data }) => {
+    if (produktSeite && data.produktSeite !== produktSeite) return false;
+    return zeigeEntwuerfe || (data.zusage && !data.entwurf);
+  });
+  return alle.sort((a, b) => b.data.eingereicht.getTime() - a.data.eingereicht.getTime());
+}
+
+/** Fragen des Formulars zu einzelnen Punkten, auch für die Anzeige der Berichte. */
+export const erfahrungsPunkte = [
+  { key: 'haltbarkeit', name: 'Haltbarkeit', frage: 'Wie lange hat es gehalten? Was ist kaputtgegangen?' },
+  { key: 'reparatur', name: 'Reparatur', frage: 'Konntest du es reparieren oder reparieren lassen? Wie hat der Hersteller reagiert?' },
+  { key: 'rueckgabe', name: 'Rückgabe, Garantie, Reklamation', frage: 'Wie lief eine Rückgabe oder Reklamation beim Hersteller oder Verkäufer?' },
+  { key: 'entsorgung', name: 'Entsorgung und Rücknahme', frage: 'Wohin damit am Ende? Nimmt der Hersteller es zurück?' },
+  { key: 'verpackung', name: 'Verpackung und Versand', frage: 'Wie kam es verpackt an? Viel Plastik?' },
+] as const;
+
 export function datum(d: Date): string {
   return d.toLocaleDateString('de-DE', { month: 'long', year: 'numeric' });
 }

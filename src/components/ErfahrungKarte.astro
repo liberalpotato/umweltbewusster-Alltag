@@ -1,0 +1,67 @@
+---
+/**
+ * Ein Erfahrungsbericht einer Leserin oder eines Lesers.
+ * Text und Fotos sind von Florian geprüft, gekürzt und freigegeben (siehe CLAUDE.md).
+ */
+import { render, type CollectionEntry } from 'astro:content';
+import Icon from './Icon.astro';
+import { findeBereich } from '../data/alltag';
+import { erfahrungsPunkte } from '../data/inhalte';
+
+interface Props {
+  eintrag: CollectionEntry<'erfahrungen'>;
+  /** Auf der Produktseite ist das Produkt klar, dann nur der Name der Person als Titel. */
+  ohneProdukt?: boolean;
+}
+const { eintrag, ohneProdukt = false } = Astro.props;
+const d = eintrag.data;
+const { Content } = await render(eintrag);
+const bereich = d.bereich ? findeBereich(d.bereich) : undefined;
+const farbe = bereich?.farbe ?? 'mint';
+const punkte = erfahrungsPunkte.flatMap((p) => (d.punkte[p.key] ? [{ name: p.name, text: d.punkte[p.key] as string }] : []));
+const wer = d.name ?? 'Leserin oder Leser';
+const wann = d.eingereicht.toLocaleDateString('de-DE', { month: 'long', year: 'numeric' });
+---
+
+<article class:list={['erfahrung', `farbe-${farbe}`]} id={`bericht-${eintrag.id}`}>
+  {(!d.zusage || d.entwurf) && (
+    <p class="entwurf-hinweis erfahrung-entwurf">{d.zusage ? 'Entwurf' : 'Zusage fehlt noch'}: nur in der Vorschau</p>
+  )}
+  <header class="erfahrung-kopf">
+    <span class="erfahrung-symbol"><Icon name="stimme" size={26} /></span>
+    <div>
+      {!ohneProdukt && <p class="produkt-marke">{d.marke}</p>}
+      <h3>{ohneProdukt ? `Erfahrung von ${wer}` : d.produkt}</h3>
+      <p class="erfahrung-meta">
+        {!ohneProdukt && <span>von {wer}</span>}
+        <span>{wann}</span>
+        {d.nutzung && <span>Genutzt: {d.nutzung}</span>}
+        {d.verkaeufer && <span>Gekauft bei: {d.verkaeufer}</span>}
+      </p>
+    </div>
+  </header>
+
+  {d.wartetAufAntwort && <p class="erfahrung-wartet">Wartet noch auf eine Antwort des Herstellers oder Verkäufers.</p>}
+
+  {d.bilder.length > 0 && (
+    <ul class="erfahrung-bilder">
+      {d.bilder.map((b) => (
+        <li><img src={b.src} alt={b.alt} loading="lazy" width="320" height="320" /></li>
+      ))}
+    </ul>
+  )}
+
+  <div class="erfahrung-text">
+    <Content />
+  </div>
+
+  {punkte.length > 0 && (
+    <dl class="erfahrung-punkte">
+      {punkte.map((p) => (
+        <div><dt>{p.name}</dt><dd>{p.text}</dd></div>
+      ))}
+    </dl>
+  )}
+
+  <p class="erfahrung-fuss">Leserbericht, von mir gekürzt und mit Zustimmung veröffentlicht. Das ist eine persönliche Erfahrung, keine Bewertung nach meinen Kriterien.</p>
+</article>

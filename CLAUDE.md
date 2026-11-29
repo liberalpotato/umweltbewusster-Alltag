@@ -13,6 +13,16 @@ Technik: Astro 5, statisch, gehostet bei Netlify. `npm run build` muss fehlerfre
 - Wunschvorstellung: Jede Unterkategorie kann in `src/data/alltag.ts` ein Feld `wunsch` haben (Kasten „Meine Wunschvorstellung“ oben auf der Kategorieseite). Den Inhalt gibt nur Florian vor, nie selbst ausdenken (Florian, 2026-11-15). Im passenden Ratgeber dazu einen Abschnitt „Wie sähe der nachhaltigste … aus?“ mit echten Beispielen.
 - Produkte: `src/content/produkte/<marke-produkt>.md`. `entwurf: true` (Standard) zeigt ein Produkt nur lokal und in Netlify-Vorschauen.
 
+## Erfahrungsberichte von Lesern (Florian, 2026-11-29)
+
+Besucher schicken über `/erfahrung-teilen/` (Netlify Forms, Formular `erfahrungsbericht`) Berichte zu beliebigen Produkten, mit bis zu 3 Fotos. Florian bekommt dafür eine Mail und gibt die Einsendung an Claude weiter. Ablauf:
+
+1. Text kürzen und korrigieren (erlaubt), Stimme der Person behalten. Kein Bericht ist zu klein; auch „warte noch auf Antwort des Herstellers“ zählt (`wartetAufAntwort: true`).
+2. Fotos freistellen mit `werkzeuge/freistellen.py` (rembg), Ergebnis ansehen, nach `public/erfahrungen/` legen. Nur Fotos ohne Personen.
+3. Florian eine fertige Nachricht an die Person vorschlagen („Ist das so in Ordnung?“) mit Text und freigestellten Fotos. Florian schickt sie selbst ab.
+4. Datei nach `src/content/erfahrungen/_vorlage.md` anlegen. Kontaktdaten (E-Mail/Handy) nie ins Repo schreiben. `zusage: true` und `entwurf: false` erst, wenn Florian die Zustimmung der Person bestätigt.
+5. Berichte gesammelt als einen PR veröffentlichen (Netlify-Credits sparen). Gibt es eine passende Produktseite, `produktSeite` setzen. Leserberichte vergeben keine Punkte.
+
 ## Bevor ein Text entsteht
 
 Vor jedem Text, der veröffentlicht werden soll, Florian fragen, was ihm bei genau diesem Thema wichtig ist. Erst danach schreiben.

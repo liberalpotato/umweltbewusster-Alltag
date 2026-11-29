@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import SeitenKopf from '../components/SeitenKopf.astro';
 ---
 
-<Base titel="Datenschutz" beschreibung="Datenschutzerklärung von Umweltbewusster Alltag: keine Cookies, kein Tracking.">
+<Base titel="Datenschutz" beschreibung="Datenschutzerklärung von Umweltbewusster Alltag: keine Cookies, kein Tracking, Erfahrungsberichte nur mit Einwilligung.">
   <SeitenKopf slot="kopf" farbe="lila" titel="Datenschutzerklärung" lead="Keine Cookies, kein Tracking." klein />
   <div class="artikel artikel-text seiten-start farbe-lila">
   <h2>Verantwortlicher</h2>
@@ -11,12 +11,23 @@ import SeitenKopf from '../components/SeitenKopf.astro';
 
   <h2>Keine Cookies, kein Tracking</h2>
   <p>Diese Website setzt keine Cookies, verwendet keine Analyse- oder Werbedienste und bindet keine externen Schriften oder Inhalte Dritter ein.</p>
+  <p>Personenbezogene Daten verarbeite ich nur, wenn du mir schreibst oder einen Erfahrungsbericht schickst (siehe unten).</p>
 
   <h2>Hosting und Server-Logfiles</h2>
   <p>Die Website wird bei Netlify, Inc. (USA) gehostet. Beim Aufruf der Seite verarbeitet der Hoster technisch notwendige Daten wie IP-Adresse, Zeitpunkt, aufgerufene Seite und Browsertyp, um die Seite auszuliefern und vor Missbrauch zu schützen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren und stabilen Betrieb).</p>
 
   <h2>Kontakt per E-Mail</h2>
   <p>Wenn du mir schreibst, verwende ich deine Angaben nur, um deine Nachricht zu beantworten, und lösche sie, wenn sie nicht mehr gebraucht werden.</p>
+
+  <h2 id="erfahrungsberichte">Erfahrungsberichte und Fotos</h2>
+  <p>Wenn du über das Formular <a href="/erfahrung-teilen/">„Erfahrung teilen“</a> einen Bericht schickst, verarbeite ich diese Angaben: deinen Bericht, die Angaben zum Produkt, deine Fotos, deinen Vor- oder Spitznamen (freiwillig) und deine E-Mail-Adresse oder Handynummer.</p>
+  <ul>
+    <li><strong>Wozu:</strong> Ich prüfe den Bericht, kürze und korrigiere ihn bei Bedarf und stelle die Fotos frei (der Hintergrund wird entfernt). Danach frage ich dich über deine Kontaktdaten, ob ich ihn so veröffentlichen darf. Veröffentlicht werden nur Bericht, Produktangaben, die bearbeiteten Fotos und, wenn du ihn angibst, dein Vor- oder Spitzname. Deine Kontaktdaten erscheinen nie auf der Seite.</li>
+    <li><strong>Rechtsgrundlage:</strong> deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die du im Formular oder spätestens bei meiner Rückfrage gibst und jederzeit widerrufen kannst. Ohne dein Ja wird nichts veröffentlicht. Ein Widerruf gilt für die Zukunft: Ich lösche dann deinen Bericht und deine Fotos.</li>
+    <li><strong>Wo die Daten liegen:</strong> Das Formular läuft über Netlify Forms. Die Einsendung wird bei Netlify, Inc. (USA) gespeichert, und ich bekomme eine Benachrichtigung per E-Mail. Zum Bearbeiten nutze ich eine KI (Claude von Anthropic), die den Text kürzt und die Fotos freistellt. Veröffentlichte Berichte liegen im Quellcode der Seite bei GitHub, Inc. (USA). Deine Kontaktdaten kommen dort nicht hinein.</li>
+    <li><strong>Wie lange:</strong> Die Einsendung lösche ich bei Netlify, sobald der Bericht veröffentlicht oder abgelehnt ist, spätestens nach sechs Monaten. Veröffentlichte Berichte bleiben online, bis du die Löschung verlangst oder ich sie entferne.</li>
+    <li><strong>Spam-Schutz:</strong> Das Formular nutzt ein unsichtbares Feld, das nur Programme ausfüllen. Es gibt kein Captcha und keine Cookies.</li>
+  </ul>
 
   <h2>Deine Rechte</h2>
   <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Widerspruch und Datenübertragbarkeit sowie das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.</p>
