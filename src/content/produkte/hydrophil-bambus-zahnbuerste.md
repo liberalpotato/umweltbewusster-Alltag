@@ -10,6 +10,7 @@ preis: "2,99 € (Rossmann, November 2026)"
 shop:
   name: rossmann.de
   url: https://www.rossmann.de/de/gesundheit-hydrophil-zahnbuerste-premium-soft/p/4260397793862
+punkte: 7
 kriterien:
   kreislauf:
     status: teilweise
@@ -44,6 +45,7 @@ minuspunkte:
   - "Ganze Bürste alle drei Monate"
   - "Borsten nicht kompostierbar"
   - "Keine Angaben zu Herkunft und Verpackung"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Rossmann: hydrophil Zahnbürste Premium soft"

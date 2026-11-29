@@ -12,6 +12,7 @@ shop:
   url: https://www.trysuri.com/en-de/pages/suri-sustainable-electric-toothbrush-lp_t_v2_uk
 foto: /produkte/suri-schallzahnbuerste.webp
 fotoAlt: "Meine SURI in Schwarz mit dem weißen Reise-Etui"
+punkte: 7
 kriterien:
   kreislauf:
     status: teilweise
@@ -49,6 +50,7 @@ minuspunkte:
   - "Kopf-Rücknahme nur in UK und USA"
   - "Akku nicht selbst tauschbar, keine Ersatzteile"
   - "Versand aus Großbritannien"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "SURI: Sustainable Electric Toothbrush (deutscher Shop)"

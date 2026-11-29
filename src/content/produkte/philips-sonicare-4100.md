@@ -10,6 +10,7 @@ preis: "ab 53,55 € (Galaxus), 4 Bürstenköpfe C3 39,99 € (Rossmann, Novembe
 shop:
   name: galaxus.de
   url: https://www.galaxus.de/en/s6/product/philips-sonicare-4100-series-sonic-toothbrush-electric-toothbrush-36942464
+punkte: 3
 kriterien:
   kreislauf:
     status: fehlt
@@ -45,6 +46,7 @@ minuspunkte:
   - "Akku nicht zum Tausch gedacht"
   - "Teure Kunststoff-Köpfe ohne Rücknahme, rund 250 € in 5 Jahren"
   - "Keine Angaben zu Material und Herkunft"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Galaxus: Philips Sonicare 4100 Series"

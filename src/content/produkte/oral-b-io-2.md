@@ -10,6 +10,7 @@ preis: "49,99 €, 4 Bürstenköpfe 29,99 € (Rossmann, November 2026)"
 shop:
   name: rossmann.de
   url: https://www.rossmann.de/de/gesundheit-oral-b-io-series-2-elektrische-zahnbuerste-calm-pink/p/8700216615242
+punkte: 3
 kriterien:
   kreislauf:
     status: fehlt
@@ -46,6 +47,7 @@ minuspunkte:
   - "Köpfe aus Kunststoff, keine Rücknahme"
   - "Teure Ersatzköpfe: rund 200 € in 5 Jahren"
   - "Keine Angaben zu Material und Herkunft"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Rossmann: Oral-B iO Series 2"

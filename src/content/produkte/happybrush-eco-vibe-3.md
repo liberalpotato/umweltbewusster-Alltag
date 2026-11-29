@@ -10,6 +10,7 @@ preis: "49,99 €, 3 Bürstenköpfe 9,99 € (Rossmann, November 2026)"
 shop:
   name: rossmann.de
   url: https://www.rossmann.de/de/gesundheit-happybrush-starterkit-schallzahnbuerste-eco-vibe-3-allblack/p/4260486336086
+punkte: 6
 kriterien:
   kreislauf:
     status: fehlt
@@ -47,6 +48,7 @@ pluspunkte:
 minuspunkte:
   - "Kein Kreislauf, Köpfe in den Restmüll"
   - "Akku nur über den Kundendienst"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Rossmann: happybrush StarterKit Schallzahnbürste Eco VIBE 3+"

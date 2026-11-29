@@ -10,6 +10,7 @@ preis: "Griff 3,19 €, 4 Wechselköpfe 4,79 € (Violey, November 2026)"
 shop:
   name: violey.com
   url: https://www.violey.com/en/yaweco-replaceable-head-toothbrush-nylon-medium_p_50940.html
+punkte: 8
 kriterien:
   kreislauf:
     status: teilweise
@@ -43,6 +44,7 @@ pluspunkte:
 minuspunkte:
   - "Keine Rücknahme und kein Kompost für die Köpfe"
   - "Keine Angaben zu Herkunft und Verpackung"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Violey: Yaweco Zahnbürste mit Wechselkopf Nylon, mittel"

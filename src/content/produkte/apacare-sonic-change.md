@@ -10,6 +10,7 @@ preis: "78,99 €, 2 Bürstenköpfe 7,99 €, Akku-Tausch-Set 11,99 € (Rossman
 shop:
   name: rossmann.de
   url: https://www.rossmann.de/de/gesundheit-apacare-sonic-change-schallzahnbuerste/p/4260149350633
+punkte: 6
 kriterien:
   kreislauf:
     status: fehlt
@@ -46,6 +47,7 @@ minuspunkte:
   - "Keine Angaben zu Material, Herkunft und Entsorgung"
   - "Kein Kreislauf für Köpfe"
   - "Teurer als die anderen nachhaltigen"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Rossmann: ApaCare Sonic Change Schallzahnbürste"
