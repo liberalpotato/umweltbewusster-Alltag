@@ -7,6 +7,7 @@ beschreibung: "Fjällräven Greenland Re-Wool im Check: Jacke aus recycelter Wol
 kurz: "Eine Winterjacke, deren Außenstoff zu 80 % aus recycelter Wolle besteht. Fjällräven repariert in seinen Läden. Futter und Füllung sind aber aus Polyester, deshalb gibt es keinen Kreislauf. In Deutschland ist die Jacke zurzeit kaum zu bekommen."
 material: "Außen 80 % recycelte Wolle, 20 % Polyamid (zweiter Stoff 70 % Wolle, 15 % Polyester, 10 % Polyamid, 5 % andere), Verstärkungen G-1000 Eco (65 % Polyester, 35 % Baumwolle), Futter Fleece aus 100 % Polyester, Füllung 100 % Polyester"
 preis: "UVP 529,90 € (November 2026), in Deutschland zurzeit kaum lieferbar"
+punkte: 6
 kriterien:
   kreislauf:
     status: fehlt
@@ -33,8 +34,8 @@ kriterien:
     status: fehlt
     text: "UVP 529,90 €, im Ausverkauf zuletzt um 318 €. Gefütterte Winterjacken kosten bei großen Modeketten meist 39,99 bis 79,99 € (Stand November 2026). Das ist ein Vielfaches."
   aussehen:
-    status: offen
-    text: "Klassische Outdoorjacke mit Kapuze und Verstärkungen aus G-1000. Wie sie aussieht und sich trägt, beschreibe ich nach dem Praxistest."
+    status: teilweise
+    text: "Nicht besonders modern. Eine Wolljacke kann moderner aussehen, das zeigt Nordwolle: Dort sind Look und Schnitt besser. Wie sie sich trägt, beschreibe ich nach dem Praxistest."
 pluspunkte:
   - "Außenstoff zu 80 % aus recycelter Wolle"
   - "Reparatur im Laden, lebenslange Garantie (begrenzt)"

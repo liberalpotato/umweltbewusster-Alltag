@@ -10,6 +10,7 @@ preis: "380 € im Nordwolle-Shop (November 2026)"
 shop:
   name: nordwolle.com
   url: https://nordwolle.com/products/rasmus
+punkte: 8
 kriterien:
   kreislauf:
     status: teilweise
@@ -36,8 +37,8 @@ kriterien:
     status: fehlt
     text: "380 €. Gefütterte Steppjacken kosten bei großen Modeketten meist 39,99 bis 69,99 € (Stand November 2026). Das ist ein Vielfaches."
   aussehen:
-    status: offen
-    text: "Klassische Steppjacke in Nachtblau oder Nachtschwarz, Steppnaht in Grau oder Orange. Wie sie aussieht und sich trägt, beschreibe ich nach dem Praxistest."
+    status: gut
+    text: "Für eine Baumwolljacke sehr modern, auch der Schnitt. Von den nachhaltigen Jacken eine der am besten aussehenden. Wie sie sich trägt, beschreibe ich nach dem Praxistest."
 pluspunkte:
   - "Fast nur Naturfasern, kompostierbare Imprägnierung"
   - "Wolle bedrohter deutscher Schafrassen"

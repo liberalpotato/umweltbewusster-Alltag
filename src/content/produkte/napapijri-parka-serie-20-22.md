@@ -10,6 +10,7 @@ preis: "419,30 € statt 599 € im Napapijri-Shop (Angebot, November 2026)"
 shop:
   name: napapijri.com
   url: https://www.napapijri.com/de-de/products/parka-jacke-serie-20-22-np0a8ann941
+punkte: 2
 kriterien:
   kreislauf:
     status: fehlt
@@ -36,8 +37,8 @@ kriterien:
     status: fehlt
     text: "419,30 € im Angebot, sonst 599 €. Wasserdichte, gefütterte Parkas kosten bei großen Modeketten etwa 79,99 € (Stand November 2026)."
   aussehen:
-    status: offen
-    text: "Langer Parka mit abnehmbarer, gefütterter Kapuze. Wie er aussieht und sich trägt, beschreibe ich nach dem Praxistest."
+    status: gut
+    text: "Für einen Parka normal gut und modern. Wie er sich trägt, beschreibe ich nach dem Praxistest."
 pluspunkte:
   - "Füllung zu 70 % aus recyceltem Polyester"
   - "Ohne Daune"

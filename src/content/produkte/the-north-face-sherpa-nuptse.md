@@ -7,6 +7,7 @@ beschreibung: "The North Face Sherpa Nuptse im Check: recyceltes Polyester und r
 kurz: "Eine Daunenjacke mit Sherpa-Fleece von einer großen Outdoormarke, zum Vergleich. Ich trage sie seit zwei Jahren, und das Fleece ist stark verpillt. The North Face repariert inzwischen in deutschen Läden und nimmt alte Kleidung zurück. Die Jacke mischt aber Daune und Kunstfaser, und die Emissionen des Konzerns sinken nicht."
 material: "Außen Sherpa-Fleece aus 100 % recyceltem Polyester (240 g/m²), Füllung 600 Cuin recycelte Daune im Körper, Heatseeker Eco (70 % recyceltes Polyester) in Windschutzleiste, Taschen und Bündchen"
 preis: "Neu 300 € Listenpreis, älteres Modell, das ich bewusst zum Vergleich zeige"
+punkte: 1
 kriterien:
   kreislauf:
     status: fehlt
@@ -33,8 +34,8 @@ kriterien:
     status: fehlt
     text: "Neu 300 €. Gefütterte Steppjacken kosten bei großen Modeketten meist 39,99 bis 69,99 € (Stand November 2026). Das ist mehr als das Doppelte, obwohl The North Face selbst eine große Marke ist."
   aussehen:
-    status: fehlt
-    text: "Neu sah die Jacke gut aus. Nach zwei Jahren wirkt sie durch das Pilling sehr abgenutzt."
+    status: gut
+    text: "Sehr gutes, trendiges Aussehen. Nach zwei Jahren schadet das Pilling dem Look aber deutlich."
 pluspunkte:
   - "Recyceltes Polyester und recycelte Daune"
   - "Reparatur und Rücknahme in deutschen Läden"

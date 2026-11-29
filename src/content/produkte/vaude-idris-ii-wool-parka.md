@@ -10,6 +10,7 @@ preis: "470 € im Vaude-Shop (November 2026)"
 shop:
   name: vaude.com
   url: https://www.vaude.com/be/en/45013-idris-ii-wool-parka-men-s.html
+punkte: 6
 kriterien:
   kreislauf:
     status: fehlt
@@ -36,8 +37,8 @@ kriterien:
     status: fehlt
     text: "470 €. Wasserdichte, gefütterte Parkas kosten bei großen Modeketten etwa 79,99 € (Stand November 2026). Das ist ein Vielfaches."
   aussehen:
-    status: offen
-    text: "Langer Winterparka mit Kapuze. Wie er aussieht und sich trägt, beschreibe ich nach dem Praxistest."
+    status: fehlt
+    text: "Sieht für einen Parka sehr schlecht aus und hat keinen guten, modernen Schnitt. Wie er sich trägt, beschreibe ich nach dem Praxistest."
 pluspunkte:
   - "Füllung aus Bio-Wolle vom Bodensee"
   - "Eigene Reparaturwerkstatt in Deutschland"

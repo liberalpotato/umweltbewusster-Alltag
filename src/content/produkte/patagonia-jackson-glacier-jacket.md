@@ -10,6 +10,7 @@ preis: "499,99 € bei skatedeluxe, CHF 529 im Schweizer Patagonia-Shop (Novembe
 shop:
   name: skatedeluxe.com
   url: https://www.skatedeluxe.com/en/p/patagonia-jackson-glacier-jacket-black_p115712
+punkte: 7
 kriterien:
   kreislauf:
     status: fehlt
@@ -36,8 +37,8 @@ kriterien:
     status: fehlt
     text: "Rund 500 €. Wasserdichte, gefütterte Parkas kosten bei großen Modeketten etwa 79,99 € (Stand November 2026). Das ist ein Vielfaches."
   aussehen:
-    status: offen
-    text: "Klassische Daunenjacke mit Kapuze. Wie sie aussieht und sich trägt, beschreibe ich nach dem Praxistest."
+    status: gut
+    text: "Klassische Daunenjacke, sieht gut aus. Wie sie sich trägt, beschreibe ich nach dem Praxistest."
 pluspunkte:
   - "Fast nur Recyclingmaterial, PFAS-frei"
   - "Reparatur zurzeit kostenlos, Garantie ohne Zeitlimit"

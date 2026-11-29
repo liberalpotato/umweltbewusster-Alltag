@@ -10,6 +10,7 @@ preis: "325 € (Kaja) bis 350 € (Karl) im Nordwolle-Shop (November 2026)"
 shop:
   name: nordwolle.com
   url: https://nordwolle.com/products/cowboyjacke-herren
+punkte: 8
 kriterien:
   kreislauf:
     status: teilweise
@@ -36,8 +37,8 @@ kriterien:
     status: fehlt
     text: "325 bis 350 €. Gefütterte Jacken kosten bei großen Modeketten meist 39,99 bis 79,99 € (Stand November 2026). Das ist ein Vielfaches."
   aussehen:
-    status: offen
-    text: "Gerade geschnittene Walkjacke mit Teddykragen und Brusttaschen. Wie sie aussieht und sich trägt, beschreibe ich nach dem Praxistest."
+    status: gut
+    text: "Sehr gutes, modernes Aussehen. Wie sie sich trägt, beschreibe ich nach dem Praxistest."
 pluspunkte:
   - "Außen 100 % Wolle alter deutscher Schafrassen"
   - "Futter aus ungefärbter Wolle"

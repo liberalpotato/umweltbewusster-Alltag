@@ -10,6 +10,7 @@ preis: "99,95 € im Zara-Shop (November 2026)"
 shop:
   name: zara.com
   url: https://www.zara.com/de/de/mantel-in-regular-fit-mit-wolle-p02949001.html
+punkte: 1
 kriterien:
   kreislauf:
     status: fehlt
@@ -36,8 +37,8 @@ kriterien:
     status: gut
     text: "99,95 €. Zara ist selbst eine große Modekette. Zum Vergleich: Steppmäntel kosten bei großen Modeketten bis 99,99 € (Stand November 2026)."
   aussehen:
-    status: fehlt
-    text: "Neu sah der Mantel gut aus. Nach zwei Jahren wirkt er durch das Pilling sehr abgenutzt."
+    status: gut
+    text: "Sieht gut aus. Nach zwei Jahren schadet das Pilling dem Look aber deutlich."
 pluspunkte:
   - "Günstig"
   - "Reparatur, Second Hand und Spende über Zara Pre-Owned"

@@ -6,10 +6,11 @@ unterkategorie: jacken
 beschreibung: "Houdini Dunfri im Check: Steppjacke ganz aus recyceltem Polyester, mit Rücknahme zum Recycling und Reparatur, aber ohne CO₂-Zahlen."
 kurz: "Eine warme Steppjacke, bei der Außenstoff, Futter und Füllung aus demselben Material sind: recyceltes Polyester. Houdini nimmt sie am Ende zurück und recycelt sie. Repariert wird gegen Gebühr. Wie viel CO₂ Houdini verursacht, legt die Marke nicht offen."
 material: "Außenstoff und Futter Spinner Ripstop aus 100 % recyceltem Polyester, Füllung PrimaLoft Gold aus 100 % recyceltem Polyester, PFAS-freie Imprägnierung"
-preis: "300 € im Houdini-Shop (November 2026)"
+preis: "199,95 € statt 299,95 € bei Sport Conrad (November 2026)"
 shop:
-  name: houdinisportswear.com
-  url: https://houdinisportswear.com/en-de/mens-dunfri-jacket-820015
+  name: sport-conrad.com
+  url: https://www.sport-conrad.com/en/products/houdini-dunfri-insulated-jacket-men
+punkte: 4
 kriterien:
   kreislauf:
     status: teilweise
@@ -34,10 +35,10 @@ kriterien:
     text: "Houdini nennt das Verpackungsmaterial nicht. Wie die Jacke ankommt, sehe ich im Praxistest."
   preis:
     status: fehlt
-    text: "300 €. Gefütterte Steppjacken kosten bei großen Modeketten meist 39,99 bis 69,99 € (Stand November 2026). Das ist deutlich mehr als das Doppelte."
+    text: "UVP rund 300 €, im Angebot 199,95 €. Gefütterte Steppjacken kosten bei großen Modeketten meist 39,99 bis 69,99 € (Stand November 2026). Auch im Angebot ist das mehr als das Doppelte."
   aussehen:
-    status: offen
-    text: "Schlichte Steppjacke ohne Kapuze. Wie sie aussieht und sich trägt, beschreibe ich nach dem Praxistest."
+    status: fehlt
+    text: "Sieht nicht besonders gut aus und hat keinen guten Schnitt. Wie sie sich trägt, beschreibe ich nach dem Praxistest."
 pluspunkte:
   - "Außenstoff, Futter und Füllung aus demselben recycelten Material"
   - "Rücknahme zum Recycling seit 2007"
@@ -56,6 +57,9 @@ quellen:
   - titel: "Houdini: Recycling, the quest to eliminate waste"
     url: https://houdinisportswear.com/sv-eu/sustainability/recycling-the-quest-to-eliminate-waste
     hinweis: "Rücknahme in Läden und bei Händlern, Partner Teijin seit 2006"
+  - titel: "Sport Conrad: Houdini Dunfri Insulated Jacket Men"
+    url: https://www.sport-conrad.com/en/products/houdini-dunfri-insulated-jacket-men
+    hinweis: "Preis 199,95 € statt 299,95 €, abgerufen am 29.11.2026"
   - titel: "Houdini: Planetary Boundaries Assessment 2024 (PDF)"
     url: https://api.houdinisportswear.com/storage/BF31B6ABD66406A0FCEB1025D65A1FAB983B6EDDA828C4C062DEC456B7F1B1FF/1577b09df8b243d299ca1e2e8571d86a/pdf/media/0865e14a221d4c8ba67044ad28ca58b1/Houdini_Planetary_Boundaries_Assessment_2024.pdf
     hinweis: "PFAS-frei seit 2018, Rücknahme seit 2007, 85 % der Produkte recycelbar, keine eigenen CO₂-Zahlen"
