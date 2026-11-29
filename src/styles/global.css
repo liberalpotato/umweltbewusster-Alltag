@@ -608,6 +608,12 @@ a.bereich-kachel .mehr { color: var(--b-ton); }
 .seiten-kopf .fakten-zeile dt { color: inherit; opacity: 0.8; }
 .seiten-kopf .kein-affiliate { color: inherit; opacity: 0.85; }
 .seiten-kopf .entwurf-banner { margin: 1.25rem 0 0; display: inline-block; }
+/* Eigenes Produktfoto (freigestellt) auf schwarzem Grund im Seitenkopf */
+.produkt-kopf-rechts { display: grid; gap: 1.25rem; justify-items: center; width: 100%; }
+.produkt-foto { margin: 0; width: 100%; max-width: 22rem; padding: 1.25rem 1.25rem 0.75rem; border: 3px solid var(--tinte); border-radius: 22px; box-shadow: 6px 6px 0 var(--tinte); background: radial-gradient(circle at 50% 40%, #3b3532 0%, #1a1715 60%, #0d0c0b 100%); text-align: center; }
+.produkt-foto img { display: block; width: 100%; height: auto; max-height: 26rem; object-fit: contain; }
+.produkt-foto figcaption { margin-top: 0.5rem; font-size: 0.8rem; color: #d9d2cc; }
+@media (max-width: 56rem) { .produkt-kopf-rechts { justify-items: start; } }
 .seiten-kopf .bewertung-box { background: var(--karte); color: var(--text); border: 3px solid var(--tinte); box-shadow: 6px 6px 0 var(--tinte); border-radius: 22px; padding: 1.5rem 2rem; }
 @media (max-width: 56rem) { .seiten-kopf .bewertung-box { flex-direction: row; gap: 1.25rem; padding: 1rem 1.25rem; } .seiten-kopf .bewertung-titel { margin: 0; } }
 .knopf-hell { background: var(--sonne); color: var(--tinte); border: 3px solid var(--tinte); box-shadow: 4px 4px 0 var(--tinte); }
@@ -766,8 +772,5 @@ main > .teilen-kasten { margin-top: 2.5rem; }
 .produkt-fotos figcaption { margin-top: 0.5rem; font-size: 0.85rem; color: var(--text-leise); }
 .produkt-fotos li { display: block; position: relative; aspect-ratio: 1; }
 .produkt-fotos img { position: absolute; inset: 0.6rem; width: calc(100% - 1.2rem); height: calc(100% - 1.2rem); max-width: none; max-height: none; object-fit: contain; }
-.kopf-rechts-produkt { display: grid; gap: 1rem; justify-items: end; }
-.produkt-kopf-bild { display: block; width: 100%; max-width: 18rem; height: auto; filter: drop-shadow(0 6px 14px rgba(0,0,0,.25)); }
-@media (max-width: 56rem) { .kopf-rechts-produkt { justify-items: start; } .produkt-kopf-bild { max-width: 14rem; } }
 .produkt-karte-bild { display: block; position: relative; overflow: hidden; height: 9rem; margin: 0 0 0.75rem; border-radius: 14px; background: var(--b-hell); }
 .produkt-karte-bild img { position: absolute; inset: 0.5rem; width: calc(100% - 1rem); height: calc(100% - 1rem); max-width: none; max-height: none; object-fit: contain; }

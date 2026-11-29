@@ -12,6 +12,7 @@ Technik: Astro 5, statisch, gehostet bei Netlify. `npm run build` muss fehlerfre
 - Alltagsgegenstände (Bereiche, Unterkategorien, Florians Kriterien) stehen in `src/data/alltag.ts`. Bereiche mit `aktiv: false` erscheinen als „Kommt bald“.
 - Wunschvorstellung: Jede Unterkategorie kann in `src/data/alltag.ts` ein Feld `wunsch` haben (Kasten „Meine Wunschvorstellung“ oben auf der Kategorieseite). Den Inhalt gibt nur Florian vor, nie selbst ausdenken (Florian, 2026-11-15). Im passenden Ratgeber dazu einen Abschnitt „Wie sähe der nachhaltigste … aus?“ mit echten Beispielen.
 - Produkte: `src/content/produkte/<marke-produkt>.md`. `entwurf: true` (Standard) zeigt ein Produkt nur lokal und in Netlify-Vorschauen.
+- Produktfoto: `foto: /produkte/<id>.webp` und `fotoAlt`. Nur Florians eigene Fotos, freigestellt mit `werkzeuge/freistellen.py` (bei dunklen Produkten besser Modell `birefnet-general`), ohne Personen. Erscheint im Seitenkopf auf schwarzem Grund (Florian, 2026-11-29).
 
 ## Erfahrungsberichte von Lesern (Florian, 2026-11-29)
 

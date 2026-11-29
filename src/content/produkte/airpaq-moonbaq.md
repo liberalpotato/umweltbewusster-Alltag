@@ -49,9 +49,9 @@ minuspunkte:
   - "Keine CO₂-Zahlen"
   - "Wert des Gutscheins und Weg der Materialien unklar"
   - "Bei Airpaq gerade ausverkauft"
+foto: /produkte/airpaq-moonbaq-1.webp
+fotoAlt: "Airpaq Moonbaq in Schwarz von vorn, Halbmondform mit Gurt aus Sicherheitsgurt"
 bilder:
-  - src: /produkte/airpaq-moonbaq-1.webp
-    alt: "Airpaq Moonbaq in Schwarz von vorn, Halbmondform mit Gurt aus Sicherheitsgurt"
   - src: /produkte/airpaq-moonbaq-2.webp
     alt: "Airpaq Moonbaq von oben mit Reißverschluss und Airpaq-Etikett"
   - src: /produkte/airpaq-moonbaq-3.webp

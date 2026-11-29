@@ -57,12 +57,17 @@ const woerter: Record<Status, string> = { gut: 'erfüllt', teilweise: 'teilweise
         <p class="kein-affiliate">Kein Affiliate-Link: Ich verdiene nichts an diesem Link.</p>
       </>
     )}
-    <div slot="rechts" class="kopf-rechts-produkt">
-    {d.bilder[0] && <img class="produkt-kopf-bild" src={d.bilder[0].src} alt={d.bilder[0].alt} />}
-    <div class="bewertung-box">
-      <p class="bewertung-titel">Meine Bewertung</p>
-      <Punkte punkte={d.punkte} gross />
-    </div>
+    <div slot="rechts" class="produkt-kopf-rechts">
+      {d.foto && (
+        <figure class="produkt-foto">
+          <img src={d.foto} alt={d.fotoAlt ?? `${d.marke} ${d.name}`} loading="eager" />
+          <figcaption>Mein eigenes Foto</figcaption>
+        </figure>
+      )}
+      <div class="bewertung-box">
+        <p class="bewertung-titel">Meine Bewertung</p>
+        <Punkte punkte={d.punkte} gross />
+      </div>
     </div>
   </SeitenKopf>
 
@@ -74,7 +79,7 @@ const woerter: Record<Status, string> = { gut: 'erfüllt', teilweise: 'teilweise
         <ul class="erfahrung-bilder">
           {d.bilder.map((b) => <li><img src={b.src} alt={b.alt} loading="lazy" /></li>)}
         </ul>
-        <figcaption>Meine eigenen Fotos.</figcaption>
+        <figcaption>Weitere eigene Fotos.</figcaption>
       </figure>
     )}
 
