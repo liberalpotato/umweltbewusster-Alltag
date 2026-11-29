@@ -11,6 +11,8 @@ shop:
   name: memo.de
   url: https://www.memo.de/mela-bio-damen-sneaker-yala-ecru-gum-gr-38-n22hk
 punkte: 6
+foto: /produkte/mela-sneaker-yala.webp
+fotoAlt: "Meine schwarzen MELA Sneaker YALA aus Bio-Baumwolle mit hellen Schnürsenkeln und weißer Sohle, von oben"
 kriterien:
   kreislauf:
     status: teilweise
