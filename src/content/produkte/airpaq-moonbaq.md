@@ -1,0 +1,70 @@
+---
+name: Moonbaq
+marke: Airpaq
+bereich: kleidung
+unterkategorie: taschen
+beschreibung: "Airpaq Moonbaq im Check: Halbmondtasche aus alten Airbags und Sicherheitsgurten, in Rumänien genäht, mit Rücknahme gegen Gutschein."
+kurz: "Eine Halbmondtasche zum Umhängen, Außenstoff aus Airbag-Stoff und Gurt aus Sicherheitsgurt, beides upgecycelt aus Überproduktion und Ausschuss der Autoindustrie. Genäht wird in Rumänien, alle Schritte bleiben in Europa. Airpaq repariert lieber, als zu ersetzen, und nimmt kaputte Taschen gegen einen Gutschein zurück."
+material: "Außen upgecycelter Airbag-Stoff (100 % Polyamid), Gurt aus upgecyceltem Sicherheitsgurt; YKK-Reißverschluss und Gurtversteller zugekauft; 9 l, 420 g"
+preis: "79,00 € bei Kauri Store (November 2026), bei Airpaq selbst gerade ausverkauft"
+shop:
+  name: kauristore.com
+  url: https://kauristore.com/products/moon-bag-black
+kriterien:
+  kreislauf:
+    status: teilweise
+    text: "Upcycling statt Kreislauf im engeren Sinn: Airbag-Stoff und Gurte bekommen ein zweites Leben, laut Airpaq bisher rund 220 Tonnen Autoteile (Stand 2024). Außen- und Gurtmaterial sind beide Polyamid, Reißverschluss und Versteller sind zugekauft. Ist die Tasche nicht mehr zu reparieren, nimmt Airpaq sie zurück („Circular Return“), man bekommt einen Gutschein, und „die verwertbaren Materialien gehen zurück in den Kreislauf“. Was genau daraus wird und wie viel der Gutschein wert ist, steht nicht da."
+  reparatur:
+    status: teilweise
+    text: "Airpaq schreibt, dass es in der Garantiezeit lieber repariert als ersetzt, und nennt einen Reparaturservice. Laut Airpaq gilt eine Garantie von zwei Jahren auf alle Produkte. Wie Reparaturen nach der Garantie laufen und was sie kosten, steht nicht da."
+  transparenz:
+    status: gut
+    text: "Airpaq nennt die Näherei (Cottontex, Timișoara), die Färberei (Intercolor) und den Reißverschluss-Lieferanten (YKK), sagt, welche Teile upgecycelt und welche zugekauft sind, und dass alle Lieferanten 20 bis 150 km auseinanderliegen. Die Zertifikate der Näherei (ISO 14001, GRS) gelten laut Airpaq für den Betrieb, nicht für das Produkt."
+  haltbarkeit:
+    status: teilweise
+    text: "Airbag-Stoff und Sicherheitsgurt sind für hohe Belastung gebaut. Laut Airpaq hält die Tasche Regen und Spritzwasser ab. Wie lange sie bei mir hält, trage ich noch ein."
+  klima:
+    status: fehlt
+    text: "Airpaq nennt keine CO₂-Zahlen und gleicht nichts aus. Laut Airpaq spart die regionale Lieferkette CO₂, die Fertigung nutzt Solarstrom, und die Färberei braucht rund 5 Liter Wasser je 50 kg Stoff statt üblicher 300 bis 400 Liter (Herstellerangaben)."
+  siegel:
+    status: fehlt
+    text: "Kein Produktsiegel. Die Näherei hat ISO 9001, ISO 14001, SA 8000 und den Global Recycled Standard, das gilt aber für den Betrieb, nicht für die Tasche."
+  versand:
+    status: teilweise
+    text: "Airpaq versendet mit DHL GoGreen. Zur Verpackung steht nichts auf der Produktseite."
+  preis:
+    status: fehlt
+    text: "79 €. Einfache Taschen kosten bei großen Modeketten ab rund 30 € (Stand November 2026). Das ist mehr als das Doppelte."
+  aussehen:
+    status: offen
+    text: "Wie sie aussieht und sich trägt, trage ich noch ein."
+pluspunkte:
+  - "Upcycling aus Airbags und Sicherheitsgurten"
+  - "Sehr offene Lieferkette, alles in Europa"
+  - "Rücknahme gegen Gutschein"
+  - "Wassersparende Färbung"
+minuspunkte:
+  - "Keine CO₂-Zahlen"
+  - "Wert des Gutscheins und Weg der Materialien unklar"
+  - "Bei Airpaq selbst gerade ausverkauft"
+entwurf: true
+stand: 2026-11-29
+quellen:
+  - titel: "Airpaq: Moonbaq"
+    url: https://www.airpaq.de/en/products/moonbaq
+    hinweis: "Herstellerangaben zu Material, Näherei, Färbung, Circular Return, 79 €, ausverkauft, abgerufen am 29.11.2026"
+  - titel: "Airpaq: Transparenz"
+    url: https://www.airpaq.de/en/pages/transparenz
+    hinweis: "Rund 220 Tonnen upgecycelt (Stand 2024), Lieferanten"
+  - titel: "Airpaq: Mission"
+    url: https://www.airpaq.de/en/pages/mission
+  - titel: "Airpaq: Alaaf Hipbaq (FAQ zur Garantie)"
+    url: https://www.airpaq.de/en/products/alaaf-hipbaq
+    hinweis: "„two-year warranty on all our products“"
+  - titel: "Kauri Store: Airpaq Moon Bag Black"
+    url: https://kauristore.com/products/moon-bag-black
+    hinweis: "79,00 €, wenige auf Lager"
+  - titel: "Zara: Umhängetasche Strukturmuster"
+    url: https://www.zara.com/at/de/umhangetasche-strukturmuster-p13516820.html
+    hinweis: "Preisvergleich große Modeketten: 29,95 €, 100 % Polyurethan, abgerufen am 29.11.2026"
+---
