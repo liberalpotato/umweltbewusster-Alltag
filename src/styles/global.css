@@ -710,7 +710,7 @@ main.breite .artikel-text ol li { margin-bottom: 0.4rem; }
 .feld-reihe { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
 .feld { display: grid; gap: 0.35rem; min-width: 0; }
 .feld > span { font-weight: 600; font-size: 0.95rem; }
-.feld em, .haken-feld em { font-style: normal; font-size: 0.75rem; font-weight: 700; color: var(--b-ton); margin-left: 0.3rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.stern { font-style: normal; font-weight: 800; color: var(--orange); margin-left: 0.15rem; }
 .formular input:not([type=checkbox]):not([type=file]), .formular select, .formular textarea { width: 100%; padding: 0.65rem 0.8rem; border: 2px solid var(--linie); border-radius: 12px; background: var(--grund); color: var(--text); font: inherit; font-size: 1rem; }
 .formular textarea { resize: vertical; line-height: 1.5; }
 .formular textarea[name=erfahrung] { min-height: 16rem; }

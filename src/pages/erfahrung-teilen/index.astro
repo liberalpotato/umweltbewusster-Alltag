@@ -43,11 +43,11 @@ import { erfahrungsPunkte } from '../../data/inhalte';
         <legend>Um welches Produkt geht es?</legend>
         <div class="feld-reihe">
           <label class="feld">
-            <span>Produkt oder Dienstleistung <em>Pflicht</em></span>
+            <span>Produkt oder Dienstleistung <em class="stern" aria-hidden="true">*</em></span>
             <input name="produkt" required maxlength="150" placeholder="z. B. Winterjacke, Zahnbürste, Schuhreparatur" />
           </label>
           <label class="feld">
-            <span>Marke oder Hersteller <em>Pflicht</em></span>
+            <span>Marke oder Hersteller <em class="stern" aria-hidden="true">*</em></span>
             <input name="marke" required maxlength="100" placeholder="z. B. Vaude" />
           </label>
         </div>
@@ -74,7 +74,7 @@ import { erfahrungsPunkte } from '../../data/inhalte';
       <fieldset>
         <legend>Deine Erfahrung</legend>
         <label class="feld">
-          <span>Erzähl frei heraus, wie es war <em>Pflicht</em></span>
+          <span>Erzähl frei heraus, wie es war <em class="stern" aria-hidden="true">*</em></span>
           <textarea name="erfahrung" required rows="12" maxlength="8000" placeholder="Was hat dich überzeugt, was hat dich geärgert? Wie hat der Hersteller reagiert, als etwas kaputtging? Wie lief eine Rückgabe? Wohin mit dem Produkt am Ende? Alles rund um die Umwelt zählt."></textarea>
         </label>
         <label class="haken-feld">
@@ -115,25 +115,26 @@ import { erfahrungsPunkte } from '../../data/inhalte';
             <input name="name" maxlength="60" autocomplete="given-name" placeholder="Leer lassen = anonym" />
           </label>
           <label class="feld">
-            <span>E-Mail oder Handynummer <em>Pflicht</em></span>
+            <span>E-Mail oder Handynummer <em class="stern" aria-hidden="true">*</em></span>
             <input name="kontakt" required maxlength="120" autocomplete="email" placeholder="Wird nie veröffentlicht" />
           </label>
         </div>
       </fieldset>
 
       <fieldset class="einwilligung">
-        <legend>Deine Zustimmung</legend>
+        <legend>Deine Zustimmung (freiwillig)</legend>
         <label class="haken-feld">
-          <input type="checkbox" name="zustimmung-rueckfrage" value="ja" required />
-          <span>Ich bin einverstanden, dass Florian mich über die angegebene E-Mail-Adresse oder Handynummer kontaktiert. Bericht und Fotos werden erst veröffentlicht, wenn er mich gefragt und ich zugestimmt habe. <em>Pflicht</em></span>
+          <input type="checkbox" name="zustimmung-rueckfrage" value="ja" />
+          <span>Ich bin einverstanden, dass Florian mich über die angegebene E-Mail-Adresse oder Handynummer kontaktiert. Bericht und Fotos werden erst veröffentlicht, wenn er mich gefragt und ich zugestimmt habe.</span>
         </label>
         <label class="haken-feld">
-          <input type="checkbox" name="zustimmung-fotos" value="ja" required />
-          <span>Die Fotos habe ich selbst gemacht, und es sind keine Personen darauf zu erkennen. Text und Fotos dürfen gekürzt, korrigiert und freigestellt auf umweltbewusster-alltag.de gezeigt werden. Ich kann jederzeit verlangen, dass alles gelöscht wird. <em>Pflicht</em></span>
+          <input type="checkbox" name="zustimmung-fotos" value="ja" />
+          <span>Die Fotos habe ich selbst gemacht, und es sind keine Personen darauf zu erkennen. Text und Fotos dürfen gekürzt, korrigiert und freigestellt auf umweltbewusster-alltag.de gezeigt werden. Ich kann jederzeit verlangen, dass alles gelöscht wird.</span>
         </label>
-        <p class="feld-hilfe">Mehr dazu in der <a href="/datenschutz/#erfahrungsberichte">Datenschutzerklärung</a>.</p>
+        <p class="feld-hilfe">Auch ohne Häkchen frage ich dich, bevor etwas veröffentlicht wird. Mehr dazu in der <a href="/datenschutz/#erfahrungsberichte">Datenschutzerklärung</a>.</p>
       </fieldset>
 
+      <p class="feld-hilfe"><span class="stern">*</span> Pflichtfeld</p>
       <button class="knopf knopf-hell" type="submit">Erfahrung abschicken <Icon name="pfeil" size={18} /></button>
     </form>
   </div>
