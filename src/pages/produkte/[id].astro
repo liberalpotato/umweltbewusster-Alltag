@@ -28,7 +28,7 @@ const brotkrumen = [
   { name: d.marke },
 ];
 const zahl = zaehleStatus(d.kriterien);
-const kriterien = kriterienFuer(d.unterkategorie).flatMap((k) => {
+const kriterien = kriterienFuer(d.bereich, d.unterkategorie).flatMap((k) => {
   const kr = d.kriterien[k.key];
   return kr ? [{ ...k, ...kr }] : [];
 });
