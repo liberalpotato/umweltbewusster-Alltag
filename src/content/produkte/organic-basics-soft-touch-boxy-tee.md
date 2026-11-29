@@ -44,6 +44,8 @@ minuspunkte:
   - "Kein Siegel für das Shirt, keine Rücknahme"
   - "Herkunft des Rohstoffs unbekannt"
   - "Über dem Doppelten großer Modeketten"
+punkte: 4
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Organic Basics: Soft Touch Boxy Tee"

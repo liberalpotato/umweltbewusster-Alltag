@@ -44,6 +44,8 @@ minuspunkte:
   - "Keine Zahlen zu CO₂ und Wasser"
   - "Teils noch Plastiktüte im Paket"
   - "Kein moderner Schnitt"
+punkte: 7
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "MELA: T-Shirt AVAN"
