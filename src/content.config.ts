@@ -93,4 +93,48 @@ const produkte = defineCollection({
   }),
 });
 
-export const collections = { ratgeber, lexikon, produkte };
+/**
+ * Erfahrungsberichte von Leserinnen und Lesern (Florian, 2026-11-29).
+ * Kommen über das Formular /erfahrung-teilen/ (Netlify Forms). Florian prüft jede Einsendung,
+ * Claude kürzt/korrigiert und stellt Fotos frei. Live erscheint ein Bericht erst,
+ * wenn die Person zugestimmt hat (`zusage: true`) und `entwurf: false` gesetzt ist.
+ */
+const erfahrungen = defineCollection({
+  loader: glob({ pattern: '**/[^_]*.md', base: './src/content/erfahrungen' }),
+  schema: z.object({
+    /** Produkt oder Dienstleistung, z. B. „Winterjacke Rasmus“ */
+    produkt: z.string(),
+    marke: z.string(),
+    /** Shop oder Verkäufer, falls es um Rückgabe oder Reklamation geht */
+    verkaeufer: z.string().optional(),
+    /** Bereich aus src/data/alltag.ts; fehlt = „Weitere Produkte“ */
+    bereich: z.enum(alltagSlugs).optional(),
+    /** Id einer Produktseite (Dateiname ohne .md), dann erscheint der Bericht auch dort */
+    produktSeite: z.string().optional(),
+    /** Vorname oder Spitzname, freiwillig. Fehlt = „Ein Leser / eine Leserin“ */
+    name: z.string().optional(),
+    /** Datum der Einsendung */
+    eingereicht: z.coerce.date(),
+    /** Wie lange genutzt, z. B. „seit 2 Jahren“ */
+    nutzung: z.string().optional(),
+    /** Die Person wartet noch auf eine Antwort des Herstellers oder Verkäufers */
+    wartetAufAntwort: z.boolean().default(false),
+    /** Kurze Antworten zu einzelnen Punkten (alle freiwillig) */
+    punkte: z
+      .object({
+        haltbarkeit: z.string().optional(),
+        reparatur: z.string().optional(),
+        rueckgabe: z.string().optional(),
+        entsorgung: z.string().optional(),
+        verpackung: z.string().optional(),
+      })
+      .default({}),
+    /** Freigestellte Fotos in public/erfahrungen/ */
+    bilder: z.array(z.object({ src: z.string(), alt: z.string() })).default([]),
+    /** Die Person hat der Veröffentlichung in dieser Form zugestimmt (nach Florians Rückfrage). */
+    zusage: z.boolean().default(false),
+    entwurf: z.boolean().default(true),
+  }),
+});
+
+export const collections = { ratgeber, lexikon, produkte, erfahrungen };

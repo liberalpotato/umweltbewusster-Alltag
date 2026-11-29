@@ -6,8 +6,9 @@ import Icon from '../../components/Icon.astro';
 import StatusChip from '../../components/StatusChip.astro';
 import Quellen from '../../components/Quellen.astro';
 import SeitenKopf from '../../components/SeitenKopf.astro';
+import ErfahrungKarte from '../../components/ErfahrungKarte.astro';
 import { findeBereich, findeUnterkategorie, kriterienFuer, lederKriterien, zaehleStatus, type Status } from '../../data/alltag';
-import { sichtbareProdukte, datum } from '../../data/inhalte';
+import { sichtbareProdukte, sichtbareErfahrungen, datum } from '../../data/inhalte';
 
 export async function getStaticPaths() {
   const alle = await sichtbareProdukte();
@@ -34,6 +35,8 @@ const kriterien = kriterienFuer(d.bereich, d.unterkategorie).flatMap((k) => {
 });
 const leder = d.leder ? lederKriterien.map((k) => ({ ...k, ...d.leder![k.key] })) : [];
 const lederErfuellt = leder.filter((k) => k.status === 'gut').length;
+const erfahrungen = await sichtbareErfahrungen(eintrag.id);
+const teilenLink = `/erfahrung-teilen/?${new URLSearchParams({ produkt: d.name, marke: d.marke, bereich: d.bereich, seite: eintrag.id })}`;
 const reihenfolge: Status[] = ['gut', 'teilweise', 'fehlt', 'offen'];
 const woerter: Record<Status, string> = { gut: 'erfüllt', teilweise: 'teilweise erfüllt', fehlt: 'fehlen', offen: 'offen' };
 ---
@@ -129,6 +132,22 @@ const woerter: Record<Status, string> = { gut: 'erfüllt', teilweise: 'teilweise
         <Content />
       </div>
     )}
+
+    <section class="leser-erfahrungen" aria-labelledby="leser-erfahrungen">
+      <div class="abschnitt-kopf">
+        <h2 id="leser-erfahrungen">Erfahrungen von Lesern</h2>
+        {erfahrungen.length > 0 && <p>{erfahrungen.length} {erfahrungen.length === 1 ? 'Bericht' : 'Berichte'}</p>}
+      </div>
+      {erfahrungen.length > 0 && (
+        <div class="erfahrungen-liste">
+          {erfahrungen.map((e) => <ErfahrungKarte eintrag={e} ohneProdukt />)}
+        </div>
+      )}
+      <div class="teilen-kasten">
+        <p><strong>Hast du {d.marke} {d.name} selbst?</strong> Erzähl, wie es sich bei dir im Alltag schlägt: Haltbarkeit, Reparatur, Rückgabe oder Entsorgung. Jede Erfahrung hilft.</p>
+        <a class="knopf knopf-hell" href={teilenLink}>Erfahrung teilen <Icon name="pfeil" size={18} /></a>
+      </div>
+    </section>
 
     <div class="prosa">
       <Quellen quellen={d.quellen} />
