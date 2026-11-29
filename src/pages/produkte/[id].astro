@@ -133,15 +133,17 @@ const woerter: Record<Status, string> = { gut: 'erfüllt', teilweise: 'teilweise
       </div>
     )}
 
-    <section class="leser-erfahrungen" aria-labelledby="leser-erfahrungen">
-      <div class="abschnitt-kopf">
-        <h2 id="leser-erfahrungen">Erfahrungen von Lesern</h2>
-        {erfahrungen.length > 0 && <p>{erfahrungen.length} {erfahrungen.length === 1 ? 'Bericht' : 'Berichte'}</p>}
-      </div>
+    <section class="leser-erfahrungen" aria-label="Erfahrungen von Lesern">
       {erfahrungen.length > 0 && (
-        <div class="erfahrungen-liste">
-          {erfahrungen.map((e) => <ErfahrungKarte eintrag={e} ohneProdukt />)}
-        </div>
+        <>
+          <div class="abschnitt-kopf">
+            <h2 id="leser-erfahrungen">Erfahrungen von Lesern</h2>
+            <p>{erfahrungen.length} {erfahrungen.length === 1 ? 'Bericht' : 'Berichte'}</p>
+          </div>
+          <div class="erfahrungen-liste">
+            {erfahrungen.map((e) => <ErfahrungKarte eintrag={e} ohneProdukt />)}
+          </div>
+        </>
       )}
       <div class="teilen-kasten">
         <p><strong>Hast du {d.marke} {d.name} selbst?</strong> Erzähl, wie es sich bei dir im Alltag schlägt: Haltbarkeit, Reparatur, Rückgabe oder Entsorgung. Jede Erfahrung hilft.</p>
