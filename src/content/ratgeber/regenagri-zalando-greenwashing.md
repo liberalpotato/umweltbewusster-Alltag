@@ -6,7 +6,7 @@ fazit: "Meine Einschätzung: Regenagri bei Zalando ist kein Greenwashing, sonder
 stand: 2026-11-29
 titelbild: /bilder/regenagri-zalando-greenwashing.svg
 titelbildAlt: "Illustration: Eine Baumwollpflanze wächst aus dunkler Erde, daneben eine Lupe"
-entwurf: true
+entwurf: false
 quellen:
   - titel: "Zalando: Über unsere Produktstandards"
     url: https://en.zalando.de/about-product-standards
