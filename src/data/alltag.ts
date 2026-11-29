@@ -109,8 +109,11 @@ export const alltagsBereiche: AlltagsBereich[] = [
     beschreibung: 'Zahnbürste, Seife, Duschgel, WC-Duft und mehr.',
     icon: 'bad',
     farbe: 'himmel',
-    aktiv: false,
-    unterkategorien: [],
+    aktiv: true,
+    unterkategorien: [
+      { slug: 'elektrische-zahnbuersten', name: 'Elektrische Zahnbürsten' },
+      { slug: 'handzahnbuersten', name: 'Handzahnbürsten' },
+    ],
   },
   {
     slug: 'haushalt-putzen',
@@ -208,10 +211,30 @@ export const kriterienLicht = [
   { key: 'preis', name: 'Preis', frage: 'Wie teuer ist sie im Vergleich zu einer normalen, günstigen Stehlampe?' },
 ] as const;
 
+/**
+ * Kriterien für Zahnbürsten (2026-11-29). Florian hat Claude die Kriterien vorschlagen lassen.
+ * `akku` gilt nur für elektrische Zahnbürsten.
+ */
+export const kriterienZahnbuerste = [
+  { key: 'kreislauf', name: 'Kreislauf (Cradle to Cradle)', frage: 'Kommen Griff und Bürstenköpfe in einen biologischen oder technischen Kreislauf? Nimmt der Hersteller alte Köpfe oder Geräte zurück?' },
+  { key: 'akku', name: 'Akku & Reparatur', frage: 'Nur bei elektrischen Zahnbürsten: Kannst du den Akku selbst tauschen? Gibt es Ersatzteile?' },
+  { key: 'abfall', name: 'Abfall pro Bürstenkopf', frage: 'Wie viel Material wirfst du alle drei Monate weg, und woraus besteht es?' },
+  { key: 'haltbarkeit', name: 'Haltbarkeit', frage: 'Wie lange hält der Griff oder das Gerät? Wie lange gibt der Hersteller Garantie?' },
+  { key: 'klima', name: 'Klima & Umweltkosten', frage: 'Wie viel CO₂ verursacht das Unternehmen, auch bei der Herstellung? Welche weiteren Umweltkosten entstehen, zum Beispiel Wasserverbrauch?' },
+  { key: 'transparenz', name: 'Transparenz', frage: 'Erklärt der Hersteller offen, woraus die Zahnbürste besteht, wo sie herkommt und was am Ende mit ihr passiert?' },
+  { key: 'verpackung', name: 'Verpackung', frage: 'Kommt die Zahnbürste ohne unnötiges Plastik?' },
+  { key: 'preis', name: 'Preis über 5 Jahre', frage: 'Was kosten Gerät und Bürstenköpfe zusammen in fünf Jahren, verglichen mit einer normalen Zahnbürste aus dem Drogeriemarkt?' },
+  { key: 'handhabung', name: 'Putzen & Reisen', frage: 'Wie lange hält der Akku? Wie handlich ist die Zahnbürste unterwegs?' },
+] as const;
+
+/** Unterkategorien ohne Akku: Dort entfällt das Kriterium „Akku & Reparatur“. */
+export const ohneAkkuUnterkategorien = ['handzahnbuersten'];
+
 /** Die Kriterien eines Bereichs (alle, ohne Ausnahmen für Unterkategorien). */
 export function kriterienBereich(bereich: string) {
   if (bereich === 'kleidung') return kriterienKleidung;
   if (bereich === 'wohnen') return kriterienLicht;
+  if (bereich === 'bad-koerperpflege') return kriterienZahnbuerste;
   return [];
 }
 
@@ -219,6 +242,9 @@ export function kriterienBereich(bereich: string) {
 export function kriterienFuer(bereich: string, unterkategorie: string): readonly { key: string; name: string; frage: string }[] {
   if (bereich === 'kleidung') {
     return kriterienKleidung.filter((k) => k.key !== 'reparatur' || reparaturUnterkategorien.includes(unterkategorie));
+  }
+  if (bereich === 'bad-koerperpflege') {
+    return kriterienZahnbuerste.filter((k) => k.key !== 'akku' || !ohneAkkuUnterkategorien.includes(unterkategorie));
   }
   return kriterienBereich(bereich);
 }
