@@ -7,6 +7,7 @@ beschreibung: "MELA YALA im Check: Sohle aus zertifiziertem Bio-Naturkautschuk, 
 kurz: "Ein schlichter Canvas-Sneaker aus Fairtrade-Bio-Baumwolle mit einer Laufsohle aus Bio-Naturkautschuk. Die Sohle hat als einzige im Vergleich ein Siegel für Bio-Latex. Eine Rücknahme oder einen Reparaturservice bietet MELA nicht an."
 material: "Obermaterial und Futter 100 % Fairtrade-Bio-Baumwolle, Laufsohle Bio-Naturkautschuk (GOLS, mind. 50 % Bio-Kautschuk laut Händler), Kleber auf Wasserbasis"
 preis: "UVP 99,89 €, bei memo.de 79,99 € (November 2026)"
+tipp: "MELA selbst verkauft keine Schuhe mehr im eigenen Shop (Stand November 2026). Bei memo.de gibt es die YALA noch, solange der Vorrat reicht."
 shop:
   name: memo.de
   url: https://www.memo.de/mela-bio-damen-sneaker-yala-ecru-gum-gr-38-n22hk
