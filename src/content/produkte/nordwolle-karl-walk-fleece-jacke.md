@@ -48,6 +48,7 @@ minuspunkte:
   - "Keine Rücknahme, keine CO₂-Zahlen"
   - "Ärmel ungefüttert, kein Reißverschluss"
   - "Sehr teuer"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Nordwolle: Karl, Walk-Fleece-Jacke für Herren"

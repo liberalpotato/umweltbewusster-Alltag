@@ -49,6 +49,7 @@ minuspunkte:
   - "Keine Rücknahme für diesen Parka"
   - "Plastikbeutel beim Versand"
   - "Sehr teuer"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Vaude: Idris II Wool Parka Men's (Produktseite)"

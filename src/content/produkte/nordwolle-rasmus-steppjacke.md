@@ -49,6 +49,7 @@ minuspunkte:
   - "Material von Reißverschluss und Knöpfen unbekannt"
   - "Keine CO₂-Zahlen"
   - "Lieferzeit 6 bis 8 Wochen, sehr teuer"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Nordwolle: Rasmus Steppjacke (Produktseite)"
