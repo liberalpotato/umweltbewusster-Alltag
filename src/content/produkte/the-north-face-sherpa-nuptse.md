@@ -8,6 +8,8 @@ kurz: "Eine Daunenjacke mit Sherpa-Fleece von einer großen Outdoormarke, zum Ve
 material: "Außen Sherpa-Fleece aus 100 % recyceltem Polyester (240 g/m²), Füllung 600 Cuin recycelte Daune im Körper, Heatseeker Eco (70 % recyceltes Polyester) in Windschutzleiste, Taschen und Bündchen"
 preis: "Neu 300 € Listenpreis, älteres Modell, das ich bewusst zum Vergleich zeige"
 punkte: 1
+foto: /produkte/the-north-face-sherpa-nuptse.webp
+fotoAlt: "Meine schwarze The North Face Sherpa Nuptse Jacke nach zwei Jahren, offen auf einem Bügel, innen die Daunenfüllung"
 kriterien:
   kreislauf:
     status: fehlt

@@ -60,6 +60,9 @@ const produkte = defineCollection({
     punkte: z.number().min(0).max(10).optional(),
     /** Kurzer Tipp von Florian, erscheint auf der Produktseite unter dem Shop-Knopf. */
     tipp: z.string().optional(),
+    /** Eigenes, freigestelltes Foto von Florian in public/produkte/ (keine Herstellerfotos ohne Erlaubnis). */
+    foto: z.string().optional(),
+    fotoAlt: z.string().optional(),
     /**
      * Status je Kriterium. Welche Kriterien Pflicht sind, hängt vom Bereich ab
      * (kriterienKleidung bzw. kriterienLicht in src/data/alltag.ts), geprüft unten.
