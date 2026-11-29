@@ -59,7 +59,7 @@ Längere Ratgeber und Lexikon-Einträge nie als reinen Fließtext (Florian, 2026
 3. Kreislauf nach Cradle to Cradle ist das wichtigste Kriterium. Faire Arbeitsbedingungen werden nicht bewertet.
 4. Wirbt ein Hersteller mit CO₂-Ausgleich oder „klimaneutral“: genau erklären, wie (welche Projekte, vermeiden oder dauerhaft entfernen), und Florian entscheiden lassen, ob das zählt.
 5. Preis: mit vergleichbarer Ware großer Modeketten (z. B. C&A, H&M) vergleichen. Auf der Seite die Kette nicht namentlich nennen, sondern „große Modeketten“ schreiben, mit Stand (Monat/Jahr).
-6. `shop` verlinkt eine seriöse Seite, auf der man das Produkt wirklich kaufen kann, ohne Affiliate-Parameter. `shop` darf fehlen, wenn Florian bewusst ein älteres Modell zum Vergleich zeigt (Florian, 2026-11-29).
+6. `shop` verlinkt eine seriöse Seite, auf der man das Produkt wirklich kaufen kann, ohne Affiliate-Parameter. Immer zuerst die Originalseite des Herstellers verlinken, Händler nur, wenn der Hersteller selbst nicht verkauft (Florian, 2026-11-29). `shop` darf fehlen, wenn Florian bewusst ein älteres Modell zum Vergleich zeigt (Florian, 2026-11-29).
 7. Herstellerangaben als solche kennzeichnen, eigene Einschätzungen als „Einschätzung“.
 8. Reparatur nur bei Hosen & Jeans, Jacken, Taschen/Rucksäcken und Schuhen bewerten (`reparaturUnterkategorien`), bei allen anderen Unterkategorien weglassen.
 9. Fehlen Angaben (z. B. Verpackung, Haltbarkeit, Aussehen), vor dem ersten Entwurf Florian fragen. Er hat viele Produkte selbst getestet. Seine Erfahrungen in der Ich-Form eintragen („Bei meiner Bestellung …“).

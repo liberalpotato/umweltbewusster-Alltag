@@ -6,10 +6,10 @@ unterkategorie: rucksaecke-sporttaschen
 beschreibung: "Patagonia Black Hole Pack im Check: ganz aus recyceltem Polyester, Reparatur zurzeit kostenlos, aber mit Folienlaminat und steigenden Emissionen."
 kurz: "Ein robuster Alltagsrucksack, Außenstoff und Futter aus 100 % recyceltem Polyester. Patagonia repariert zurzeit kostenlos und verkauft gebrauchte Rucksäcke über Worn Wear. Der Stoff ist aber mit einer TPU-Folie laminiert, und Patagonias Emissionen steigen weiter."
 material: "Außen 300D-Ripstop aus 100 % recyceltem Polyester mit TPU-Folienlaminat und DWR, Futter 100 % recyceltes Polyester mit PU-Beschichtung; ca. 650 g"
-preis: "149,95 € bei Sport Conrad (November 2026)"
+preis: "150,00 € bei Patagonia (November 2026)"
 shop:
-  name: sport-conrad.com
-  url: https://www.sport-conrad.com/en/products/patagonia-black-hole-pack-25-l-backpack
+  name: patagonia.com
+  url: https://eu.patagonia.com/de/de/product/black-hole-pack-25-liters/49298.html
 punkte: 7
 kriterien:
   kreislauf:
@@ -20,7 +20,7 @@ kriterien:
     text: "Ironclad Guarantee: Patagonia repariert, ersetzt oder erstattet, auch bei Ware aus zweiter Hand. Laut Patagonia ist die Reparatur zurzeit kostenlos, nur der Versand kann etwas kosten. Kleinere Schäden reparieren die Läden in Berlin und München. Dauer vier bis sechs Wochen."
   transparenz:
     status: gut
-    text: "Patagonia nennt alle Stoffe mit Recyclinganteil und veröffentlicht seine gesamten Emissionen. Dass sie gestiegen sind, schreibt Patagonia offen."
+    text: "Patagonia nennt alle Stoffe mit Recyclinganteil, das Herstellungsland Vietnam (Fair-Trade-zertifizierte Fabrik) und veröffentlicht seine gesamten Emissionen. Dass sie gestiegen sind, schreibt Patagonia offen."
   haltbarkeit:
     status: teilweise
     text: "Patagonia garantiert „alles, was wir herstellen“, Verschleiß wird gegen eine angemessene Gebühr repariert. Dass es viele gebrauchte Black Hole Packs bei Worn Wear gibt, spricht für lange Haltbarkeit (Einschätzung)."
@@ -35,7 +35,7 @@ kriterien:
     text: "Laut Patagonia sind Produktbeutel aus 100 % recyceltem Kunststoff, Versandumschläge aus Kraftpapier mit 90 % Altpapier, Kartons recycelt (Herstellerangaben). Beim Händler kann es anders sein."
   preis:
     status: fehlt
-    text: "149,95 €. Rucksäcke kosten bei großen Modeketten meist rund 40 € (Stand November 2026). Das ist fast viermal so viel. Gebraucht bei Worn Wear günstiger."
+    text: "150 €. Rucksäcke kosten bei großen Modeketten meist rund 40 € (Stand November 2026). Das ist fast viermal so viel. Gebraucht bei Worn Wear günstiger."
   aussehen:
     status: gut
     text: "Modern und sportlich, bekannter Look. Einschätzung nach Fotos, ich habe ihn nicht selbst getragen."
@@ -54,9 +54,9 @@ quellen:
   - titel: "Patagonia Worn Wear: Black Hole Pack 25L"
     url: https://wornwear.patagonia.com/products/black-hole-pack-25l_49297_svil
     hinweis: "Herstellerangaben zu Material, Gewicht, Ironclad Guarantee, abgerufen am 29.11.2026"
-  - titel: "Sport Conrad: Patagonia Black Hole Pack 25 l"
-    url: https://www.sport-conrad.com/en/products/patagonia/black-hole-25.html
-    hinweis: "Preis 149,95 €"
+  - titel: "Patagonia: Black Hole® Pack 25L"
+    url: https://eu.patagonia.com/de/de/product/black-hole-pack-25-liters/49298.html
+    hinweis: "150,00 €, 100 % Recyclingmaterial, Hergestellt in Vietnam, 640 g, abgerufen am 29.11.2026"
   - titel: "Patagonia: Reparaturen"
     url: https://eu.patagonia.com/ch/de/repairs/
     hinweis: "Reparatur zurzeit kostenlos, Läden, vier bis sechs Wochen"

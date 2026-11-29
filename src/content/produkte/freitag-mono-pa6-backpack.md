@@ -6,10 +6,10 @@ unterkategorie: rucksaecke-sporttaschen
 beschreibung: "FREITAG Mono[PA6] im Check: Rucksack aus nur einem Kunststoff, mit Rücknahme zum Recycling und kostenlosen Ersatzteilen, aber teuer."
 kurz: "Ein Rolltop-Rucksack, bei dem alle 17 Teile aus demselben Kunststoff sind: Polyamid 6. Stoff, Reißverschluss, Schnallen, Gurte und Garn. FREITAG nimmt ihn zurück und lässt ihn als Ganzes zu neuem Granulat verarbeiten. Das ist das stimmigste Kreislauf-Konzept im Vergleich. CO₂-Zahlen nennt FREITAG nicht."
 material: "Alle 17 Teile aus Polyamid 6 (PA6), davon laut Händler 26,8 % recyceltes PA6; wasserabweisendes Gewebe ohne fremde Beschichtung oder Membran (Herstellerangabe)"
-preis: "335,00 € bei Cultizm (November 2026)"
+preis: "335,00 € bei Cultizm (November 2026), FREITAG nennt auf seiner Seite keinen Preis"
 shop:
-  name: cultizm.com
-  url: https://cultizm.com/products/freitag-monopa6-backpack-black
+  name: freitag.ch
+  url: https://freitag.ch/de/monopa6
 punkte: 8
 kriterien:
   kreislauf:

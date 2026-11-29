@@ -8,8 +8,8 @@ kurz: "Ein schlichter Rucksack aus Bananatex, einem Stoff aus der Faser der Abac
 material: "Außen 100 % Abacá (Bananatex®) mit PFC-freiem Finish und Naturwachs innen, Futter EVA mit GOTS-Baumwolle, Gurte Bananatex®, YKK-Reißverschluss aus Polyamid, Metallteile aus Zink, Stahl und Messing, pflanzlich gegerbtes Leder, Garn aus Holzzellstoff (FSC)"
 preis: "295,00 € bei Manufactum, CHF 295 bei QWSTION (November 2026)"
 shop:
-  name: manufactum.com
-  url: https://www.manufactum.com/backpack-daypack-bananatex-a214100/
+  name: qwstion.com
+  url: https://qwstion.com/de/products/bananatex%C2%AE-daypack-sage
 punkte: 6
 kriterien:
   kreislauf:

@@ -5,22 +5,22 @@ bereich: freizeit-reisen
 unterkategorie: rucksaecke-sporttaschen
 beschreibung: "Vaude Mineo 23 im Check: Grüner Knopf und sehr gute Reparatur, aber Mischmaterial mit Beschichtung und ohne Rücknahme."
 kurz: "Ein Alltags- und Laptoprucksack mit Grünem Knopf und bluesign. Bei der Reparatur ist Vaude stark: eigene Werkstatt, Ersatzteile und Annahme in neun Globetrotter-Filialen. Für einen Kreislauf taugt er kaum, weil Polyester mit PU- und TPE-Beschichtung verbunden ist und Vaude ihn nicht zurücknimmt."
-material: "Polyester mit PU- und TPE-Beschichtung, enthält recycelte Materialien (Anteil nicht genannt), DWR-Imprägnierung, PVC-frei; 23 l, 800 g"
-preis: "86,36 € statt 119,95 € bei Bergfreunde (November 2026)"
+material: "Außenstoff 100 % recyceltes Polyester mit Beschichtung aus thermoplastischem Polyolefin, Futter 100 % recyceltes Polyester mit PU-Beschichtung, PVC-frei; 23 l, 800 g"
+preis: "88,20 € statt 126,00 € bei Vaude, 86,36 € bei Bergfreunde (November 2026)"
 shop:
-  name: bergfreunde.de
-  url: https://www.bergfreunde.de/vaude-mineo-backpack-23-daypack/
+  name: vaude.com
+  url: https://www.vaude.com/int/en/16088-mineo-23-rollup-closure-daypack.html
 punkte: 6
 kriterien:
   kreislauf:
     status: fehlt
-    text: "Polyester und Beschichtungen aus PU und TPE lassen sich kaum trennen, deshalb taugt der Rucksack weder für einen biologischen noch für einen sauberen technischen Kreislauf. Er enthält recycelte Materialien, wie viel, sagt Vaude nicht. Eine Rücknahme für Rucksäcke habe ich nicht gefunden."
+    text: "Außenstoff und Futter sind aus recyceltem Polyester, aber mit Beschichtungen aus Polyolefin und PU verbunden. Das lässt sich kaum trennen, deshalb taugt der Rucksack weder für einen biologischen noch für einen sauberen technischen Kreislauf. Eine Rücknahme für Rucksäcke habe ich nicht gefunden."
   reparatur:
     status: gut
     text: "Vaude repariert in der eigenen Werkstatt in Tettnang (rund 20 Leute), egal ob Garantie oder nicht, in der Gewährleistung kostenlos. Seit Oktober 2024 nehmen neun Globetrotter-Filialen Reparaturen an, u. a. Berlin, Hamburg, Frankfurt. Ersatzteile wie Schnallen und Flicken gibt es bei Vaude, Anleitungen mit iFixit. Ehrlich sagt Vaude: Eine klebrige, kaputte PU-Beschichtung lässt sich nicht reparieren."
   transparenz:
     status: teilweise
-    text: "Vaude veröffentlicht einen ausführlichen Nachhaltigkeitsbericht. Wo der Mineo genäht wird und wie hoch der Recyclinganteil ist, steht bei den Händlern nicht."
+    text: "Vaude veröffentlicht einen ausführlichen Nachhaltigkeitsbericht. Vaude nennt die Materialien jeder Schicht. Wo der Mineo genäht wird, steht nicht da."
   haltbarkeit:
     status: teilweise
     text: "Robustes Polyester (600 Denier), gute Reparatur. Laut Vaude ist die PU-Beschichtung bei Rucksäcken die Schwachstelle: Mit der Zeit kann sie klebrig werden. Wie lange er im Alltag hält, kann ich noch nicht sagen."
@@ -35,7 +35,7 @@ kriterien:
     text: "Laut Vaude-Bericht 2023 kommen Produkte in Plastikbeuteln aus Recyclingkunststoff im Versandkarton. Eine Mehrwegverpackung gibt es nicht (Herstellerangaben). Beim Händler kann es anders sein."
   preis:
     status: teilweise
-    text: "UVP 119,95 €, im Angebot 86,36 €. Rucksäcke kosten bei großen Modeketten meist rund 40 € (Stand November 2026). Im Angebot ist das etwas mehr als das Doppelte."
+    text: "Bei Vaude 88,20 € statt 126 €, bei Bergfreunde 86,36 €. Rucksäcke kosten bei großen Modeketten meist rund 40 € (Stand November 2026). Im Angebot ist das etwas mehr als das Doppelte."
   aussehen:
     status: teilweise
     text: "Eher sportlich-funktional als modisch. Einschätzung nach Fotos, ich habe ihn nicht selbst getragen."
@@ -50,6 +50,9 @@ minuspunkte:
 entwurf: true
 stand: 2026-11-29
 quellen:
+  - titel: "Vaude: Mineo 23 Rollup Closure Daypack"
+    url: https://www.vaude.com/int/en/16088-mineo-23-rollup-closure-daypack.html
+    hinweis: "88,20 € statt 126,00 €, Material, Green Shape, Grüner Knopf, abgerufen am 29.11.2026"
   - titel: "Bergfreunde: Vaude Mineo Backpack 23"
     url: https://www.bergfreunde.de/vaude-mineo-backpack-23-daypack/
     hinweis: "Preis 86,36 € statt 119,95 €, Material, Siegel, abgerufen am 29.11.2026"

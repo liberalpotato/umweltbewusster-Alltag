@@ -18,6 +18,7 @@ const woerter: Record<Status, string> = { gut: 'erfüllt', teilweise: 'teilweise
 
 <a class:list={['karte', 'produkt-karte', `farbe-${farbe}`]} href={`/produkte/${produkt.id}/`}>
   {d.entwurf && <span class="entwurf-hinweis">Entwurf</span>}
+  {d.bilder[0] && <div class="produkt-karte-bild"><img src={d.bilder[0].src} alt={d.bilder[0].alt} loading="lazy" /></div>}
   <div class="produkt-karte-kopf">
     <div>
       <p class="produkt-marke">{d.marke}</p>

@@ -6,10 +6,10 @@ unterkategorie: taschen
 beschreibung: "FREITAG F40 Jamie im Check: kleine Umhängetasche aus alter LKW-Plane, jede ein Unikat, aber PVC mit Weichmachern und ohne Rücknahme."
 kurz: "Eine kleine Umhängetasche aus gebrauchter LKW-Plane, mit Gurt aus Sicherheitsgurt und Kanten aus Fahrradschlauch. Jede Tasche ist ein Unikat. Das Upcycling ist gut, aber die Plane ist PVC mit Weichmachern, und für diese Taschen gibt es keine Rücknahme."
 material: "Gebrauchte LKW-Plane (PVC mit Weichmachern), Gurt aus Sicherheitsgurt, Kanten aus Fahrradschlauch; 1 l, 290 g"
-preis: "160,00 € bei Kauri Store (November 2026)"
+preis: "160,00 € bei Kauri Store, im FREITAG-Shop 200 USD (US-Seite, November 2026)"
 shop:
-  name: kauristore.com
-  url: https://kauristore.com/products/jamie-multicolor-crossbody-bag-3
+  name: freitag.ch
+  url: https://freitag.ch/en_US/products/f40-jamie
 punkte: 5
 kriterien:
   kreislauf:
@@ -50,6 +50,9 @@ minuspunkte:
 entwurf: true
 stand: 2026-11-29
 quellen:
+  - titel: "FREITAG: F40 Jamie"
+    url: https://freitag.ch/en_US/products/f40-jamie
+    hinweis: "200 USD, Farbvarianten, abgerufen am 29.11.2026"
   - titel: "Kauri Store: FREITAG Jamie Multicolor"
     url: https://kauristore.com/products/jamie-multicolor-crossbody-bag-3
     hinweis: "160,00 €, upgecycelte LKW-Plane, abgerufen am 29.11.2026"

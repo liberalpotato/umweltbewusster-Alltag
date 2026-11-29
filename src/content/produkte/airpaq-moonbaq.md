@@ -6,10 +6,10 @@ unterkategorie: taschen
 beschreibung: "Airpaq Moonbaq im Check: Halbmondtasche aus alten Airbags und Sicherheitsgurten, in Rumänien genäht, mit Rücknahme gegen Gutschein."
 kurz: "Eine Halbmondtasche zum Umhängen, Außenstoff aus Airbag-Stoff und Gurt aus Sicherheitsgurt, beides upgecycelt aus Überproduktion und Ausschuss der Autoindustrie. Genäht wird in Rumänien, alle Schritte bleiben in Europa. Airpaq repariert lieber, als zu ersetzen, und nimmt kaputte Taschen gegen einen Gutschein zurück."
 material: "Außen upgecycelter Airbag-Stoff (100 % Polyamid), Gurt aus upgecyceltem Sicherheitsgurt; YKK-Reißverschluss und Gurtversteller zugekauft; 9 l, 420 g"
-preis: "79,00 € bei Kauri Store (November 2026), bei Airpaq selbst gerade ausverkauft"
+preis: "79,00 € bei Airpaq (November 2026), dort gerade ausverkauft; bei Kauri Store noch erhältlich"
 shop:
-  name: kauristore.com
-  url: https://kauristore.com/products/moon-bag-black
+  name: airpaq.de
+  url: https://www.airpaq.de/products/moonbaq
 punkte: 8
 kriterien:
   kreislauf:
@@ -38,7 +38,7 @@ kriterien:
     text: "79 €. Einfache Taschen kosten bei großen Modeketten ab rund 30 € (Stand November 2026). Das ist mehr als das Doppelte."
   aussehen:
     status: gut
-    text: "Ich trage meinen Moonbaq seit einem Jahr und bin sehr zufrieden. Er sieht modern aus, und man sieht ihm die Airbags nicht an."
+    text: "Sieht sehr gut aus. Ich trage meinen Moonbaq seit einem Jahr und bin sehr zufrieden. Er wirkt modern, und man sieht ihm die Airbags nicht an."
 pluspunkte:
   - "Bei mir nach einem Jahr noch top"
   - "Upcycling aus Airbags und Sicherheitsgurten"
@@ -48,7 +48,7 @@ pluspunkte:
 minuspunkte:
   - "Keine CO₂-Zahlen"
   - "Wert des Gutscheins und Weg der Materialien unklar"
-  - "Bei Airpaq selbst gerade ausverkauft"
+  - "Bei Airpaq gerade ausverkauft"
 bilder:
   - src: /produkte/airpaq-moonbaq-1.webp
     alt: "Airpaq Moonbaq in Schwarz von vorn, Halbmondform mit Gurt aus Sicherheitsgurt"
@@ -71,7 +71,7 @@ quellen:
     url: https://www.airpaq.de/en/products/alaaf-hipbaq
     hinweis: "„two-year warranty on all our products“"
   - titel: "Kauri Store: Airpaq Moon Bag Black"
-    url: https://kauristore.com/products/moon-bag-black
+    url: https://www.airpaq.de/products/moonbaq
     hinweis: "79,00 €, wenige auf Lager"
   - titel: "Zara: Umhängetasche Strukturmuster"
     url: https://www.zara.com/at/de/umhangetasche-strukturmuster-p13516820.html

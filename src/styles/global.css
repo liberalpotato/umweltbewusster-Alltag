@@ -766,3 +766,8 @@ main > .teilen-kasten { margin-top: 2.5rem; }
 .produkt-fotos figcaption { margin-top: 0.5rem; font-size: 0.85rem; color: var(--text-leise); }
 .produkt-fotos li { display: block; position: relative; aspect-ratio: 1; }
 .produkt-fotos img { position: absolute; inset: 0.6rem; width: calc(100% - 1.2rem); height: calc(100% - 1.2rem); max-width: none; max-height: none; object-fit: contain; }
+.kopf-rechts-produkt { display: grid; gap: 1rem; justify-items: end; }
+.produkt-kopf-bild { display: block; width: 100%; max-width: 18rem; height: auto; filter: drop-shadow(0 6px 14px rgba(0,0,0,.25)); }
+@media (max-width: 56rem) { .kopf-rechts-produkt { justify-items: start; } .produkt-kopf-bild { max-width: 14rem; } }
+.produkt-karte-bild { display: block; position: relative; overflow: hidden; height: 9rem; margin: 0 0 0.75rem; border-radius: 14px; background: var(--b-hell); }
+.produkt-karte-bild img { position: absolute; inset: 0.5rem; width: calc(100% - 1rem); height: calc(100% - 1rem); max-width: none; max-height: none; object-fit: contain; }
