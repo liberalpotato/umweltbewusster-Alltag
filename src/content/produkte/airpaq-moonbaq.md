@@ -14,7 +14,7 @@ punkte: 8
 kriterien:
   kreislauf:
     status: teilweise
-    text: "Upcycling statt Kreislauf im engeren Sinn: Airbag-Stoff und Gurte bekommen ein zweites Leben, laut Airpaq bisher rund 220 Tonnen Autoteile (Stand 2024). Außen- und Gurtmaterial sind beide Polyamid, Reißverschluss und Versteller sind zugekauft. Ist die Tasche nicht mehr zu reparieren, nimmt Airpaq sie zurück („Circular Return“), man bekommt einen Gutschein, und „die verwertbaren Materialien gehen zurück in den Kreislauf“. Was genau daraus wird und wie viel der Gutschein wert ist, steht nicht da."
+    text: "Upcycling statt Kreislauf im engeren Sinn: Airbag-Stoff und Gurte bekommen ein zweites Leben, laut Airpaq bisher rund 220 Tonnen Autoteile (Stand 2024). Außen- und Gurtmaterial sind beide Polyamid, Reißverschluss und Versteller sind zugekauft. Ist die Tasche nicht mehr zu reparieren, nimmt Airpaq sie zurück („Circular Return“), man bekommt laut Airpaq einen 50-€-Gutschein, und „die verwertbaren Materialien gehen zurück in den Kreislauf“. Was genau daraus wird, steht nicht da."
   reparatur:
     status: teilweise
     text: "Airpaq schreibt, dass es in der Garantiezeit lieber repariert als ersetzt, und nennt einen Reparaturservice. Laut Airpaq gilt eine Garantie von zwei Jahren auf alle Produkte. Wie Reparaturen nach der Garantie laufen und was sie kosten, steht nicht da."
@@ -43,11 +43,11 @@ pluspunkte:
   - "Bei mir nach einem Jahr noch top"
   - "Upcycling aus Airbags und Sicherheitsgurten"
   - "Sehr offene Lieferkette, alles in Europa"
-  - "Rücknahme gegen Gutschein"
+  - "Rücknahme gegen 50-€-Gutschein"
   - "Wassersparende Färbung"
 minuspunkte:
   - "Keine CO₂-Zahlen"
-  - "Wert des Gutscheins und Weg der Materialien unklar"
+  - "Weg der Materialien nach der Rücknahme unklar"
   - "Bei Airpaq gerade ausverkauft"
 foto: /produkte/airpaq-moonbaq-1.webp
 fotoAlt: "Airpaq Moonbaq in Schwarz von vorn, Halbmondform mit Gurt aus Sicherheitsgurt"
@@ -65,13 +65,16 @@ quellen:
   - titel: "Airpaq: Transparenz"
     url: https://www.airpaq.de/en/pages/transparenz
     hinweis: "Rund 220 Tonnen upgecycelt (Stand 2024), Lieferanten"
+  - titel: "Airpaq: Circular Return"
+    url: https://www.airpaq.de/pages/circular-return
+    hinweis: "50-€-Gutschein"
   - titel: "Airpaq: Mission"
     url: https://www.airpaq.de/en/pages/mission
   - titel: "Airpaq: Alaaf Hipbaq (FAQ zur Garantie)"
     url: https://www.airpaq.de/en/products/alaaf-hipbaq
     hinweis: "„two-year warranty on all our products“"
   - titel: "Kauri Store: Airpaq Moon Bag Black"
-    url: https://www.airpaq.de/products/moonbaq
+    url: https://kauristore.com/products/moon-bag-black
     hinweis: "79,00 €, wenige auf Lager"
   - titel: "Zara: Umhängetasche Strukturmuster"
     url: https://www.zara.com/at/de/umhangetasche-strukturmuster-p13516820.html
