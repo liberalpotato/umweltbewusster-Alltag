@@ -765,3 +765,12 @@ main.breite .artikel-text ol li { margin-bottom: 0.4rem; }
 @media (prefers-color-scheme: dark) { .teilen-kasten { border-color: var(--orange-ton); box-shadow: 6px 6px 0 var(--orange-ton); } }
 main > .teilen-kasten { margin-top: 2.5rem; }
 @media (max-width: 26rem) { .kopf ul { gap: 0; } .kopf nav a { padding: 0.3rem 0.4rem; font-size: 0.86rem; } }
+
+/* Eigene Produktfotos (Florian), freigestellt */
+.produkt-fotos { margin: 0 0 1.5rem; }
+.produkt-fotos .erfahrung-bilder { grid-template-columns: repeat(auto-fill, minmax(9rem, 14rem)); margin: 0; }
+.produkt-fotos figcaption { margin-top: 0.5rem; font-size: 0.85rem; color: var(--text-leise); }
+.produkt-fotos li { display: block; position: relative; aspect-ratio: 1; }
+.produkt-fotos img { position: absolute; inset: 0.6rem; width: calc(100% - 1.2rem); height: calc(100% - 1.2rem); max-width: none; max-height: none; object-fit: contain; }
+.produkt-karte-bild { display: block; position: relative; overflow: hidden; height: 9rem; margin: 0 0 0.75rem; border-radius: 14px; background: var(--b-hell); }
+.produkt-karte-bild img { position: absolute; inset: 0.5rem; width: calc(100% - 1rem); height: calc(100% - 1rem); max-width: none; max-height: none; object-fit: contain; }
