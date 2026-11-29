@@ -49,6 +49,7 @@ minuspunkte:
   - "Kaum Rücklauf zum Recycling (1 % aller Produkte)"
   - "Emissionen steigen statt zu sinken"
   - "Sehr teuer"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Patagonia: M's Jackson Glacier Jacket (Schweizer Shop)"

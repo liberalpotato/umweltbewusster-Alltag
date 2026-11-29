@@ -44,6 +44,7 @@ minuspunkte:
   - "Daune und Kunstfaser gemischt, kein Kreislauf"
   - "Keine eigenen CO₂-Zahlen, Konzern-Emissionen in der Herstellung steigen"
   - "Teuer für die Haltbarkeit"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Shoes Industries: The North Face Men's Sherpa Nuptse Jacket NF0A5A84JK31"

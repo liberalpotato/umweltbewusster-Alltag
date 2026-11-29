@@ -47,6 +47,7 @@ minuspunkte:
   - "Napapijris Kreislauf-Linie nicht mehr erhältlich, C2C-Zertifikat abgelaufen"
   - "Keine Reparatur genannt"
   - "Konzern-Emissionen steigen in der Herstellung"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Napapijri: Parka-Jacke Serie 20-22 (Produktseite)"

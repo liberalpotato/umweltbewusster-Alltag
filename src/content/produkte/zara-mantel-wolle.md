@@ -47,6 +47,7 @@ minuspunkte:
   - "Fasermix ohne Kreislauf"
   - "Keine Angaben zu Herkunft der Wolle und Herstellungsland"
   - "Transportemissionen steigen, auch durch Luftfracht"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Zara: Mantel in Regular Fit mit Wolle (Produktseite)"

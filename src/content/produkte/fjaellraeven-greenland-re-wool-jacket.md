@@ -45,6 +45,7 @@ minuspunkte:
   - "Keine Rücknahme"
   - "In Deutschland zurzeit kaum lieferbar"
   - "Sehr teuer"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "varuste.net: Fjällräven Greenland Re-Wool Jacket Men"

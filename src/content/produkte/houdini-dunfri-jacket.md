@@ -49,6 +49,7 @@ minuspunkte:
   - "Jacke wird verkauft, Houdini bleibt nicht Eigentümer"
   - "Reparaturpreise nicht genannt"
   - "Mehr als doppelt so teuer wie bei großen Modeketten"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Houdini: M's Dunfri Jacket (Produktseite)"
