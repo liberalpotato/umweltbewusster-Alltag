@@ -48,7 +48,7 @@ minuspunkte:
   - "Erst rund ein Viertel des Materials ist recycelt"
   - "Kein Siegel, FREITAG bleibt nicht Eigentümer"
   - "Sehr teuer"
-entwurf: false
+entwurf: true
 stand: 2026-11-29
 quellen:
   - titel: "FREITAG: Mono[PA6]"

@@ -46,7 +46,7 @@ minuspunkte:
   - "Kein Recyclinganteil, keine Rücknahme"
   - "Verschleiß wird nicht repariert"
   - "Keine CO₂-Zahlen"
-entwurf: false
+entwurf: true
 stand: 2026-11-29
 quellen:
   - titel: "Eastpak: Padded Pak'r (Produktseite)"

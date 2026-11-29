@@ -48,7 +48,7 @@ minuspunkte:
   - "TPU-Folie und PU-Beschichtung erschweren Recycling"
   - "Emissionen steigen"
   - "Fast viermal so teuer wie bei großen Modeketten"
-entwurf: false
+entwurf: true
 stand: 2026-11-29
 quellen:
   - titel: "Patagonia Worn Wear: Black Hole Pack 25L"

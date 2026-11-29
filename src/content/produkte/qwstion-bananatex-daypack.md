@@ -62,7 +62,7 @@ minuspunkte:
   - "Keine Rücknahme"
   - "Kleine Lederteile erfüllen nur 2 von 4 Leder-Bedingungen"
   - "Keine CO₂-Zahlen, sehr teuer"
-entwurf: false
+entwurf: true
 stand: 2026-11-29
 quellen:
   - titel: "QWSTION: Bananatex® Daypack – Sage"
