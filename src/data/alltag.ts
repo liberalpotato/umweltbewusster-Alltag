@@ -48,7 +48,9 @@ export const alltagsBereiche: AlltagsBereich[] = [
         },
       },
       { slug: 'pullover-hoodies', name: 'Pullover & Hoodies' },
-      { slug: 'hosen-jeans', name: 'Hosen & Jeans' },
+      { slug: 'jeans', name: 'Jeans' },
+      { slug: 'hosen-zuhause', name: 'Gemütliche Hosen für Zuhause' },
+      { slug: 'hosen', name: 'Andere Hosen (Chinos & Co.)' },
       {
         slug: 'jacken',
         name: 'Jacken',
@@ -76,6 +78,7 @@ export const alltagsBereiche: AlltagsBereich[] = [
         },
       },
       { slug: 'sportkleidung', name: 'Sportkleidung' },
+      { slug: 'sporthosen', name: 'Sporthosen' },
       { slug: 'accessoires', name: 'Accessoires' },
       { slug: 'taschen', name: 'Taschen' },
     ],
@@ -180,8 +183,8 @@ export const kriterienKleidung = [
 
 export type KriteriumKey = (typeof kriterienKleidung)[number]['key'];
 
-/** Reparatur bewertet Florian nur bei hochwertigen Teilen (Hosen, Jacken, Rucksäcke und Taschen, Schuhe). */
-export const reparaturUnterkategorien = ['hosen-jeans', 'jacken', 'taschen', 'schuhe'];
+/** Reparatur bewertet Florian nur bei hochwertigen Teilen (alle Hosen, Jacken, Rucksäcke und Taschen, Schuhe). */
+export const reparaturUnterkategorien = ['jeans', 'hosen-zuhause', 'sporthosen', 'hosen', 'jacken', 'taschen', 'schuhe'];
 
 /**
  * Florians Leder-Check (2026-11-15): Leder ist nur in Ordnung, wenn alle fünf Bedingungen erfüllt sind.
