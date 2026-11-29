@@ -10,6 +10,7 @@ preis: "49,99 € (Aktion bis 30.11.2026, sonst 59,99 €), dazu Birne Philips U
 shop:
   name: ikea.com
   url: https://www.ikea.com/de/de/p/lauters-standleuchte-esche-weiss-30405042/
+punkte: 7
 kriterien:
   material:
     status: teilweise
@@ -41,6 +42,7 @@ minuspunkte:
   - "Schirm aus Mischmaterial"
   - "Keine Ersatzteile speziell für Lampen genannt"
   - "Nur eine Fassung, wenig Licht für einen großen Raum"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "IKEA: LAUTERS Standleuchte, Esche/weiß"

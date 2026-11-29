@@ -10,6 +10,7 @@ preis: "Gebraucht etwa 250 bis 870 € plus rund 70 € Versand, neu ab 1.243 �
 shop:
   name: eBay (gebrauchte Waldmann-Stehleuchten)
   url: https://www.ebay.de/b/Waldmann-Stehleuchte/bn_7005760156
+punkte: 8
 kriterien:
   material:
     status: gut
@@ -43,6 +44,7 @@ minuspunkte:
   - "LED-Modul nur über Waldmann tauschbar"
   - "Meist kühles Bürolicht mit 4.000 K"
   - "Teurer als eine normale Stehlampe"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Waldmann: Cradle to Cradle zertifizierte Leuchten"

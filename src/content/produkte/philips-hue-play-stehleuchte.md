@@ -4,12 +4,13 @@ marke: Philips Hue
 bereich: wohnen
 unterkategorie: stehlampen
 beschreibung: "Philips Hue Play Stehleuchte im Check: günstig und smart, aber die LED ist fest verbaut, es gibt keine Ersatzteile und sie gibt wenig Licht pro Watt."
-kurz: "Eine smarte Stehleuchte aus Kunststoff mit farbigem Licht, gesteuert per App. Sie ist günstig. Die Lichtquelle lässt sich aber nicht tauschen, und für einen ganzen Raum gibt sie zu wenig Licht."
+kurz: "Eine smarte Stehleuchte aus Kunststoff mit farbigem Licht, gesteuert per App. Sie sieht sehr modern aus und ist günstig. Die Lichtquelle lässt sich aber nicht tauschen, und für einen ganzen Raum gibt sie zu wenig Licht."
 material: "Kunststoff (Herstellerangabe), LED fest verbaut"
 preis: "149,99 € (groß), 139,99 € (kompakt), November 2026"
 shop:
   name: philips-hue.com
   url: https://www.philips-hue.com/de-de/p/hue-white-color-ambiance-hue-play-floor-stehlampe-gros/8721103144973
+punkte: 5
 kriterien:
   material:
     status: teilweise
@@ -18,8 +19,8 @@ kriterien:
     status: fehlt
     text: "Hue verkauft Ersatzteile wie Netzteile und Halterungen, für die Play Stehleuchte aber keine. Die Lichtquelle lässt sich laut Philips nicht austauschen."
   ruecknahme:
-    status: teilweise
-    text: "In den zwei Jahren Garantie repariert Philips, schickt ein Ersatzprodukt oder schreibt den Preis gut. Das defekte Gerät muss man zur Analyse einschicken. Was danach damit passiert, erklärt Philips nicht. Ich vermute, dass Philips defekte Lampen selbst repariert, transparent ist das aber nicht. Nach der Garantie nennt Philips keine Rücknahme."
+    status: fehlt
+    text: "Philips gibt 2 Jahre Garantie. Eine Rücknahme defekter Lampen oder Teile nennt Philips nicht."
   leuchtmittel:
     status: fehlt
     text: "Die LED ist fest verbaut. Geht sie kaputt, ist die ganze Lampe Elektroschrott. Abgeben kann man sie kostenlos am Wertstoffhof oder bei großen Händlern, so wie jedes Elektrogerät. Philips selbst hilft dabei nicht."
@@ -33,15 +34,18 @@ kriterien:
     status: gut
     text: "149,99 € für die große, 139,99 € für die kompakte Version. Das ist ein normaler Preis für eine smarte Stehlampe."
 pluspunkte:
+  - "Sieht sehr modern aus"
   - "Günstig"
+  - "2 Jahre Garantie"
   - "Wenig Standby-Strom (0,1 W)"
   - "Support für mindestens 5 Jahre"
 minuspunkte:
   - "LED fest verbaut, nicht tauschbar"
   - "Keine Ersatzteile für diese Lampe"
-  - "Keine Rücknahme nach der Garantie"
+  - "Keine Rücknahme defekter Lampen"
   - "Nur 69 lm/W, wenig Licht für einen Raum"
   - "Gehäuse aus Kunststoff ohne Angabe der Sorte"
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Philips Hue: Hue Play Stehleuchte groß"
