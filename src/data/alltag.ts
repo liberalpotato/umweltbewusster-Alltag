@@ -34,7 +34,19 @@ export const alltagsBereiche: AlltagsBereich[] = [
     unterkategorien: [
       { slug: 'unterwaesche', name: 'Unterwäsche' },
       { slug: 'socken', name: 'Socken' },
-      { slug: 't-shirts', name: 'T-Shirts' },
+      {
+        slug: 't-shirts',
+        name: 'T-Shirts',
+        wunsch: {
+          text: 'T-Shirts sind Verschleißteile: Wie Socken bekommen sie mit der Zeit Löcher. Das ideale T-Shirt hält trotzdem lange, sieht modern aus und hat einen modernen Schnitt. Und der Hersteller erklärt offen, wie das Shirt am Ende in einen Kreislauf kommt.',
+          schritte: [
+            'Du trägst ein modernes Shirt, das lange hält.',
+            'Ist es verschlissen, weißt du genau, wohin damit.',
+            'Biologisch: Der Hersteller erklärt, wie das Shirt verrottet und wozu es dann dient.',
+            'Technisch: Der Hersteller zeigt, wie aus dem alten Shirt ein neues wird.',
+          ],
+        },
+      },
       { slug: 'pullover-hoodies', name: 'Pullover & Hoodies' },
       { slug: 'hosen-jeans', name: 'Hosen & Jeans' },
       {
