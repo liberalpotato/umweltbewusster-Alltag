@@ -6,7 +6,7 @@ unterkategorie: hosen
 beschreibung: "the Blue Suit Simone im Check: Hose aus Cradle-to-Cradle-Denim aus Bio-Baumwolle. Sehr teuer, Siegel läuft Ende 2026 aus."
 kurz: "the Blue Suit aus der Schweiz macht Kleidung, die ganz nach Cradle to Cradle zertifiziert ist. Die Simone ist eine schwarze Hose aus Bio-Baumwoll-Denim. Sie ist die einzige Hose in dieser Kategorie mit gültigem C2C-Siegel."
 material: "Cradle-to-Cradle-zertifizierter Denim aus Bio-Baumwolle (genaue Anteile nicht angegeben)"
-preis: "CHF 295 (rund 315 €)"
+preis: "CHF 295"
 shop:
   name: ethical-clothing.com
   url: https://www.ethical-clothing.com/eu/clothing/simone-pants-black-ztkjzm
