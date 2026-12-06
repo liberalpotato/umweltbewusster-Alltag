@@ -47,7 +47,7 @@ minuspunkte:
   - "Mischmaterial mit Beschichtung, kein Kreislauf"
   - "Keine Rücknahme"
   - "Recyclinganteil nicht genannt"
-entwurf: true
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Vaude: Mineo 23 Rollup Closure Daypack"

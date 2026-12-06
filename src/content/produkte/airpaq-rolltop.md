@@ -22,8 +22,8 @@ kriterien:
     status: gut
     text: "Airpaq nennt die Näherei (Cottontex, Timișoara), die Färberei (Intercolor) und den Reißverschluss-Lieferanten (YKK) und sagt, welche Teile upgecycelt und welche zugekauft sind. Die Zertifikate (ISO 14001, SA 8000, Global Recycled Standard) gelten für die Näherei, nicht für das Produkt."
   haltbarkeit:
-    status: teilweise
-    text: "Airbag-Stoff und Sicherheitsgurte sind für hohe Belastung gebaut. Laut Airpaq hält der Stoff eine Wassersäule von über 1.150 mm aus. Laut Airpaq gibt es 2 Jahre Garantie. Ich habe selbst einen Airpaq Rolltop (Foto oben), meinen Moonbaq aus demselben Stoff nutze ich seit einem Jahr ohne Probleme."
+    status: gut
+    text: "Ich nutze meinen Rolltop (Foto oben) seit einem Jahr und bin sehr zufrieden. Airbag-Stoff und Sicherheitsgurte sind für hohe Belastung gebaut. Laut Airpaq hält der Stoff eine Wassersäule von über 1.150 mm aus, und es gibt 2 Jahre Garantie."
   klima:
     status: fehlt
     text: "Airpaq nennt keine CO₂-Zahlen und gleicht nichts aus. Laut Airpaq braucht die Färberei nur rund 5 Liter Frischwasser je 50 kg Stoff statt üblicher 300 bis 400 Liter (Herstellerangabe)."
@@ -38,8 +38,10 @@ kriterien:
     text: "159 €. Rucksäcke kosten bei großen Modeketten rund 40 € (Stand November 2026). Das ist fast das Vierfache."
   aussehen:
     status: gut
-    text: "Modern und schlicht, der knittrige Airbag-Stoff und das Gurtschloss aus dem Auto machen ihn unverwechselbar. Das Foto oben zeigt meinen eigenen Rolltop."
+    text: "Modern und schlicht, der knittrige Airbag-Stoff und das Gurtschloss aus dem Auto machen ihn unverwechselbar. Besonders Autoliebhaber finden ihn sehr cool. Mit dem Rolltop und dem Gurtschloss ist er außerdem relativ diebstahlsicher, weil man nicht unbemerkt hineingreifen kann (Einschätzung)."
 pluspunkte:
+  - "Bei mir nach einem Jahr noch top"
+  - "Relativ diebstahlsicher"
   - "Upcycling aus Airbags und Sicherheitsgurten"
   - "Rücknahme gegen 50-€-Gutschein"
   - "Offene Lieferkette, alles in Europa"
@@ -50,7 +52,7 @@ minuspunkte:
   - "Reparaturkosten nach der Garantie unklar"
 foto: /produkte/airpaq-rolltop.webp
 fotoAlt: "Airpaq Rolltop in Dunkelblau mit Sicherheitsgurt und rotem Gurtschloss als Verschluss"
-entwurf: true
+entwurf: false
 stand: 2026-11-29
 quellen:
   - titel: "Airpaq: Rolltop Rucksack"
