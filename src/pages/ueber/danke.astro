@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import SeitenKopf from '../../components/SeitenKopf.astro';
+---
+
+<Base titel="Danke für deinen Vorschlag" beschreibung="Dein Produktvorschlag ist angekommen.">
+  <SeitenKopf slot="kopf" farbe="mint" titel="Danke, dein Vorschlag ist angekommen!" lead="Ich sehe ihn mir an. Vielleicht findest du das Produkt bald hier." icon="haken" klein />
+  <div class="artikel artikel-text seiten-start farbe-mint">
+    <p>Ich schreibe die Seite in meiner Freizeit. Es kann deshalb dauern, bis ein Produkt erscheint.</p>
+    <p><a class="knopf knopf-hell" href="/alltag/">Zu den Alltagsgegenständen</a></p>
+  </div>
+</Base>
