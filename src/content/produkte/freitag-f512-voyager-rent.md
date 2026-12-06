@@ -10,6 +10,7 @@ preis: "24,00 € für die ersten 4 Tage, dann 3 € pro Tag, ab Tag 15 2 € pr
 shop:
   name: freitag.ch
   url: https://freitag.ch/de_DE/mission/circular-services/rent
+punkte: 6
 kriterien:
   kreislauf:
     status: teilweise
@@ -48,7 +49,7 @@ minuspunkte:
   - "Nur im FREITAG-Laden, Rückgabe nur im selben Laden"
   - "Unklar, was mit alten Mietrucksäcken passiert"
   - "Keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "FREITAG: RENT"
