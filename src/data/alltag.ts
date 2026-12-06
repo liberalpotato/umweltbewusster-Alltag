@@ -173,6 +173,34 @@ export const alltagsBereiche: AlltagsBereich[] = [
           ],
         },
       },
+      {
+        slug: 'sofas',
+        name: 'Sofas',
+        wunsch: {
+          text: 'Ein Sofa steht viele Jahre im Wohnzimmer. Abgenutzt sind meist nur Bezug und Polster, das Gestell hält viel länger. Ideal ist deshalb ein Sofa, das Eigentum des Herstellers bleibt. Er tauscht abgenutzte Teile aus und weiß bei jedem Teil, in welchen Kreislauf es zurückgeht.',
+          schritte: [
+            'Du nutzt das Sofa, es gehört weiter dem Hersteller.',
+            'Ist der Bezug abgenutzt oder das Polster durchgesessen, tauscht der Hersteller nur dieses Teil aus. Nichts ist verklebt.',
+            'Holz, Wolle, Leinen und Naturlatex gehen zurück in den biologischen Kreislauf. Federn, Beschläge und Stahl gehen in den technischen Kreislauf.',
+            'Brauchst du das Sofa nicht mehr, holt der Hersteller es ab, bereitet es auf und gibt es weiter.',
+            'Der Hersteller macht offen, welche Kosten das Sofa der Allgemeinheit aufbürdet: CO₂, Abholzung, Giftstoffe aus Schaumstoff, Flammschutzmitteln und Lacken und Mikroplastik aus Kunstfaserbezügen. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+      {
+        slug: 'esstische',
+        name: 'Esstische',
+        wunsch: {
+          text: 'Ein guter Esstisch aus Massivholz kann Generationen halten. Man kann ihn abschleifen und neu ölen. Ideal ist ein Tisch, den der Hersteller zurücknimmt, aufarbeitet und weitergibt. Und am Ende weiß er, wohin jedes Teil geht.',
+          schritte: [
+            'Der Tisch ist aus Massivholz aus nachhaltiger Forstwirtschaft, geölt statt lackiert und ohne Spanplatte.',
+            'Kratzer und Flecken schleifst du ab und ölst neu. Der Hersteller liefert Ersatzteile und hilft bei der Reparatur.',
+            'Brauchst du den Tisch nicht mehr, nimmt der Hersteller ihn zurück, arbeitet ihn auf und gibt ihn weiter.',
+            'Das Holz geht am Ende in den biologischen Kreislauf, ein Gestell aus Stahl in den technischen. Beides lässt sich ohne Werkzeugkiste trennen.',
+            'Der Hersteller macht offen, welche Kosten der Tisch der Allgemeinheit aufbürdet: CO₂, Abholzung, Giftstoffe aus Leim und Lacken und lange Transportwege. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
     ],
   },
   {
@@ -324,6 +352,23 @@ export const kriterienLicht = [
 ] as const;
 
 /**
+ * Kriterien für Möbel (Sofas und Esstische, 2026-12-06). Claude hat sie vorgeschlagen, Florian prüft.
+ */
+export const kriterienMoebel = [
+  { key: 'kreislauf', name: 'Kreislauf & Trennbarkeit', frage: 'Lassen sich alle Teile sortenrein trennen und in einen biologischen oder technischen Kreislauf zurückführen? Erklärt der Hersteller, wie?' },
+  { key: 'reparatur', name: 'Reparatur & Ersatzteile', frage: 'Lassen sich Bezug, Polster, Platte oder Gestell einzeln tauschen oder aufarbeiten? Gibt es Ersatzteile?' },
+  { key: 'ruecknahme', name: 'Rücknahme', frage: 'Nimmt der Hersteller das Möbel zurück, bereitet es auf und gibt es weiter?' },
+  { key: 'schadstoffe', name: 'Schadstoffe', frage: 'Kommt das Möbel ohne Formaldehyd aus Spanplatten, ohne Flammschutzmittel und ohne Lacke aus, die ausgasen?' },
+  { key: 'material', name: 'Material & Herkunft', frage: 'Woraus besteht das Möbel, woher kommt das Holz, und wie viel ist Kunststoff oder Schaumstoff?' },
+  { key: 'haltbarkeit', name: 'Haltbarkeit & Garantie', frage: 'Wie lange hält das Möbel, und wie lange gibt der Hersteller Garantie?' },
+  { key: 'klima', name: 'Klima & Umweltkosten', frage: 'Wie viel CO₂ verursacht das Unternehmen, auch bei der Herstellung? Welche weiteren Umweltkosten entstehen?' },
+  { key: 'preis', name: 'Preis', frage: 'Wie teuer ist es im Vergleich zu einem normalen Möbel von IKEA?' },
+] as const;
+
+/** Unterkategorien im Bereich Wohnen, für die die Möbel-Kriterien gelten. */
+export const moebelUnterkategorien = ['sofas', 'esstische'];
+
+/**
  * Kriterien für Zahnbürsten (2026-11-29). Florian hat Claude die Kriterien vorschlagen lassen.
  * `akku` gilt nur für elektrische Zahnbürsten.
  */
@@ -356,6 +401,7 @@ export function kriterienFuer(bereich: string, unterkategorie: string): readonly
   if (bereich === 'kleidung' || bereich === 'freizeit-reisen') {
     return kriterienKleidung.filter((k) => k.key !== 'reparatur' || reparaturUnterkategorien.includes(unterkategorie));
   }
+  if (bereich === 'wohnen' && moebelUnterkategorien.includes(unterkategorie)) return kriterienMoebel;
   if (bereich === 'bad-koerperpflege') {
     return kriterienZahnbuerste.filter((k) => k.key !== 'akku' || !ohneAkkuUnterkategorien.includes(unterkategorie));
   }
