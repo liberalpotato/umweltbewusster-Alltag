@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360">
+<circle cx="200" cy="180" r="140" fill="#dcecf9"/>
+<circle cx="60" cy="70" r="15" fill="#3ccf91"/>
+<circle cx="345" cy="300" r="13" fill="#ff8a3d"/>
+<g stroke="#2a1a14" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M200 90 L200 290 M150 290 L250 290" fill="none"/>
+<path d="M95 130 L305 110" fill="none"/>
+<circle cx="200" cy="90" r="9" fill="#ffd23f"/>
+<path d="M95 130 L65 200 M95 130 L125 200 M305 110 L275 180 M305 110 L335 180" fill="none" stroke-width="3"/>
+<path d="M58 200 Q95 230 132 200 Z" fill="#ffd23f"/>
+<path d="M268 180 Q305 210 342 180 Z" fill="#ffd23f"/>
+<path d="M68 196 C60 180 74 166 86 172 C88 156 108 152 116 166 C130 162 136 182 124 196 Z" fill="#8a8f99"/>
+<path d="M280 178 C284 166 300 160 312 166 C322 158 338 168 332 178 Z" fill="#3ccf91"/>
+<rect x="296" y="150" width="20" height="16" rx="3" fill="#6c4ee0"/>
+</g>
+<text x="95" y="190" font-family="sans-serif" font-weight="800" font-size="18" text-anchor="middle" fill="#ffffff">CO₂</text>
+</svg>
