@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360">
+<circle cx="200" cy="180" r="150" fill="#ff5fa2"/>
+<circle cx="60" cy="70" r="18" fill="#ffd23f"/>
+<circle cx="345" cy="300" r="22" fill="#3ccf91"/>
+<g transform="translate(40 120)">
+<path d="M38 40 C38 0 112 0 112 40" fill="none" stroke="#2a1a14" stroke-width="9" stroke-linecap="round"/>
+<path d="M38 40 C38 6 112 6 112 40" fill="none" stroke="#fff8ec" stroke-width="4" stroke-linecap="round"/>
+<path d="M8 44 L142 44 L150 150 L0 150 Z" fill="#d9c9b8" stroke="#2a1a14" stroke-width="6" stroke-linejoin="round"/>
+<path d="M8 44 L142 44 L144 64 L6 64 Z" fill="#c4b19e" stroke="#2a1a14" stroke-width="5" stroke-linejoin="round"/>
+<path d="M62 82 L88 82 L75 104 Z" fill="#ffd23f" stroke="#2a1a14" stroke-width="4" stroke-linejoin="round"/>
+<g fill="#b39c86"><circle cx="30" cy="95" r="6"/><circle cx="120" cy="95" r="6"/><circle cx="45" cy="128" r="6"/><circle cx="105" cy="128" r="6"/><circle cx="75" cy="130" r="6"/></g>
+</g>
+<g transform="translate(220 140)">
+<path d="M10 30 C30 -30 120 -30 140 30" fill="none" stroke="#2a1a14" stroke-width="14" stroke-linecap="round"/>
+<path d="M10 30 C30 -26 120 -26 140 30" fill="none" stroke="#e23b3b" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 8"/>
+<path d="M0 40 L150 40 C150 110 110 140 75 140 C40 140 0 110 0 40 Z" fill="#2b2b33" stroke="#2a1a14" stroke-width="6" stroke-linejoin="round"/>
+<path d="M14 40 L136 40" stroke="#ffd23f" stroke-width="4" stroke-dasharray="6 5"/>
+<path d="M30 80 C50 95 100 95 120 80" fill="none" stroke="#6b6b78" stroke-width="4"/>
+<rect x="62" y="98" width="26" height="14" rx="3" fill="#e23b3b" stroke="#2a1a14" stroke-width="3"/>
+</g>
+<g transform="translate(200 300)">
+<rect x="-40" y="-26" width="80" height="44" rx="22" fill="#ffd23f" stroke="#2a1a14" stroke-width="5"/>
+<text x="0" y="8" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="26" fill="#2a1a14">VS</text>
+</g>
+</svg>
