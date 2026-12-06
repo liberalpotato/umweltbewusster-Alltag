@@ -1,6 +1,6 @@
 ---
 begriff: "CO₂-Ausgleich und „klimaneutral“"
-beschreibung: "Ein CO₂-Ausgleich zählt nur, wenn das CO₂ nachweisbar und dauerhaft aus der Luft geholt wird. Warum viele „klimaneutrale“ Produkte das nicht sind."
+beschreibung: "Am besten ist ein CO₂-Ausgleich, der CO₂ nachweisbar und dauerhaft aus der Luft holt. Woran man seriösen Ausgleich erkennt und was „klimaneutral“ heißt."
 stand: 2026-12-06
 titelbild: /bilder/co2-ausgleich.svg
 titelbildAlt: "Illustration: Eine Waage, auf der einen Seite eine graue CO₂-Wolke, auf der anderen ein grünes Moor und ein Stein"
@@ -31,7 +31,7 @@ quellen:
     hinweis: "04.11.2024"
 ---
 
-<div class="fazit"><strong>Kurz gesagt</strong>Beim CO₂-Ausgleich bezahlt eine Firma dafür, dass anderswo CO₂ eingespart oder aus der Luft geholt wird. Für mich zählt das nur, wenn das CO₂ nachweisbar und dauerhaft gebunden wird. Seit dem 27. September 2026 darf ein Produkt in der EU nicht mehr „klimaneutral“ heißen, nur weil Emissionen ausgeglichen wurden.</div>
+<div class="fazit"><strong>Kurz gesagt</strong>Beim CO₂-Ausgleich bezahlt eine Firma dafür, dass anderswo CO₂ eingespart oder aus der Luft geholt wird. Am meisten zählt für mich, wenn das CO₂ nachweisbar und dauerhaft gebunden wird. Projekte, die anderswo CO₂ vermeiden, sind in Ordnung, wenn eine seriöse Organisation dahintersteht. Seit dem 27. September 2026 darf ein Produkt in der EU nicht mehr „klimaneutral“ heißen, nur weil Emissionen ausgeglichen wurden.</div>
 
 Viele Hersteller werben mit „klimaneutral“, „CO₂-neutral“ oder „CO₂-kompensiert“. Gemeint ist fast immer dasselbe: Die Firma stößt weiter CO₂ aus und kauft dafür Zertifikate. Ob das dem Klima hilft, hängt davon ab, was hinter den Zertifikaten steckt.
 
@@ -42,7 +42,8 @@ Viele Hersteller werben mit „klimaneutral“, „CO₂-neutral“ oder „CO�
 <ol class="stufen">
 <li class="stufe-top"><span>Selbst weniger ausstoßen<small>immer der erste Schritt</small></span></li>
 <li><span>Rest dauerhaft entfernen<small>z. B. CO₂ zu Stein, Moore, seriöse Aufforstung</small></span></li>
-<li><span>Anderswo „vermeiden“<small>zählt für mich nicht als Ausgleich</small></span></li>
+<li><span>Anderswo vermeiden<small>nur über eine seriöse Organisation</small></span></li>
+<li><span>Billige Zertifikate ohne Prüfung<small>zählen für mich nicht</small></span></li>
 </ol>
 </aside>
 
@@ -86,7 +87,7 @@ Für Michael Braungart, den Erfinder von [Cradle to Cradle](/lexikon/cradle-to-c
 
 Ein CO₂-Ausgleich zählt für mich nur, wenn er wirklich nachweisbar und dauerhaft ist. Dafür gibt es gute Wege: CO₂ aus der Luft filtern und daraus Produkte machen oder es zu Stein machen und im Boden speichern. Auch Moore wieder zu vernässen gehört dazu. Bäume pflanzen geht auch, aber nur mit einer seriösen Organisation.
 
-Projekte, die nur anderswo etwas „vermeiden“, holen kein CO₂ zurück. Sie sind kein Ausgleich für die eigenen Emissionen. Und an erster Stelle steht immer, selbst weniger auszustoßen. Auf den Produktseiten erkläre ich deshalb bei jedem Hersteller, wie genau er ausgleicht.
+Projekte, die anderswo CO₂ vermeiden, zum Beispiel mit sparsamen Kochöfen, holen zwar kein CO₂ zurück. Ich finde sie trotzdem in Ordnung, wenn eine seriöse Organisation wie Greenspark dahintersteht und offenlegt, was sie tut. Billige Zertifikate ohne echte Prüfung zählen für mich nicht. Und an erster Stelle steht immer, selbst weniger auszustoßen. Auf den Produktseiten erkläre ich deshalb bei jedem Hersteller, wie genau er ausgleicht.
 
 ## Typische Irrtümer
 
