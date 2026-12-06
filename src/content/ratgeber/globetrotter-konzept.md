@@ -2,7 +2,7 @@
 titel: "Ist Globetrotter nachhaltig?"
 beschreibung: "Globetrotter holt mit Second Hand, Reparatur und Verleih das Beste aus dem heutigen System. Das Umdenken muss aber beim Design beginnen."
 bereich: kleidung
-fazit: "Meine Meinung: Globetrotter macht das Beste aus dem, was Textilhersteller heute anbieten. Second Hand, Reparatur und Verleih sind wichtige Schritte, und jedes länger getragene Teil spart Ressourcen. Ganzheitlich ist das aber nicht: Das Umdenken muss beim Design beginnen, und die Hose sollte im Eigentum des Herstellers bleiben."
+fazit: "Meine Meinung: Globetrotter macht das Beste aus dem, was Textilhersteller heute anbieten. Second Hand, Reparatur und Verleih sind wichtige Schritte, und jedes länger getragene Teil spart Ressourcen. Ganzheitlich ist das aber nicht: Das Umdenken muss beim Design beginnen, und Kleidung sollte im Eigentum des Herstellers bleiben."
 stand: 2026-12-06
 titelbild: /bilder/globetrotter-konzept.svg
 titelbildAlt: "Illustration: Eine blaue Hose auf einem Kleiderbügel, daneben eine Nadel mit Faden, ein Etikett mit Haken und ein Kreispfeil"
@@ -113,14 +113,14 @@ Die Richtung stimmt trotzdem: Jedes Teil, das länger getragen wird, ersetzt ein
 <p class="grafik-titel">Wie weit kommt Globetrotter?</p>
 <ol class="stufen">
 <li class="stufe-top"><span>Design für den Kreislauf<small>fehlt</small></span></li>
-<li><span>Hose bleibt beim Hersteller<small>fehlt</small></span></li>
+<li><span>Kleidung bleibt beim Hersteller<small>fehlt</small></span></li>
 <li><span>Reparatur<small>gut</small></span></li>
 <li><span>Second Hand und Verleih<small>gut</small></span></li>
 <li><span>Besseres Neuprodukt<small>teilweise</small></span></li>
 </ol>
 </aside>
 
-**Ein Händler kann nur verkaufen, was es gibt.** Globetrotter entscheidet nicht, aus welchen Materialien eine Hose besteht und wie sie zusammengenäht ist. Ob sie sich am Ende wieder trennen und zu neuer Kleidung machen lässt, entscheidet sich beim Design. Da kommt Globetrotter zu spät.
+**Ein Händler kann nur verkaufen, was es gibt.** Globetrotter entscheidet nicht, aus welchen Materialien eine Jacke, ein Rucksack oder eine Hose besteht und wie sie zusammengenäht sind. Ob sie sich am Ende wieder trennen und zu neuer Kleidung machen lässt, entscheidet sich beim Design. Da kommt Globetrotter zu spät.
 
 **Kreislauffähigkeit ist kein Kriterium.** Für „Eine grünere Wahl“ zählen zum Beispiel recycelte oder natürliche Materialien und besseres Chemikalienmanagement. Dass ein Produkt zurückgenommen und wieder zu neuer Ware wird, verlangt das Etikett nach den Angaben, die ich gefunden habe, nicht.
 
@@ -128,11 +128,11 @@ Die Richtung stimmt trotzdem: Jedes Teil, das länger getragen wird, ersetzt ein
 
 **Die Emissionen entstehen beim Herstellen.** Fenix Outdoor nennt für 2019 rund 78.000 Tonnen CO₂e für den ganzen Konzern. Etwa 95 % davon entstehen in der Lieferkette, also vor allem beim Herstellen der Ware. Bis 2030 will Fenix die Emissionen etwa halbieren. Globetrotter will, dass bis 2030 90 % seiner Lieferanten die Pariser Klimaziele erfüllen. Eigene Zahlen von Globetrotter zu CO₂ und Wasser habe ich nicht gefunden.
 
-## Wem sollte die Hose gehören?
+## Wem sollte Kleidung gehören?
 
-<aside class="rand randzitat"><p>Eine Hose sollte im Eigentum des Herstellers bleiben.</p></aside>
+<aside class="rand randzitat"><p>Kleidung sollte im Eigentum des Herstellers bleiben.</p></aside>
 
-Meine Wunschvorstellung sieht anders aus: Der Hersteller bleibt Eigentümer der Hose. Ich nutze sie, und wenn sie kaputt ist oder nicht mehr passt, geht sie zurück. Dann hat der Hersteller ein echtes Interesse daran, dass die Hose lange hält. Er bereitet sie so auf, dass sie fast wie neu wieder verkauft oder vermietet werden kann. Oder er macht aus ihr neue Hosen.
+Meine Wunschvorstellung sieht anders aus: Der Hersteller bleibt Eigentümer seiner Kleidung und Accessoires. Nehmen wir als Beispiel eine Hose. Ich nutze sie, und wenn sie kaputt ist oder nicht mehr passt, geht sie zurück. Dann hat der Hersteller ein echtes Interesse daran, dass die Hose lange hält. Er bereitet sie so auf, dass sie fast wie neu wieder verkauft oder vermietet werden kann. Oder er macht aus ihr neue Hosen. Bei einer Jacke, einem Rucksack oder Schuhen gilt dasselbe.
 
 <aside class="rand grafik" aria-label="Die zwei Kreisläufe von Cradle to Cradle">
 <div class="kreislaeufe">
@@ -141,7 +141,7 @@ Meine Wunschvorstellung sieht anders aus: Der Hersteller bleibt Eigentümer der 
 </div>
 </aside>
 
-Dafür muss die Hose schon beim Design so geplant sein, dass jedes Teil einen Weg zurück hat. Sie muss nicht aus einem einzigen Material sein. Der Reißverschluss kann zum Beispiel in den technischen Kreislauf gehen und wieder zu einem Reißverschluss werden. Das Garn und der Stoff können in den biologischen Kreislauf gehen. Wichtig ist nur, dass der Hersteller die Teile trennen kann und weiß, wohin sie gehören.
+Dafür muss jedes Kleidungsstück schon beim Design so geplant sein, dass jedes Teil einen Weg zurück hat. Es muss nicht aus einem einzigen Material sein. Der Reißverschluss kann zum Beispiel in den technischen Kreislauf gehen und wieder zu einem Reißverschluss werden. Das Garn und der Stoff können in den biologischen Kreislauf gehen. Wichtig ist nur, dass der Hersteller die Teile trennen kann und weiß, wohin sie gehören.
 
 ## Gibt es das schon?
 
@@ -150,17 +150,17 @@ Kaum. Zwei Beispiele zeigen, wie schwer es ist:
 - **MUD Jeans** aus den Niederlanden hat Jeans vermietet. Man zahlte einen Monatsbeitrag und konnte die Jeans danach behalten, tauschen oder zum Recycling zurückschicken. Im Mai 2026 hat MUD Jeans das Leasing beendet: zu viel Aufwand bei Verwaltung und Logistik, und zu wenige Menschen wollten ein Abo. Im August 2026 hat die Firma Insolvenz angemeldet.
 - **FREITAG** aus der Schweiz vermietet seit 2025 seinen großen Reiserucksack F512 VOYAGER. Der Rucksack bleibt Eigentum von FREITAG, wird nach jeder Miete gereinigt und dann weiter vermietet. Das gibt es aber nur für dieses eine Modell und nur in FREITAG-Läden.
 
-<aside class="rand randzitat"><p>Niemand zahlt für die Schäden, die bei der Herstellung einer Hose entstehen.</p></aside>
+<aside class="rand randzitat"><p>Niemand zahlt für die Schäden, die bei der Herstellung von Kleidung entstehen.</p></aside>
 
 ## Warum rechnet sich das nicht?
 
-Eine Hose zurückzunehmen, zu prüfen, zu reparieren und wieder auszugeben, kostet Arbeit. Eine neue Hose ist billiger. Das liegt auch daran, dass ihr Preis nicht alles enthält.
+Ein Kleidungsstück zurückzunehmen, zu prüfen, zu reparieren und wieder auszugeben, kostet Arbeit. Ein neues ist billiger. Das liegt auch daran, dass sein Preis nicht alles enthält.
 
 Laut Europäischer Umweltagentur wurden 2022 für die Kleidung, Schuhe und Heimtextilien, die in der EU gekauft wurden, rund 12 Kubikmeter Wasser pro Person verbraucht. Etwa 85 % davon fielen außerhalb Europas an, vor allem in Asien.
 
 <div class="grosse-zahl"><strong>12.000 Liter</strong><p>Wasser pro Person und Jahr für die Textilien, die wir in der EU kaufen. Fast alles davon wird außerhalb Europas verbraucht.</p><small>Europäische Umweltagentur, 2022</small></div>
 
-Wasser, Boden, Chemikalien, Klima: Diese Schäden trägt die Allgemeinheit, nicht der Hersteller und nicht die Käuferin. Meine Meinung: Eine funktionierende Marktwirtschaft müsste diese Kosten dem Verursacher anrechnen. Dann wäre eine kreislauffähige Hose, die dem Hersteller gehört, plötzlich wirtschaftlich.
+Wasser, Boden, Chemikalien, Klima: Diese Schäden trägt die Allgemeinheit, nicht der Hersteller und nicht die Käuferin. Meine Meinung: Eine funktionierende Marktwirtschaft müsste diese Kosten dem Verursacher anrechnen. Dann wäre kreislauffähige Kleidung, die dem Hersteller gehört, plötzlich wirtschaftlich.
 
 Ein erster Schritt kommt: Nach einer neuen EU-Richtlinie müssen alle EU-Länder bis April 2028 eine Herstellerverantwortung für Textilien einführen. Dann zahlen Hersteller für das Sammeln und Verwerten alter Kleidung. Die Schäden bei der Herstellung deckt das aber noch nicht ab.
 
@@ -170,7 +170,7 @@ Ein erster Schritt kommt: Nach einer neuen EU-Richtlinie müssen alle EU-Länder
 
 Meine Einschätzung: Globetrotter ist ein wichtiger Zwischenschritt. Wer bei Globetrotter gebraucht kauft, repariert oder leiht, handelt besser als mit einem Neukauf. Die Firma zeigt auch, dass Second Hand und Reparatur im normalen Laden funktionieren.
 
-Das Ziel ist es aber nicht. Globetrotter repariert ein System, das am Anfang falsch gebaut ist. Das Umdenken muss beim Design beginnen, bei den Herstellern. Und die Hose sollte am Ende nicht im Müll landen, sondern dort, wo sie herkam.
+Das Ziel ist es aber nicht. Globetrotter repariert ein System, das am Anfang falsch gebaut ist. Das Umdenken muss beim Design beginnen, bei den Herstellern. Und ein Kleidungsstück sollte am Ende nicht im Müll landen, sondern dort, wo es herkam.
 
 ## Mein Praxistest
 
@@ -180,7 +180,7 @@ Ich habe die Angebote von Globetrotter noch nicht selbst ausprobiert. Ich will e
 
 **„Second Hand ist automatisch Kreislaufwirtschaft.“** Second Hand verlängert die Nutzung. Ein Kreislauf ist es erst, wenn das Material am Ende wieder zu neuen Produkten oder zu Nährstoff wird.
 
-**„Ein Händler mit grünem Etikett verkauft nachhaltige Kleidung.“** Ein Etikett wie „Eine grünere Wahl“ zeigt die bessere Wahl im Sortiment. Ob eine Hose kreislauffähig ist, sagt es nicht.
+**„Ein Händler mit grünem Etikett verkauft nachhaltige Kleidung.“** Ein Etikett wie „Eine grünere Wahl“ zeigt die bessere Wahl im Sortiment. Ob ein Kleidungsstück kreislauffähig ist, sagt es nicht.
 
 **„Recycelte Materialien lösen das Problem.“** Wird eine PET-Flasche zu einer Jacke, ist der Kreislauf damit nicht geschlossen. Meine Einschätzung: Entscheidend ist, ob aus der Jacke wieder eine Jacke werden kann.
 
