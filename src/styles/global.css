@@ -774,3 +774,14 @@ main > .teilen-kasten { margin-top: 2.5rem; }
 .produkt-fotos img { position: absolute; inset: 0.6rem; width: calc(100% - 1.2rem); height: calc(100% - 1.2rem); max-width: none; max-height: none; object-fit: contain; }
 .produkt-karte-bild { display: block; position: relative; overflow: hidden; height: 9rem; margin: 0 0 0.75rem; border-radius: 14px; background: var(--b-hell); }
 .produkt-karte-bild img { position: absolute; inset: 0.5rem; width: calc(100% - 1rem); height: calc(100% - 1rem); max-width: none; max-height: none; object-fit: contain; }
+
+/* ---------- Duell: zwei Produkte nebeneinander (Ratgeber) ---------- */
+.duell { clear: both; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2rem 0 2.5rem; }
+.duell figure { margin: 0; padding: 1rem 1rem 0.85rem; border: 3px solid var(--tinte); border-radius: 22px; box-shadow: 6px 6px 0 var(--tinte); background: radial-gradient(circle at 50% 45%, color-mix(in srgb, var(--b-hell) 55%, var(--b)) 0%, var(--b) 70%); color: var(--b-auf); text-align: center; }
+.duell img { display: block; width: 100%; height: 11rem; object-fit: contain; filter: drop-shadow(0 10px 12px rgba(30, 18, 10, 0.35)); }
+.duell figcaption { margin-top: 0.6rem; font-weight: 750; line-height: 1.25; }
+.duell figcaption small { display: block; font-weight: 500; font-size: 0.82rem; opacity: 0.9; }
+.duell .duell-punkte { display: inline-block; margin-top: 0.5rem; padding: 0.15rem 0.7rem; border-radius: 999px; background: var(--karte); color: var(--text); font-weight: 800; border: 2px solid var(--tinte); }
+@media (max-width: 30rem) { .duell img { height: 8rem; } }
+.artikel .tabelle-rahmen { clear: both; margin: 1.5rem 0 2rem; }
+.vergleich td.sieger { font-weight: 700; background: var(--b-hell); }
