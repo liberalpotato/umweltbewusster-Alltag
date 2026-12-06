@@ -21,8 +21,8 @@ kriterien:
     status: teilweise
     text: "Levi's veröffentlicht Ökobilanz und Klimazahlen. Auf der Produktseite stehen aber weder Herkunft der Baumwolle noch Fabrik."
   haltbarkeit:
-    status: offen
-    text: "Ich trage selbst eine Levi's. Meine Erfahrung trage ich hier nach."
+    status: gut
+    text: "Ich trage meine Levi's seit zwei Jahren. Kaputt ist bisher nichts."
   klima:
     status: teilweise
     text: "Laut Levi's-Ökobilanz (Daten 2006): 32,3 kg CO₂ und 3.480 Liter Wasser pro 501 über das ganze Leben. Das meiste Wasser braucht die Baumwolle (49 %) und das Waschen zu Hause (45 %). Das Unternehmen: 2024 nur noch 9.685 t CO₂ im eigenen Betrieb (−81 % seit 2016, 99 % Ökostrom), aber rund 2,5 Mio. t in der Lieferkette, dort erst −4 % seit 2022. Wasser in Fabriken in trockenen Regionen: −27 % seit 2018. Levi's ist nicht CO₂-negativ."
@@ -30,15 +30,16 @@ kriterien:
     status: fehlt
     text: "Kein Siegel auf der Produktseite."
   versand:
-    status: offen
-    text: "Wie meine Levi's ankam, trage ich hier nach."
+    status: gut
+    text: "Ich habe meine Levi's im Laden gekauft, ganz ohne Versandverpackung."
   preis:
     status: fehlt
     text: "109,95 €, im Black-Friday-Angebot deutlich weniger. Jeans großer Modeketten kosten meist 30 bis 50 € (Stand November 2026). Die 501 liegt beim Zwei- bis Dreifachen."
   aussehen:
-    status: offen
-    text: "Der Klassiker mit Knopfleiste und geradem Bein."
+    status: gut
+    text: "Der Klassiker mit Knopfleiste und geradem Bein. Von meinen Jeans trägt sich die Levi's am besten und sieht am besten aus."
 pluspunkte:
+  - "Trägt sich bei mir am besten und sieht am besten aus"
   - "Reine Baumwolle ohne Stretch"
   - "Eigene Ökobilanz, offene Klimazahlen"
   - "Fast nur Ökostrom im eigenen Betrieb"
@@ -46,6 +47,8 @@ minuspunkte:
   - "Keine Rücknahme in Deutschland gefunden"
   - "Reparatur kostet"
   - "Lieferkette kaum sauberer geworden"
+punkte: 4
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "Levi's: 501 Original Jeans"

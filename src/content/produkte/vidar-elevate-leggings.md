@@ -41,6 +41,8 @@ pluspunkte:
 minuspunkte:
   - "11 % Elasthan"
   - "Kein Abbautest, keine Rücknahme"
+punkte: 6
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "VIDAR: ELEVATE Plant-Based Performance Leggings"

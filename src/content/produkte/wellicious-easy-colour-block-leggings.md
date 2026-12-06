@@ -43,6 +43,8 @@ minuspunkte:
   - "Sehr teuer"
   - "Zurzeit ausverkauft"
   - "Zertifikat muss Ende 2026 verlängert werden"
+punkte: 8
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "Wellicious: Easy Colour Block Leggings"

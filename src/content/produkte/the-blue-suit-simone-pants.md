@@ -45,6 +45,8 @@ minuspunkte:
   - "Sehr teuer"
   - "Siegel läuft Ende 2026 aus"
   - "Rücknahme und Reparatur nicht erklärt"
+punkte: 6
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "Ethical Clothing: the Blue Suit SIMONE Pants Black"

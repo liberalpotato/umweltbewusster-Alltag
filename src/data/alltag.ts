@@ -61,8 +61,32 @@ export const alltagsBereiche: AlltagsBereich[] = [
           ],
         },
       },
-      { slug: 'hosen-zuhause', name: 'Gemütliche Hosen für Zuhause' },
-      { slug: 'hosen', name: 'Andere Hosen (Chinos & Co.)' },
+      {
+        slug: 'hosen-zuhause',
+        name: 'Gemütliche Hosen für Zuhause',
+        wunsch: {
+          text: 'Wie bei der Jeans: Die gemütliche Hose bleibt Eigentum des Herstellers. Ist sie durchgesessen, nimmt er sie zurück und macht daraus neue Hosen. Jedes Teil geht in einen Kreislauf, der Stoff zum Beispiel biologisch, der Gummizug technisch.',
+          schritte: [
+            'Du trägst die Hose zu Hause, sie gehört weiter dem Hersteller.',
+            'Ist sie verschlissen, gibst du sie zurück.',
+            'Der Hersteller trennt die Teile: Stoff und Garn gehen zu neuem Garn oder sicher in den Kompost, Gummizug und Kordel in den technischen Kreislauf.',
+            'Aus dem Material entstehen neue Hosen. Stretch ist nur erlaubt, wenn der Hersteller es trotzdem wiederverwenden kann.',
+          ],
+        },
+      },
+      {
+        slug: 'hosen',
+        name: 'Andere Hosen (Chinos & Co.)',
+        wunsch: {
+          text: 'Wie bei der Jeans: Die Hose bleibt Eigentum des Herstellers. Er repariert sie kostenlos und macht am Ende aus der alten Hose eine neue. Jedes Teil geht in einen Kreislauf, der Stoff biologisch oder technisch, Knöpfe und Reißverschluss technisch.',
+          schritte: [
+            'Du nutzt die Hose, sie gehört weiter dem Hersteller.',
+            'Reißt sie oder geht ein Knopf ab, repariert der Hersteller sie kostenlos.',
+            'Ist sie ganz verschlissen, gibst du sie zurück.',
+            'Der Hersteller trennt die Teile und macht aus dem Stoff neue Hosen. Stretch ist nur erlaubt, wenn er das Material trotzdem wiederverwenden kann.',
+          ],
+        },
+      },
       {
         slug: 'jacken',
         name: 'Jacken',
@@ -90,7 +114,19 @@ export const alltagsBereiche: AlltagsBereich[] = [
         },
       },
       { slug: 'sportkleidung', name: 'Sportkleidung' },
-      { slug: 'sporthosen', name: 'Sporthosen' },
+      {
+        slug: 'sporthosen',
+        name: 'Sporthosen',
+        wunsch: {
+          text: 'Wie bei der Jeans: Die Sporthose bleibt Eigentum des Herstellers. Er nimmt sie zurück und macht daraus neue Hosen. Weil beim Sport Fasern abreiben, sollte der Stoff möglichst aus Pflanzenfasern sein, die in der Natur abgebaut werden.',
+          schritte: [
+            'Du trainierst in der Hose, sie gehört weiter dem Hersteller.',
+            'Abrieb beim Tragen und Waschen schadet nicht, weil die Fasern biologisch abbaubar sind.',
+            'Ist sie verschlissen, gibst du sie zurück.',
+            'Der Hersteller trennt die Teile: Stoff zu neuem Garn oder in den Kompost, Gummibund und Reißverschluss in den technischen Kreislauf. Daraus entstehen neue Hosen.',
+          ],
+        },
+      },
       { slug: 'accessoires', name: 'Accessoires' },
       { slug: 'taschen', name: 'Taschen' },
     ],

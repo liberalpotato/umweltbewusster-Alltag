@@ -18,8 +18,8 @@ kriterien:
     status: teilweise
     text: "Herstellungsland Indien steht auf der Händlerseite. Fabrik und Herkunft der Baumwolle stehen dort nicht."
   haltbarkeit:
-    status: offen
-    text: "Keine Angaben zur Haltbarkeit, eigene Erfahrungen fehlen."
+    status: fehlt
+    text: "Living Crafts macht keine Angaben zur Haltbarkeit, und ich habe die Hose nicht selbst getestet."
   klima:
     status: fehlt
     text: "Keine CO₂- oder Wasserzahlen gefunden, Living Crafts ist nicht CO₂-negativ."
@@ -41,6 +41,8 @@ pluspunkte:
 minuspunkte:
   - "Keine Rücknahme"
   - "Keine Klimazahlen"
+punkte: 6
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "memolife: Living Crafts Bio-Damen-Jogginghose Lavinia"

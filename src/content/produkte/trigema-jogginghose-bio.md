@@ -20,8 +20,8 @@ kriterien:
     status: teilweise
     text: "Laut Etikett und Händler genäht in Deutschland (Burladingen). Woher die Baumwolle kommt und woher der recycelte Anteil stammt, steht nirgends."
   haltbarkeit:
-    status: offen
-    text: "Meine Erfahrung trage ich hier nach."
+    status: gut
+    text: "Ich trage meine Jogginghose seit zwei Jahren. Kaputt ist bisher nichts."
   klima:
     status: fehlt
     text: "Trigema nennt keine CO₂- oder Wasserzahlen und ist nicht CO₂-negativ. Einschätzung: Die Fertigung in Deutschland spart lange Transportwege, und recycelte Baumwolle braucht kein neues Feld und kein Bewässerungswasser."
@@ -29,15 +29,16 @@ kriterien:
     status: teilweise
     text: "Grüner Knopf. Kein Cradle to Cradle, kein GOTS."
   versand:
-    status: offen
-    text: "Wie ich die Hose gekauft habe, trage ich hier nach."
+    status: gut
+    text: "Ich habe meine Jogginghose im Laden gekauft, ganz ohne Versandverpackung."
   preis:
     status: fehlt
     text: "78,10 € (UVP), im Angebot 62,99 €. Jogginghosen großer Modeketten kosten meist 15 bis 30 € (Stand November 2026). Trigema liegt beim Zwei- bis Fünffachen."
   aussehen:
-    status: offen
-    text: "Klassische Jogginghose mit Kordel, Taschen und Bündchen."
+    status: gut
+    text: "Klassische Jogginghose mit Kordel, Taschen und Bündchen. Meine ist richtig gemütlich, und der Stoff fühlt sich gut an."
 pluspunkte:
+  - "Gemütlich, angenehmer Stoff"
   - "Nur Baumwolle, ein Viertel recycelt"
   - "In Deutschland genäht"
   - "Grüner Knopf"
@@ -45,6 +46,8 @@ minuspunkte:
   - "Keine Rücknahme für diese Hose"
   - "Keine Klimazahlen"
   - "Teuer"
+punkte: 7
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "Baur: TRIGEMA Jogginghose aus Biobaumwolle"

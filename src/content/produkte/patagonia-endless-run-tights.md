@@ -41,6 +41,8 @@ pluspunkte:
 minuspunkte:
   - "Kunstfaser, Mikroplastik beim Waschen"
   - "Kein Kreislauf für die Tights"
+punkte: 5
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "sportsshoes.com: Patagonia Endless Run 7/8 Damen-Lauftights"

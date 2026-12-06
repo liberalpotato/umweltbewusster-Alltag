@@ -47,6 +47,8 @@ minuspunkte:
   - "Keine Rücknahme"
   - "Reparatur kostet"
   - "Emissionen 2025 gestiegen"
+punkte: 6
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "Armedangels: Dylaano Premium Blue Pond"

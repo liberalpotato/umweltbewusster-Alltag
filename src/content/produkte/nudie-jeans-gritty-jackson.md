@@ -46,6 +46,8 @@ minuspunkte:
   - "Aus alten Jeans werden keine neuen"
   - "Reparatur nicht per Post"
   - "Teuer"
+punkte: 7
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "Nudie Jeans: Gritty Jackson Blue Rebel"
