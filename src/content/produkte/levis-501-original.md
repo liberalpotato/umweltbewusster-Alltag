@@ -21,8 +21,8 @@ kriterien:
     status: teilweise
     text: "Levi's veröffentlicht Ökobilanz und Klimazahlen. Auf der Produktseite stehen aber weder Herkunft der Baumwolle noch Fabrik."
   haltbarkeit:
-    status: offen
-    text: "Ich trage selbst eine Levi's. Meine Erfahrung trage ich hier nach."
+    status: gut
+    text: "Ich trage meine Levi's seit zwei Jahren. Kaputt ist bisher nichts."
   klima:
     status: teilweise
     text: "Laut Levi's-Ökobilanz (Daten 2006): 32,3 kg CO₂ und 3.480 Liter Wasser pro 501 über das ganze Leben. Das meiste Wasser braucht die Baumwolle (49 %) und das Waschen zu Hause (45 %). Das Unternehmen: 2024 nur noch 9.685 t CO₂ im eigenen Betrieb (−81 % seit 2016, 99 % Ökostrom), aber rund 2,5 Mio. t in der Lieferkette, dort erst −4 % seit 2022. Wasser in Fabriken in trockenen Regionen: −27 % seit 2018. Levi's ist nicht CO₂-negativ."

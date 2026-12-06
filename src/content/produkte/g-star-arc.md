@@ -22,7 +22,7 @@ kriterien:
     text: "G-Star veröffentlicht Nachhaltigkeitsberichte mit geprüften CO₂-Zahlen. Auf der Produktseite steht nur der Hersteller in Amsterdam, nicht die Fabrik. Bei anderen C2C-Modellen nennt G-Star die Fabrik (Saitex, Vietnam)."
   haltbarkeit:
     status: gut
-    text: "Fester 13-oz-Denim und kostenlose Reparatur. Einschätzung: hält bei normaler Nutzung viele Jahre."
+    text: "Fester 13-oz-Denim und kostenlose Reparatur. Meine eigene, ältere G-Star Jeans (nicht die Arc) habe ich vier Jahre getragen. Jetzt ist sie stark verschlissen."
   klima:
     status: teilweise
     text: "2024: 2.801 t CO₂ im eigenen Betrieb und 101.229 t in der Lieferkette, 13 % weniger als 2021. Die Klimaziele sind von der Science Based Targets initiative geprüft. Baumwolle macht über die Hälfte der Material-Emissionen aus. G-Star gleicht nicht aus und ist nicht CO₂-negativ. Wasserzahlen pro Jeans nennt G-Star nicht, nur „kein Wasser verschwendet“."

@@ -20,8 +20,8 @@ kriterien:
     status: teilweise
     text: "Laut Etikett und Händler genäht in Deutschland (Burladingen). Woher die Baumwolle kommt und woher der recycelte Anteil stammt, steht nirgends."
   haltbarkeit:
-    status: offen
-    text: "Meine Erfahrung trage ich hier nach."
+    status: gut
+    text: "Ich trage meine Jogginghose seit zwei Jahren. Kaputt ist bisher nichts."
   klima:
     status: fehlt
     text: "Trigema nennt keine CO₂- oder Wasserzahlen und ist nicht CO₂-negativ. Einschätzung: Die Fertigung in Deutschland spart lange Transportwege, und recycelte Baumwolle braucht kein neues Feld und kein Bewässerungswasser."

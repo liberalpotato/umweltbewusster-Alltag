@@ -21,8 +21,8 @@ kriterien:
     status: gut
     text: "MUD veröffentlicht eine eigene Ökobilanz, einen Nachhaltigkeitsbericht und nennt die Recyclingpartner in Valencia. Auf der Produktseite stehen zwei verschiedene Recyclinganteile (20 % im Material, „bis zu 55 %“ in der Überschrift). Das ist verwirrend."
   haltbarkeit:
-    status: offen
-    text: "Ich trage selbst eine MUD Jeans. Meine Erfahrung trage ich hier nach."
+    status: gut
+    text: "Ich trage meine MUD Jeans seit zwei Jahren. Kaputt ist bisher nichts."
   klima:
     status: teilweise
     text: "Laut MUD-Ökobilanz verursacht eine Jeans 3,5 kg CO₂ und braucht 460 Liter Wasser. Eine durchschnittliche Jeans liegt laut MUD bei 33 kg CO₂ und 3.700 Litern (Herstellerangabe). Gründe: recycelte Baumwolle und wenig Chemie. Gesamtzahlen für das Unternehmen stehen nur im Bericht als PDF. MUD gleicht nicht aus und ist nicht CO₂-negativ. Pro Jeans spendet MUD einen Baum über Justdiggit."
