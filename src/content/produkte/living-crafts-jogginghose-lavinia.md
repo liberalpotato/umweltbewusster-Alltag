@@ -18,8 +18,8 @@ kriterien:
     status: teilweise
     text: "Herstellungsland Indien steht auf der Händlerseite. Fabrik und Herkunft der Baumwolle stehen dort nicht."
   haltbarkeit:
-    status: offen
-    text: "Keine Angaben zur Haltbarkeit, eigene Erfahrungen fehlen."
+    status: fehlt
+    text: "Living Crafts macht keine Angaben zur Haltbarkeit, und ich habe die Hose nicht selbst getestet."
   klima:
     status: fehlt
     text: "Keine CO₂- oder Wasserzahlen gefunden, Living Crafts ist nicht CO₂-negativ."
