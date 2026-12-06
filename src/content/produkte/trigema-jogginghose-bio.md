@@ -35,9 +35,10 @@ kriterien:
     status: fehlt
     text: "78,10 € (UVP), im Angebot 62,99 €. Jogginghosen großer Modeketten kosten meist 15 bis 30 € (Stand November 2026). Trigema liegt beim Zwei- bis Fünffachen."
   aussehen:
-    status: offen
-    text: "Klassische Jogginghose mit Kordel, Taschen und Bündchen."
+    status: gut
+    text: "Klassische Jogginghose mit Kordel, Taschen und Bündchen. Meine ist richtig gemütlich, und der Stoff fühlt sich gut an."
 pluspunkte:
+  - "Gemütlich, angenehmer Stoff"
   - "Nur Baumwolle, ein Viertel recycelt"
   - "In Deutschland genäht"
   - "Grüner Knopf"
@@ -45,6 +46,8 @@ minuspunkte:
   - "Keine Rücknahme für diese Hose"
   - "Keine Klimazahlen"
   - "Teuer"
+punkte: 7
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "Baur: TRIGEMA Jogginghose aus Biobaumwolle"

@@ -43,6 +43,8 @@ minuspunkte:
   - "Abbaubarkeit nicht getestet"
   - "Keine Rücknahme"
   - "Teuer"
+punkte: 7
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "VIDAR: BEYOND Plant-Based Performance Shorts Men"

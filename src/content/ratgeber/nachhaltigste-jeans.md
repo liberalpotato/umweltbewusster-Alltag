@@ -2,11 +2,11 @@
 titel: "Was ist die nachhaltigste Jeans?"
 beschreibung: "Am nachhaltigsten ist die Jeans, die du lange trägst und reparierst. Beim Neukauf: reine Baumwolle, recycelt, mit Rücknahme oder Gratis-Reparatur."
 bereich: kleidung
-fazit: "Am nachhaltigsten ist die Jeans, die du schon hast: selten waschen, an der Luft trocknen und reparieren lassen. Wenn du eine neue brauchst, nimm eine aus reiner Baumwolle mit recyceltem Anteil, von einem Hersteller, der kostenlos repariert oder alte Jeans zurücknimmt. Am weitesten sind G-Star (C2C Gold, Gratis-Reparatur) und MUD Jeans (Rücknahme auch fremder Jeans)."
-stand: 2026-11-30
+fazit: "Am nachhaltigsten ist die Jeans, die du schon hast: selten waschen, an der Luft trocknen und reparieren lassen. Wenn du eine neue brauchst, nimm eine aus reiner Baumwolle mit recyceltem Anteil, von einem Hersteller, der kostenlos repariert oder alte Jeans zurücknimmt. Am weitesten sind G-Star (C2C Gold, Gratis-Reparatur) und MUD Jeans (Rücknahme auch fremder Jeans, nach der Insolvenz 2026 unter neuem Eigentümer)."
+stand: 2026-12-06
 titelbild: /bilder/nachhaltigste-jeans.svg
 titelbildAlt: "Illustration: Eine Jeans mit Flicken, daneben ein Pfeil im Kreis und ein Herz mit Haken"
-entwurf: true
+entwurf: false
 quellen:
   - titel: "Levi Strauss & Co.: A Product Lifecycle Approach to Sustainability (2009)"
     url: https://www.levistrauss.com/wp-content/uploads/2014/01/A-Product-Lifecyle-Approach-to-Sustainability.pdf
@@ -22,6 +22,10 @@ quellen:
     hinweis: "Herstellerangaben: 460 l Wasser und 3,5 kg CO₂ pro Jeans"
   - titel: "FashionUnited: Mud Jeans beendet zirkuläres Leasingkonzept (18.05.2026)"
     url: https://fashionunited.de/nachrichten/business/mud-jeans-beendet-zirkulares-leasingkonzept/2026051866784
+  - titel: "FashionUnited: MUD Jeans meldet Insolvenz an (05.08.2026)"
+    url: https://fashionunited.de/nachrichten/business/mud-jeans-meldet-insolvenz-an-wir-hoffen-dass-dies-nicht-das-letzte-kapitel-ist/2026080567972
+  - titel: "FashionUnited: Neustart für MUD Jeans unter neuem Eigentümer (21.09.2026)"
+    url: https://fashionunited.de/nachrichten/business/neustart-fur-mud-jeans-unter-neuem-eigentumer/2026092168613
   - titel: "MUD Jeans: Lease is changing"
     url: https://mudjeans.com/pages/lease-a-jeans-mud-jeans
   - titel: "MUD Jeans: Jeans zum Recycling"
@@ -126,6 +130,8 @@ MUD Jeans aus den Niederlanden hat schon 2013 angefangen, Jeans zu vermieten. Ma
 
 Die letzten Verträge laufen im Juni 2027 aus. Geblieben ist eine Rücknahme: Wer eine alte Jeans zurückschickt, bekommt 10 € Rabatt, auch für Jeans anderer Marken mit höchstens 4 % Kunstfaser. MUD macht daraus neuen Denim und verkauft gute gebrauchte Jeans über „MUD ReLoved“.
 
+Kurz danach ging es der ganzen Firma schlecht: Im August 2026 meldete MUD Jeans Insolvenz an. Im September 2026 kaufte die Investmentfirma N5 Holding die Marke, den Lagerbestand und die Domains für 255.000 €. Der Shop ist wieder online. Was mit Rücknahme und Recycling passiert, hat der neue Eigentümer noch nicht gesagt (Stand Dezember 2026).
+
 Meine Einschätzung: Das Leasing ist nicht an der Idee gescheitert, sondern daran, dass ein kleiner Hersteller es allein stemmen musste.
 
 ## Wie sähe die nachhaltigste Jeans aus?
@@ -141,7 +147,7 @@ Meine Einschätzung: Das Leasing ist nicht an der Idee gescheitert, sondern dara
 
 Die Jeans bleibt Eigentum des Herstellers. Er repariert sie kostenlos, und wenn sie ganz verschlissen ist, macht er aus dem Stoff eine neue Jeans. Ganz erfüllt das heute niemand. Es gibt aber echte Beispiele für jeden Teil:
 
-- **Eigentum beim Hersteller:** MUD Jeans hat es 13 Jahre lang mit Leasing versucht.
+- **Eigentum beim Hersteller:** MUD Jeans hat es 13 Jahre lang mit Leasing versucht, bevor die Firma 2026 Insolvenz anmeldete.
 - **Kostenlose Reparatur:** Nudie repariert jede Nudie Jeans für immer kostenlos, in Deutschland in Berlin und Hamburg. G-Star repariert über Partnerschneider in Berlin, Hamburg, München und Köln.
 - **Aus alt wird neu:** MUD macht aus alten Jeans neuen Denim, 20 % davon stecken in der Hank.
 - **Geprüfter Kreislauf:** G-Star hat ganze Jeans mit Cradle to Cradle Gold, bonprix eine Jeans mit Silver für 40 €.

@@ -46,6 +46,8 @@ minuspunkte:
   - "Zurzeit ausverkauft"
   - "Ob die Rücknahme noch läuft, ist unklar"
   - "Teuer"
+punkte: 8
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "G-Star RAW: Arc Jeans"

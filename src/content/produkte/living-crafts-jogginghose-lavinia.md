@@ -41,6 +41,8 @@ pluspunkte:
 minuspunkte:
   - "Keine Rücknahme"
   - "Keine Klimazahlen"
+punkte: 6
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "memolife: Living Crafts Bio-Damen-Jogginghose Lavinia"

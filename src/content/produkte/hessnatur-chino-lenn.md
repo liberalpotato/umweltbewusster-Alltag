@@ -45,6 +45,8 @@ minuspunkte:
   - "Keine Rücknahme, keine Reparatur"
   - "Herstellungsland nicht angegeben"
   - "Keine Klimazahlen"
+punkte: 4
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "hessnatur: LENN Regular Chinos aus Bio-Baumwolle"

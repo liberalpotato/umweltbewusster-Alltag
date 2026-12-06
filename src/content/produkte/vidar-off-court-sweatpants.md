@@ -43,6 +43,8 @@ minuspunkte:
   - "Abbaubarkeit nicht getestet"
   - "Keine Rücknahme"
   - "Keine Klimazahlen"
+punkte: 6
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "VIDAR: OFF COURT Plant-Based Baggy Sweatpants"

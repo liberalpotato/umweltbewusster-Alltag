@@ -46,6 +46,8 @@ minuspunkte:
   - "Keine Angaben zu Herkunft und Fabrik"
   - "Kein Kreislauf erklärt"
   - "Emissionen steigen"
+punkte: 2
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "Zara: Herren-Jeans (Übersicht)"

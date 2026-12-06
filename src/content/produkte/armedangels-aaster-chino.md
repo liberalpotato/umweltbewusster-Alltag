@@ -46,6 +46,8 @@ minuspunkte:
   - "Keine Rücknahme"
   - "Reparatur kostet"
   - "Elasthan"
+punkte: 5
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "Armedangels: Aaster Chino Pant Black"

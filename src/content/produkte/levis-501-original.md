@@ -36,9 +36,10 @@ kriterien:
     status: fehlt
     text: "109,95 €, im Black-Friday-Angebot deutlich weniger. Jeans großer Modeketten kosten meist 30 bis 50 € (Stand November 2026). Die 501 liegt beim Zwei- bis Dreifachen."
   aussehen:
-    status: offen
-    text: "Der Klassiker mit Knopfleiste und geradem Bein."
+    status: gut
+    text: "Der Klassiker mit Knopfleiste und geradem Bein. Von meinen Jeans trägt sich die Levi's am besten und sieht am besten aus."
 pluspunkte:
+  - "Trägt sich bei mir am besten und sieht am besten aus"
   - "Reine Baumwolle ohne Stretch"
   - "Eigene Ökobilanz, offene Klimazahlen"
   - "Fast nur Ökostrom im eigenen Betrieb"
@@ -46,6 +47,8 @@ minuspunkte:
   - "Keine Rücknahme in Deutschland gefunden"
   - "Reparatur kostet"
   - "Lieferkette kaum sauberer geworden"
+punkte: 4
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "Levi's: 501 Original Jeans"

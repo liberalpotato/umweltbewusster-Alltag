@@ -46,6 +46,8 @@ minuspunkte:
   - "Keine erklärte Rücknahme"
   - "Keine Reparatur"
   - "Keine Klimazahlen"
+punkte: 6
+entwurf: false
 stand: 2026-11-30
 quellen:
   - titel: "bonprix: Wide-Leg-Jeans Mid Waist mit Bio-Baumwolle"
