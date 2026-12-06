@@ -29,8 +29,8 @@ kriterien:
     status: teilweise
     text: "Grüner Knopf. Kein Cradle to Cradle, kein GOTS."
   versand:
-    status: offen
-    text: "Wie ich die Hose gekauft habe, trage ich hier nach."
+    status: teilweise
+    text: "Bei meinen bisherigen Bestellungen kam die Ware in einem normalen Pappkarton, nichts Besonderes. Eine wiederverwendbare Versandverpackung oder einen Rabatt dafür gibt es nicht. Versand ab 150 € kostenlos."
   preis:
     status: fehlt
     text: "78,10 € (UVP), im Angebot 62,99 €. Jogginghosen großer Modeketten kosten meist 15 bis 30 € (Stand November 2026). Trigema liegt beim Zwei- bis Fünffachen."
