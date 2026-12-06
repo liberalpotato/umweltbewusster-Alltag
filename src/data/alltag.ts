@@ -48,7 +48,21 @@ export const alltagsBereiche: AlltagsBereich[] = [
         },
       },
       { slug: 'pullover-hoodies', name: 'Pullover & Hoodies' },
-      { slug: 'hosen-jeans', name: 'Hosen & Jeans' },
+      {
+        slug: 'jeans',
+        name: 'Jeans',
+        wunsch: {
+          text: 'Eine Jeans kann viele Jahre halten, wenn man sie repariert. Ideal wäre deshalb eine Jeans, die Eigentum des Herstellers bleibt. Er repariert sie kostenlos und macht am Ende aus der alten Jeans eine neue.',
+          schritte: [
+            'Du nutzt die Jeans, sie gehört weiter dem Hersteller.',
+            'Reißt sie oder geht ein Knopf ab, repariert der Hersteller sie kostenlos.',
+            'Ist sie ganz verschlissen, gibst du sie zurück.',
+            'Der Hersteller macht aus dem Stoff neue Jeans. Stretch ist nur erlaubt, wenn er das Material trotzdem wiederverwenden kann.',
+          ],
+        },
+      },
+      { slug: 'hosen-zuhause', name: 'Gemütliche Hosen für Zuhause' },
+      { slug: 'hosen', name: 'Andere Hosen (Chinos & Co.)' },
       {
         slug: 'jacken',
         name: 'Jacken',
@@ -76,6 +90,7 @@ export const alltagsBereiche: AlltagsBereich[] = [
         },
       },
       { slug: 'sportkleidung', name: 'Sportkleidung' },
+      { slug: 'sporthosen', name: 'Sporthosen' },
       { slug: 'accessoires', name: 'Accessoires' },
       { slug: 'taschen', name: 'Taschen' },
     ],
@@ -180,8 +195,8 @@ export const kriterienKleidung = [
 
 export type KriteriumKey = (typeof kriterienKleidung)[number]['key'];
 
-/** Reparatur bewertet Florian nur bei hochwertigen Teilen (Hosen, Jacken, Rucksäcke und Taschen, Schuhe). */
-export const reparaturUnterkategorien = ['hosen-jeans', 'jacken', 'taschen', 'schuhe'];
+/** Reparatur bewertet Florian nur bei hochwertigen Teilen (Jeans und andere Hosen, nicht Sport- und Zuhause-Hosen; Jacken, Rucksäcke und Taschen, Schuhe). */
+export const reparaturUnterkategorien = ['jeans', 'hosen', 'jacken', 'taschen', 'schuhe'];
 
 /**
  * Florians Leder-Check (2026-11-15): Leder ist nur in Ordnung, wenn alle fünf Bedingungen erfüllt sind.
