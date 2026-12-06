@@ -96,9 +96,9 @@ export const alltagsBereiche: AlltagsBereich[] = [
         slug: 'taschen',
         name: 'Taschen',
         wunsch: {
-          text: 'Eine Tasche zum Ausgehen soll lange schön bleiben und am Ende nicht im Müll landen. Am besten entsteht sie aus Material, das schon da ist, oder aus einem einzigen Material, das wieder zu einer neuen Tasche werden kann. Der Hersteller erklärt offen, wie das funktioniert.',
+          text: 'Eine Tasche zum Ausgehen soll lange schön bleiben und am Ende nicht im Müll landen. Sie ist so gebaut, dass der Hersteller jedes Teil wieder in den biologischen oder den technischen Kreislauf bringen kann. Der Hersteller erklärt offen, wie das funktioniert.',
           schritte: [
-            'Die Tasche ist aus upgecyceltem Material oder aus einem einzigen Material, ohne Kunstleder-Mix.',
+            'Jedes Teil gehört in einen Kreislauf, zum Beispiel Reißverschluss in den technischen und Garn in den biologischen. Kein Kunstleder-Mix, der sich nicht mehr trennen lässt.',
             'Geht etwas kaputt, repariert der Hersteller sie, zum Beispiel Reißverschluss oder Gurt.',
             'Brauchst du sie nicht mehr, nimmt der Hersteller sie zurück.',
             'Er macht daraus eine neue Tasche oder bringt das Material nachweisbar zurück in einen Kreislauf.',
@@ -178,12 +178,12 @@ export const alltagsBereiche: AlltagsBereich[] = [
         slug: 'rucksaecke-sporttaschen',
         name: 'Rucksäcke & Sporttaschen',
         wunsch: {
-          text: 'Ein Rucksack wird jeden Tag benutzt und soll viele Jahre halten. Ideal ist ein Rucksack aus einem einzigen Material, den der Hersteller repariert und am Ende zurücknimmt. Noch besser: Der Rucksack bleibt Eigentum des Herstellers, dann ist sicher, dass er wirklich wieder zu einem neuen Rucksack wird.',
+          text: 'Ein Rucksack wird jeden Tag benutzt und soll viele Jahre halten. Ideal ist ein Rucksack, der so gebaut ist, dass der Hersteller jedes Teil wieder in einen Kreislauf bringen kann: in den biologischen oder in den technischen. Er muss nicht aus einem einzigen Material sein, aber kein Material darf verloren gehen. Noch besser: Der Rucksack bleibt Eigentum des Herstellers, dann ist sicher, dass er wirklich zurückkommt.',
           schritte: [
-            'Der Rucksack ist aus einem einzigen Material, auch Reißverschluss, Schnallen und Garn.',
+            'Jedes Teil gehört in einen Kreislauf: Reißverschluss und Verschluss zum Beispiel in den technischen, das Garn in den biologischen. Die Teile lassen sich leicht voneinander trennen.',
             'Geht etwas kaputt, gibt es Ersatzteile und eine Reparatur in deiner Nähe.',
             'Brauchst du ihn nicht mehr, gibst du ihn zurück. Der Hersteller prüft ihn und gibt ihn aufbereitet weiter.',
-            'Was nicht mehr geht, wird zu neuem Material für den nächsten Rucksack.',
+            'Was nicht mehr geht, trennt der Hersteller: Technische Teile werden zu neuem Material, biologische kehren nützlich in die Natur zurück.',
           ],
         },
       },
