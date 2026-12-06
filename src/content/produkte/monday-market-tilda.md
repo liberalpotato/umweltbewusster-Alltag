@@ -10,7 +10,8 @@ preis: "179 € bei Monday Market (Dezember 2026)"
 shop:
   name: monday-market.com
   url: https://monday-market.com/shop/handtaschen-leder/ledertasche-tilda-in-schwarz/
-entwurf: true
+entwurf: false
+punkte: 4
 kriterien:
   kreislauf:
     status: fehlt

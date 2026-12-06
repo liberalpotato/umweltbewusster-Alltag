@@ -10,7 +10,8 @@ preis: "189 € bei O My Bag (Dezember 2026)"
 shop:
   name: omybagamsterdam.com
   url: https://omybagamsterdam.com/products/maya-black-classic-leather
-entwurf: true
+entwurf: false
+punkte: 6
 kriterien:
   kreislauf:
     status: teilweise

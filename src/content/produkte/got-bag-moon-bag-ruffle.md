@@ -10,6 +10,7 @@ preis: "69,00 € bei GOT BAG (Dezember 2026), dort zum Teil ausverkauft"
 shop:
   name: got-bag.com
   url: https://got-bag.com/products/moon-bag-ruffle
+punkte: 6
 kriterien:
   kreislauf:
     status: teilweise
@@ -47,7 +48,7 @@ minuspunkte:
   - "Keine Rücknahme alter Taschen"
   - "PU-Beschichtung erschwert Recycling"
   - "Keine Zahlen zum Wasser"
-entwurf: true
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "GOT BAG: Moon Bag Ruffle"

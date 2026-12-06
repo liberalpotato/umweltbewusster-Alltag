@@ -10,7 +10,8 @@ preis: "298 € statt 330 € bei Marin et Marine, Vorbestellung, Versand im Feb
 shop:
   name: marinetmarine.com
   url: https://marinetmarine.com/products/lune-bag-leder-noir
-entwurf: true
+entwurf: false
+punkte: 5
 kriterien:
   kreislauf:
     status: teilweise

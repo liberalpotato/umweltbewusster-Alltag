@@ -10,7 +10,8 @@ preis: "77 € statt 110 € bei Matt & Nat Europe, zurzeit nur Vorbestellung (D
 shop:
   name: euro.mattandnat.com
   url: https://euro.mattandnat.com/products/abbi-vegan-tote-bag-grain
-entwurf: true
+entwurf: false
+punkte: 2
 kriterien:
   kreislauf:
     status: fehlt

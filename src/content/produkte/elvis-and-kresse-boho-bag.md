@@ -10,7 +10,8 @@ preis: "225 £ (rund 260 €) bei Elvis & Kresse, Versand in die EU ohne Zoll (D
 shop:
   name: elvisandkresse.com
   url: https://www.elvisandkresse.com/products/boho-bag
-entwurf: true
+entwurf: false
+punkte: 6
 kriterien:
   kreislauf:
     status: teilweise

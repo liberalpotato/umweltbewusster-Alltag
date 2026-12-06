@@ -10,7 +10,8 @@ preis: "79 € bei Nordlicht (Dezember 2026)"
 shop:
   name: nordlichtstore.com
   url: https://nordlichtstore.com/products/bauchtasche-tomma-cord-braun-aus-100-bio-baumwolle
-entwurf: true
+entwurf: false
+punkte: 5
 kriterien:
   kreislauf:
     status: teilweise

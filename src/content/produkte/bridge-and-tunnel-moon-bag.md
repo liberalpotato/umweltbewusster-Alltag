@@ -10,7 +10,8 @@ preis: "89 € bei Bridge & Tunnel (Dezember 2026)"
 shop:
   name: bridgeandtunnel.de
   url: https://bridgeandtunnel.de/produkt/moon-bag-x-elisa-klinkenberg/
-entwurf: true
+entwurf: false
+punkte: 5
 kriterien:
   kreislauf:
     status: teilweise

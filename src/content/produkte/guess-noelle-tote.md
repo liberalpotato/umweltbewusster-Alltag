@@ -10,7 +10,8 @@ preis: "100,95 € statt 154,95 € bei Zalando (Dezember 2026)"
 shop:
   name: zalando.de
   url: https://www.zalando.de/guess-noelle-ii-tote-handtasche-black-gu151h7xm-q11.html
-entwurf: true
+entwurf: false
+punkte: 1
 kriterien:
   kreislauf:
     status: fehlt
