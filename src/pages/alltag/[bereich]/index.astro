@@ -27,17 +27,6 @@ const kriterienTitel = bereich.slug === 'kleidung' ? 'Worauf ich bei Kleidung ac
   </SeitenKopf>
 
   <div class="abschnitt-kopf abschnitt-kopf-oben">
-    <h2>Beiträge zum Thema</h2>
-  </div>
-  {beitraege.length > 0 ? (
-    <ul class="raster raster-beitraege">
-      {beitraege.map((r) => <li><BeitragKarte beitrag={r} /></li>)}
-    </ul>
-  ) : (
-    <div class="leer-karte"><p>Der erste Beitrag zu diesem Bereich entsteht gerade.</p></div>
-  )}
-
-  <div class="abschnitt-kopf">
     <h2>Unterkategorien</h2>
     <p>{produkte.length} {produkte.length === 1 ? 'Produkt' : 'Produkte'} im Check</p>
   </div>
@@ -61,6 +50,18 @@ const kriterienTitel = bereich.slug === 'kleidung' ? 'Worauf ich bei Kleidung ac
       );
     })}
   </ul>
+
+
+  <div class="abschnitt-kopf">
+    <h2>Beiträge zum Thema</h2>
+  </div>
+  {beitraege.length > 0 ? (
+    <ul class="raster raster-beitraege">
+      {beitraege.map((r) => <li><BeitragKarte beitrag={r} /></li>)}
+    </ul>
+  ) : (
+    <div class="leer-karte"><p>Der erste Beitrag zu diesem Bereich entsteht gerade.</p></div>
+  )}
 
   {kriterien.length > 0 && (
     <>
