@@ -4,7 +4,9 @@ marke: GUESS
 bereich: kleidung
 unterkategorie: taschen
 beschreibung: "GUESS Noelle Tote im Vergleich: Handtasche aus Kunstleder (PU) mit Polyester-Futter, ohne Angaben zu Herkunft, Reparatur oder Kreislauf."
-kurz: "Eine große Damenhandtasche einer bekannten Modemarke, hier als Vergleich zu den nachhaltigen Taschen. Sie ist aus Kunstleder (Polyurethan) mit Futter aus Polyester. Wo sie gefertigt wird und was am Ende mit ihr passiert, erfährt man nicht."
+kurz: "Eine große Damenhandtasche einer bekannten Modemarke, hier als Vergleich zu den nachhaltigen Taschen. Sie ist aus Kunstleder (Polyurethan) mit Futter aus Polyester. Wo sie gefertigt wird und was am Ende mit ihr passiert, erfährt man nicht. Das Foto zeigt meine eigene GUESS-Handtasche mit 4G-Logomuster, ein ähnliches Modell aus Kunstleder."
+foto: /produkte/guess-handtasche.webp
+fotoAlt: "Meine eigene GUESS-Handtasche in Beige mit 4G-Logomuster, weißen Henkeln und goldenen Beschlägen"
 material: "Außen Polyurethan (Kunstleder), Futter Polyester; H 26,5 × L 37 × B 9,5 cm, 920 g"
 preis: "100,95 € statt 154,95 € bei Zalando (Dezember 2026)"
 shop:
