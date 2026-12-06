@@ -783,5 +783,9 @@ main > .teilen-kasten { margin-top: 2.5rem; }
 .duell figcaption small { display: block; font-weight: 500; font-size: 0.82rem; opacity: 0.9; }
 .duell .duell-punkte { display: inline-block; margin-top: 0.5rem; padding: 0.15rem 0.7rem; border-radius: 999px; background: var(--karte); color: var(--text); font-weight: 800; border: 2px solid var(--tinte); }
 @media (max-width: 30rem) { .duell img { height: 8rem; } }
+.duell-link, .artikel .duell-link { display: block; color: inherit; text-decoration: none; }
+.duell-link figure { height: 100%; box-sizing: border-box; transition: transform 0.15s, box-shadow 0.15s; }
+.duell-link:hover figure, .duell-link:focus-visible figure { transform: translate(-2px, -2px); box-shadow: 8px 8px 0 var(--tinte); }
+.duell .duell-mehr { display: block; margin-top: 0.5rem; font-size: 0.85rem; font-weight: 700; text-decoration: underline; }
 .artikel .tabelle-rahmen { clear: both; margin: 1.5rem 0 2rem; }
 .vergleich td.sieger { font-weight: 700; background: var(--b-hell); }

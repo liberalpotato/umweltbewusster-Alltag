@@ -37,8 +37,8 @@ quellen:
 Beide Taschen habe ich zu Hause: eine GUESS-Handtasche aus Kunstleder und die Airpaq Moonbaq aus alten Airbags. Beide wiegen ungefähr gleich viel. Hier vergleiche ich sie ehrlich, auch da, wo die GUESS gewinnt.
 
 <div class="duell">
-<figure><img src="/produkte/guess-handtasche.webp" alt="Meine GUESS-Handtasche in Beige mit 4G-Logomuster, weißen Henkeln und goldenen Beschlägen" /><figcaption>GUESS Handtasche<small>Kunstleder (Polyurethan), rund 100 bis 155 €</small></figcaption><span class="duell-punkte">1 von 10</span></figure>
-<figure><img src="/produkte/airpaq-moonbaq-1.webp" alt="Meine Airpaq Moonbaq in Schwarz, Halbmondform mit Gurt aus Sicherheitsgurt" /><figcaption>Airpaq Moonbaq<small>alte Airbags und Sicherheitsgurte, 79 €</small></figcaption><span class="duell-punkte">8 von 10</span></figure>
+<a href="/produkte/guess-noelle-tote/" class="duell-link" aria-label="Zur Produktseite GUESS Handtasche"><figure><img src="/produkte/guess-handtasche.webp" alt="Meine GUESS-Handtasche in Beige mit 4G-Logomuster, weißen Henkeln und goldenen Beschlägen" /><figcaption>GUESS Handtasche<small>Kunstleder (Polyurethan), rund 100 bis 155 €</small></figcaption><span class="duell-punkte">1 von 10</span><span class="duell-mehr">Zur Produktseite →</span></figure></a>
+<a href="/produkte/airpaq-moonbaq/" class="duell-link" aria-label="Zur Produktseite Airpaq Moonbaq"><figure><img src="/produkte/airpaq-moonbaq-1.webp" alt="Meine Airpaq Moonbaq in Schwarz, Halbmondform mit Gurt aus Sicherheitsgurt" /><figcaption>Airpaq Moonbaq<small>alte Airbags und Sicherheitsgurte, 79 €</small></figcaption><span class="duell-punkte">8 von 10</span><span class="duell-mehr">Zur Produktseite →</span></figure></a>
 </div>
 
 ## Die Rangfolge
