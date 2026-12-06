@@ -75,9 +75,12 @@ const produkte = defineCollection({
         beschichtung: kriterium,
         abbautest: kriterium,
         ruecknahme: kriterium,
-        sohle: kriterium,
+        /** Nur bei Schuhen. Bei Taschen fällt die Bedingung weg (Florian, 2026-11-29). */
+        sohle: kriterium.optional(),
       })
       .optional(),
+    /** Eigene Fotos von Florian, freigestellt, in public/produkte/ (keine Herstellerfotos). */
+    bilder: z.array(z.object({ src: z.string(), alt: z.string() })).default([]),
     pluspunkte: z.array(z.string()),
     minuspunkte: z.array(z.string()),
     stand: z.coerce.date(),
@@ -89,7 +92,7 @@ const produkte = defineCollection({
     for (const key of pflicht) {
       if (!d.kriterien[key]) ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['kriterien', key], message: `Kriterium „${key}“ fehlt` });
     }
-    const erlaubt = new Set([...pflicht, ...(d.bereich === 'kleidung' ? ['reparatur'] : [])]);
+    const erlaubt = new Set([...pflicht, ...(d.bereich === 'kleidung' || d.bereich === 'freizeit-reisen' ? ['reparatur'] : [])]);
     for (const key of Object.keys(d.kriterien)) {
       if (!erlaubt.has(key)) ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['kriterien', key], message: `Kriterium „${key}“ gibt es im Bereich ${d.bereich} nicht` });
     }

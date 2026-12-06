@@ -128,7 +128,19 @@ export const alltagsBereiche: AlltagsBereich[] = [
         },
       },
       { slug: 'accessoires', name: 'Accessoires' },
-      { slug: 'taschen', name: 'Taschen' },
+      {
+        slug: 'taschen',
+        name: 'Taschen',
+        wunsch: {
+          text: 'Eine Tasche zum Ausgehen soll lange schön bleiben und am Ende nicht im Müll landen. Sie ist so gebaut, dass der Hersteller jedes Teil wieder in den biologischen oder den technischen Kreislauf bringen kann. Der Hersteller erklärt offen, wie das funktioniert.',
+          schritte: [
+            'Jedes Teil gehört in einen Kreislauf, zum Beispiel Reißverschluss in den technischen und Garn in den biologischen. Kein Kunstleder-Mix, der sich nicht mehr trennen lässt.',
+            'Geht etwas kaputt, repariert der Hersteller sie, zum Beispiel Reißverschluss oder Gurt.',
+            'Brauchst du sie nicht mehr, nimmt der Hersteller sie zurück.',
+            'Er macht daraus eine neue Tasche oder bringt das Material nachweisbar zurück in einen Kreislauf.',
+          ],
+        },
+      },
     ],
   },
   {
@@ -222,8 +234,22 @@ export const alltagsBereiche: AlltagsBereich[] = [
     beschreibung: 'Reisetasche, Rucksack, Sport- und Freizeitbedarf.',
     icon: 'reisen',
     farbe: 'lila',
-    aktiv: false,
-    unterkategorien: [],
+    aktiv: true,
+    unterkategorien: [
+      {
+        slug: 'rucksaecke-sporttaschen',
+        name: 'Rucksäcke',
+        wunsch: {
+          text: 'Ein Rucksack wird jeden Tag benutzt und soll viele Jahre halten. Ideal ist ein Rucksack, der so gebaut ist, dass der Hersteller jedes Teil wieder in einen Kreislauf bringen kann: in den biologischen oder in den technischen. Er muss nicht aus einem einzigen Material sein, aber kein Material darf verloren gehen. Noch besser: Der Rucksack bleibt Eigentum des Herstellers, dann ist sicher, dass er wirklich zurückkommt.',
+          schritte: [
+            'Jedes Teil gehört in einen Kreislauf: Reißverschluss und Verschluss zum Beispiel in den technischen, das Garn in den biologischen. Die Teile lassen sich leicht voneinander trennen.',
+            'Geht etwas kaputt, gibt es Ersatzteile und eine Reparatur in deiner Nähe.',
+            'Brauchst du ihn nicht mehr, gibst du ihn zurück. Der Hersteller prüft ihn und gibt ihn aufbereitet weiter.',
+            'Was nicht mehr geht, trennt der Hersteller: Technische Teile werden zu neuem Material, biologische kehren nützlich in die Natur zurück.',
+          ],
+        },
+      },
+    ],
   },
 ];
 
@@ -258,7 +284,7 @@ export const kriterienKleidung = [
 export type KriteriumKey = (typeof kriterienKleidung)[number]['key'];
 
 /** Reparatur bewertet Florian nur bei hochwertigen Teilen (Jeans und andere Hosen, nicht Sport- und Zuhause-Hosen; Jacken, Rucksäcke und Taschen, Schuhe). */
-export const reparaturUnterkategorien = ['jeans', 'hosen', 'jacken', 'taschen', 'schuhe'];
+export const reparaturUnterkategorien = ['jeans', 'hosen', 'jacken', 'taschen', 'schuhe', 'rucksaecke-sporttaschen'];
 
 /**
  * Florians Leder-Check (2026-11-15): Leder ist nur in Ordnung, wenn alle fünf Bedingungen erfüllt sind.
@@ -268,8 +294,8 @@ export const lederKriterien = [
   { key: 'chromfrei', name: 'Chromfrei gegerbt', frage: 'Wurde pflanzlich, mit Zeolith oder anders ohne Chrom gegerbt?' },
   { key: 'beschichtung', name: 'Ohne Kunststoffbeschichtung', frage: 'Ist das Leder frei von Kunststoff-Finish?' },
   { key: 'abbautest', name: 'Abbaubarkeit belegt', frage: 'Zeigt ein Test, dass sich das Leder abbaut?' },
-  { key: 'ruecknahme', name: 'Rücknahme', frage: 'Nimmt der Hersteller alte Schuhe zurück?' },
-  { key: 'sohle', name: 'Sohle tauschbar', frage: 'Lässt sich die Sohle erneuern?' },
+  { key: 'ruecknahme', name: 'Rücknahme', frage: 'Nimmt der Hersteller alte Produkte zurück?' },
+  { key: 'sohle', name: 'Sohle tauschbar', frage: 'Nur bei Schuhen: Lässt sich die Sohle erneuern?' },
 ] as const;
 
 export type LederKey = (typeof lederKriterien)[number]['key'];
@@ -306,7 +332,8 @@ export const ohneAkkuUnterkategorien = ['handzahnbuersten'];
 
 /** Die Kriterien eines Bereichs (alle, ohne Ausnahmen für Unterkategorien). */
 export function kriterienBereich(bereich: string) {
-  if (bereich === 'kleidung') return kriterienKleidung;
+  // Rucksäcke bewertet Florian wie Kleidung (2026-11-29).
+  if (bereich === 'kleidung' || bereich === 'freizeit-reisen') return kriterienKleidung;
   if (bereich === 'wohnen') return kriterienLicht;
   if (bereich === 'bad-koerperpflege') return kriterienZahnbuerste;
   return [];
@@ -314,7 +341,7 @@ export function kriterienBereich(bereich: string) {
 
 /** Die Kriterien, die für eine Unterkategorie gelten. */
 export function kriterienFuer(bereich: string, unterkategorie: string): readonly { key: string; name: string; frage: string }[] {
-  if (bereich === 'kleidung') {
+  if (bereich === 'kleidung' || bereich === 'freizeit-reisen') {
     return kriterienKleidung.filter((k) => k.key !== 'reparatur' || reparaturUnterkategorien.includes(unterkategorie));
   }
   if (bereich === 'bad-koerperpflege') {
