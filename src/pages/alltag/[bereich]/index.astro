@@ -18,7 +18,7 @@ const produkte = (await sichtbareProdukte()).filter((p) => p.data.bereich === be
 const beitraege = (await veroeffentlichteRatgeber()).filter((r) => r.data.bereich === bereich.slug);
 const anzahl = (slug: string) => produkte.filter((p) => p.data.unterkategorie === slug).length;
 const kriterien = kriterienBereich(bereich.slug);
-const kriterienTitel = bereich.slug === 'kleidung' ? 'Worauf ich bei Kleidung achte' : bereich.slug === 'wohnen' ? 'Worauf ich bei Lampen achte' : bereich.slug === 'freizeit-reisen' ? 'Worauf ich bei Rucksäcken und Sporttaschen achte' : 'Worauf ich achte';
+const kriterienTitel = bereich.slug === 'kleidung' ? 'Worauf ich bei Kleidung achte' : bereich.slug === 'wohnen' ? 'Worauf ich bei Lampen achte' : bereich.slug === 'freizeit-reisen' ? 'Worauf ich bei Rucksäcken achte' : 'Worauf ich achte';
 ---
 
 <Base titel={bereich.name} beschreibung={`${bereich.name} nachhaltig: Beiträge und Produkte im ehrlichen Check. ${bereich.beschreibung}`} weit>

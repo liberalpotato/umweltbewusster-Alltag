@@ -32,7 +32,7 @@ kriterien:
     text: "Kein Produktsiegel. Die Näherei hat ISO 9001, ISO 14001, SA 8000 und den Global Recycled Standard, das gilt aber für den Betrieb, nicht für die Tasche."
   versand:
     status: teilweise
-    text: "Airpaq versendet mit DHL GoGreen. Zur Verpackung steht nichts auf der Produktseite."
+    text: "Mein Moonbaq kam in einem normalen Karton. Laut Airpaq gehen Bestellungen mit DHL GoGreen in recycelten Kartons ohne zusätzliches Füllmaterial raus. Eine Mehrwegverpackung gibt es nicht."
   preis:
     status: fehlt
     text: "79 €. Einfache Taschen kosten bei großen Modeketten ab rund 30 € (Stand November 2026). Das ist mehr als das Doppelte."
@@ -68,6 +68,9 @@ quellen:
   - titel: "Airpaq: Circular Return"
     url: https://www.airpaq.de/pages/circular-return
     hinweis: "50-€-Gutschein"
+  - titel: "Airpaq: Startseite"
+    url: https://www.airpaq.de/
+    hinweis: "DHL GoGreen, recycelte Kartons, kein Füllmaterial"
   - titel: "Airpaq: Mission"
     url: https://www.airpaq.de/en/pages/mission
   - titel: "Airpaq: Alaaf Hipbaq (FAQ zur Garantie)"

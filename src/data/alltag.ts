@@ -176,7 +176,7 @@ export const alltagsBereiche: AlltagsBereich[] = [
     unterkategorien: [
       {
         slug: 'rucksaecke-sporttaschen',
-        name: 'Rucksäcke & Sporttaschen',
+        name: 'Rucksäcke',
         wunsch: {
           text: 'Ein Rucksack wird jeden Tag benutzt und soll viele Jahre halten. Ideal ist ein Rucksack, der so gebaut ist, dass der Hersteller jedes Teil wieder in einen Kreislauf bringen kann: in den biologischen oder in den technischen. Er muss nicht aus einem einzigen Material sein, aber kein Material darf verloren gehen. Noch besser: Der Rucksack bleibt Eigentum des Herstellers, dann ist sicher, dass er wirklich zurückkommt.',
           schritte: [
@@ -251,7 +251,7 @@ export const kriterienLicht = [
 
 /** Die Kriterien eines Bereichs (alle, ohne Ausnahmen für Unterkategorien). */
 export function kriterienBereich(bereich: string) {
-  // Rucksäcke & Sporttaschen bewertet Florian wie Kleidung (2026-11-29).
+  // Rucksäcke bewertet Florian wie Kleidung (2026-11-29).
   if (bereich === 'kleidung' || bereich === 'freizeit-reisen') return kriterienKleidung;
   if (bereich === 'wohnen') return kriterienLicht;
   return [];

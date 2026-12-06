@@ -32,7 +32,7 @@ kriterien:
     text: "Kein Produktsiegel. Die Näherei hat ISO 9001, ISO 14001, SA 8000 und den Global Recycled Standard, das gilt aber für den Betrieb, nicht für den Rucksack."
   versand:
     status: teilweise
-    text: "Laut Airpaq geht die Bestellung mit DHL GoGreen in recycelten Kartons und ohne zusätzliches Füllmaterial raus. Eine Mehrwegverpackung gibt es nicht."
+    text: "Mein Rolltop kam in einem normalen Karton. Laut Airpaq geht die Bestellung mit DHL GoGreen in recycelten Kartons und ohne zusätzliches Füllmaterial raus. Eine Mehrwegverpackung gibt es nicht."
   preis:
     status: fehlt
     text: "159 €. Rucksäcke kosten bei großen Modeketten rund 40 € (Stand November 2026). Das ist fast das Vierfache."

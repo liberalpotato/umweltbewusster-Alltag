@@ -26,7 +26,7 @@ kriterien:
     text: "5 Jahre Garantie, Ortlieb repariert oder ersetzt dann kostenlos. Ortlieb-Taschen gelten als sehr robust (Einschätzung). Wie lange dieser Rucksack im Alltag hält, kann ich noch nicht sagen."
   klima:
     status: fehlt
-    text: "Laut Ortlieb kommt der Strom zu 100 % aus erneuerbaren Quellen, ein Drittel aus der eigenen Solaranlage. Das CO₂ aus dem Gasverbrauch gleicht Ortlieb aus, mit welchen Projekten, steht nicht da. Bei Bestellungen über 120 € schützt Ortlieb 1 m² Regenwald. Absolute CO₂-Zahlen, Angaben zum Material und zum Wasser fehlen. Ortlieb ist nicht CO₂-negativ."
+    text: "Laut Ortlieb kommt der Strom zu 100 % aus erneuerbaren Quellen, ein Drittel aus der eigenen Solaranlage. Ausgeglichen wird nur das CO₂ aus dem Gasverbrauch, mit welchen Projekten, steht nicht da. Alle anderen Emissionen, vor allem aus Material und Lieferkette, gleicht Ortlieb nicht aus und nennt dafür auch keine Zahlen. Die Klimabilanz auf der Ortlieb-Seite reicht nur bis 2018. Bei Bestellungen über 120 € schützt Ortlieb 1 m² Regenwald. Absolute CO₂-Zahlen, Angaben zum Material und zum Wasser fehlen. Ortlieb ist nicht CO₂-negativ."
   siegel:
     status: fehlt
     text: "Kein Siegel wie Grüner Knopf oder Cradle to Cradle gefunden."
