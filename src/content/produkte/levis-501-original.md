@@ -30,8 +30,8 @@ kriterien:
     status: fehlt
     text: "Kein Siegel auf der Produktseite."
   versand:
-    status: offen
-    text: "Wie meine Levi's ankam, trage ich hier nach."
+    status: gut
+    text: "Ich habe meine Levi's im Laden gekauft, ganz ohne Versandverpackung."
   preis:
     status: fehlt
     text: "109,95 €, im Black-Friday-Angebot deutlich weniger. Jeans großer Modeketten kosten meist 30 bis 50 € (Stand November 2026). Die 501 liegt beim Zwei- bis Dreifachen."

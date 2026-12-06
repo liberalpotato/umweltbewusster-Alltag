@@ -30,8 +30,8 @@ kriterien:
     status: teilweise
     text: "B Corp (Unternehmenssiegel). Kein Cradle to Cradle, kein Grüner Knopf."
   versand:
-    status: offen
-    text: "Wie meine MUD Jeans verpackt ankam, trage ich hier nach."
+    status: gut
+    text: "Ich habe meine MUD Jeans im Laden gekauft, ganz ohne Versandverpackung."
   preis:
     status: fehlt
     text: "149,95 €. Jeans großer Modeketten kosten meist 30 bis 50 € (Stand November 2026). MUD liegt damit beim Drei- bis Fünffachen. Das Leasing-Abo, bei dem MUD Eigentümer blieb, gibt es nicht mehr."
