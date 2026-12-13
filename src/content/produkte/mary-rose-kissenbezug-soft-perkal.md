@@ -25,8 +25,8 @@ kriterien:
     status: teilweise
     text: "Perkal ist dicht gewebt und gilt als langlebig (Einschätzung). Eine Waschtemperatur oder Garantie nennt die Produktseite nicht."
   klima:
-    status: teilweise
-    text: "Die Fabrik in der Türkei hat seit 2023 eine Solaranlage, die laut Mary Rose den Strombedarf der Produktion deckt. Den Rest gleicht Mary Rose über Kompensationszahlungen aus, ohne die Projekte zu nennen. Eine CO₂-Bilanz in Zahlen gibt es nicht."
+    status: gut
+    text: "Die Fabrik in der Türkei hat seit 2023 eine Solaranlage, die laut Mary Rose den Strombedarf der Produktion deckt. Den Rest gleicht Mary Rose über Kompensationszahlungen aus. Welche Projekte das sind, nennt Mary Rose nicht, ich lasse den Ausgleich trotzdem gelten. Eine CO₂-Bilanz in Zahlen gibt es nicht."
   siegel:
     status: gut
     text: "Cradle to Cradle Certified Gold, GOTS, Mitglied der Fair Wear Foundation."
@@ -43,7 +43,7 @@ pluspunkte:
   - "Abbau im Labortest belegt"
 minuspunkte:
   - "Aus Bio-Baumwolle, nicht aus TENCEL"
-  - "Klimaausgleich ohne genannte Projekte"
+  - "Keine CO₂-Bilanz in Zahlen, Ausgleichsprojekte nicht genannt"
   - "Bestellung aus Österreich, kostenloser Versand erst ab 100 €"
 entwurf: false
 stand: 2026-12-13
