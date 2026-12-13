@@ -10,6 +10,7 @@ preis: "Rund 490 € im Handel (Marktpreis laut Beko, November 2025)"
 shop:
   name: coolblue.de
   url: https://www.coolblue.de/produkt/979430/beko-b5wf69410w.html
+punkte: 5
 kriterien:
   eigentum:
     status: fehlt
@@ -40,6 +41,7 @@ minuspunkte:
   - "Keine Miete, keine Rücknahme in Deutschland"
   - "Haltbarkeit nur für 1.200 Waschgänge belegt"
   - "Keine absoluten CO₂-Zahlen"
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Beko: Waschmaschine B5WF69410W"

@@ -10,6 +10,7 @@ preis: "26,99 € im Monat plus einmalig 49 bis 199 €, Mindestlaufzeit 12 Mona
 shop:
   name: coolblue.de
   url: https://www.coolblue.de/waschmaschinen/abonnements/bosch
+punkte: 5
 kriterien:
   eigentum:
     status: teilweise
@@ -40,6 +41,7 @@ minuspunkte:
   - "Eigentümer ist der Händler, nicht der Hersteller"
   - "Unklar, was mit Rückläufern passiert"
   - "Strom und Wasser zahlst du selbst"
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Coolblue: Waschmaschinen-Abos von Bosch"

@@ -10,6 +10,7 @@ preis: "3.520 Franken in der Schweiz (Dezember 2026). Einen Händler in Deutschl
 shop:
   name: vzug.com (Schweiz)
   url: https://www.vzug.com/ch/en/product/1104200009
+punkte: 2
 kriterien:
   eigentum:
     status: fehlt
@@ -39,6 +40,7 @@ minuspunkte:
   - "Sehr teuer"
   - "Sonderprogramme nur im Abo"
   - "In Deutschland nicht im Handel"
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "V-ZUG: AdoraWash V4000 OptiDos"

@@ -10,6 +10,7 @@ preis: "Marktübliche Preise pro Waschgang, die appWash festlegt (Dezember 2026)
 shop:
   name: miele.com (appWash)
   url: https://www.miele.com/media/ex/ce/Professional/appwash_brochure_de.pdf
+punkte: 7
 kriterien:
   eigentum:
     status: gut
@@ -40,6 +41,7 @@ minuspunkte:
   - "Nur für Vermieter und Wohnheime"
   - "Unklar, wer Strom und Wasser zahlt"
   - "Keine Preise pro Waschgang genannt"
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Miele: appWash Broschüre"

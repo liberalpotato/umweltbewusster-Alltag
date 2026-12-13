@@ -10,6 +10,7 @@ preis: "619 € (Dezember 2026)"
 shop:
   name: bosch-home.com
   url: https://www.bosch-home.com/de/de/product/waschen-trocknen/waschmaschinen/unterbaufaehig/WUU28T70
+punkte: 4
 kriterien:
   eigentum:
     status: fehlt
@@ -40,6 +41,7 @@ minuspunkte:
   - "Nur Energieklasse B"
   - "Keine Rücknahme durch Bosch"
   - "Kein Dauertest bekannt"
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Bosch: Serie 6 WUU28T70"

@@ -10,6 +10,7 @@ preis: "Ab 23,50 € im Monat, Laufzeit 36 oder 48 Monate, dazu eventuell eine E
 shop:
   name: all-in-plus.com (Bosch)
   url: https://www.all-in-plus.com/de-de
+punkte: 6
 kriterien:
   eigentum:
     status: gut
@@ -40,6 +41,7 @@ minuspunkte:
   - "Strom und Wasser zahlst du selbst"
   - "Das Mietgerät hat nur Energieklasse B"
   - "Über 4 Jahre fast doppelt so teuer wie Kaufen"
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Bosch: BlueMovement und All-in+"

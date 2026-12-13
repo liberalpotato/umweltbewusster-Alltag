@@ -7,6 +7,7 @@ beschreibung: "Gebrauchte Waschmaschine von privat im Check: keine neue Herstell
 kurz: "Eine gebrauchte Waschmaschine, zum Beispiel von Kleinanzeigen, aus dem Bekanntenkreis oder aus dem Sozialkaufhaus. Für sie wird kein neues Gerät gebaut. Am besten eine Markenmaschine, die nach März 2021 auf den Markt kam: Dann muss der Hersteller noch Ersatzteile liefern."
 material: "Je nach Maschine"
 preis: "Je nach Maschine, oft ein Bruchteil des Neupreises (Einschätzung, Dezember 2026)"
+punkte: 7
 kriterien:
   eigentum:
     status: teilweise
@@ -37,6 +38,7 @@ minuspunkte:
   - "Keine Garantie"
   - "Ältere Geräte brauchen oft mehr Strom und Wasser"
   - "Kein Hersteller nimmt sie zurück"
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Öko-Institut: FAQ Langlebigkeit elektronischer Produkte (2018)"

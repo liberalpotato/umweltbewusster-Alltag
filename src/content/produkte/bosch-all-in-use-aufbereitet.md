@@ -10,6 +10,7 @@ preis: "Monatlicher Festpreis, den Bosch erst im Bestellprozess nennt. Neue Miet
 shop:
   name: all-in-plus.com (Bosch)
   url: https://www.all-in-plus.com/de-de
+punkte: 8
 kriterien:
   eigentum:
     status: gut
@@ -40,6 +41,7 @@ minuspunkte:
   - "Strom und Wasser zahlst du selbst"
   - "Preis und Energieklasse erst im Bestellprozess sichtbar"
   - "Zustand der Geräte nicht beschrieben"
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Bosch: All-in+ (Mieten statt Kaufen, All-in+ Use, All-in+ Yours)"

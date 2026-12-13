@@ -10,6 +10,7 @@ preis: "17,95 € im Monat plus 0,40 € pro Waschgang oder 23,95 € im Monat p
 shop:
   name: bundles.nl
   url: https://bundles.nl/en/product/miele-washing-machine-powerwash/
+punkte: 6
 kriterien:
   eigentum:
     status: teilweise
@@ -40,6 +41,7 @@ minuspunkte:
   - "Nur in den Niederlanden"
   - "Strom und Wasser nicht inbegriffen"
   - "Eigentum nicht ausdrücklich geregelt"
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Bundles: Miele Powerwash im Abo"

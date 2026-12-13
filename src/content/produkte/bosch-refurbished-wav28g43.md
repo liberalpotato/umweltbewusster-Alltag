@@ -10,6 +10,7 @@ preis: "540 € (Dezember 2026), neu laut refurbed im Schnitt 1.129 €"
 shop:
   name: refurbed.de (Verkäufer BSH)
   url: https://www.refurbed.de/p/bosch-homeprofessional-wav28g43/
+punkte: 7
 kriterien:
   eigentum:
     status: teilweise
@@ -40,6 +41,7 @@ minuspunkte:
   - "Nur 12 Monate Garantie"
   - "Alter und Nutzung des Geräts unbekannt"
   - "Keine Rücknahme am Ende"
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "refurbed: Bosch Serie 8 WAV28G43"

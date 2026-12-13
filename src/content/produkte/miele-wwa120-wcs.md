@@ -10,6 +10,7 @@ preis: "899 € plus Lieferung (Dezember 2026)"
 shop:
   name: miele.de
   url: https://www.miele.de/product/12703540/w1-waschmaschine-frontlader-wwa120-wcs-8kg-active
+punkte: 7
 kriterien:
   eigentum:
     status: fehlt
@@ -40,6 +41,7 @@ minuspunkte:
   - "Keine Miete, keine Rücknahme durch Miele"
   - "Teure Ersatzteile"
   - "Keine absoluten CO₂-Zahlen"
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Miele: W1 WWA120 WCS 8 kg Active"
