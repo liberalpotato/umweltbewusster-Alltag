@@ -3,7 +3,7 @@ name: Dylaano Premium
 marke: Armedangels
 bereich: kleidung
 unterkategorie: jeans
-beschreibung: "Armedangels Dylaano im Check: Bio- und recycelte Baumwolle ohne Elasthan, ohne Chlorbleiche gewaschen. Reparatur per Post, aber nicht kostenlos."
+beschreibung: "Jeans Armedangels Dylaano im Check: Bio- und recycelte Baumwolle ohne Elasthan, ohne Chlorbleiche gewaschen. Reparatur per Post, aber nicht kostenlos."
 kurz: "Die Kölner Marke nennt ihren Denim „DetoxDenim“: ohne Chlorbleiche, mit Ozon und Laser statt viel Chemie. Die Dylaano besteht nur aus Baumwolle, ein Fünftel davon recycelt. Reparieren lässt sie sich per Post bei einer Schneiderei in NRW, aber auf eigene Kosten."
 material: "80 % Bio-Baumwolle, 20 % recycelte Baumwolle, ohne Elasthan, genäht in Ras Jebel (Tunesien)"
 preis: "99,90 € (sonst 139,90 €)"

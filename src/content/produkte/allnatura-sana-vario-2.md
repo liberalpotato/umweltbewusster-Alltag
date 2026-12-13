@@ -3,7 +3,7 @@ name: "Nackenstützkissen Sana-Vario 2"
 marke: "allnatura"
 bereich: schlafen
 unterkategorie: nackenstuetzkissen
-beschreibung: "allnatura Sana-Vario 2 im Check: 100 % Naturkautschuk, Öko-Test „gut“, 5 Jahre Garantie, Ersatzbezug. Keine Rücknahme, keine CO₂-Zahlen."
+beschreibung: "Nackenkissen allnatura Sana-Vario 2 im Check: 100 % Naturkautschuk, Öko-Test „gut“, 5 Jahre Garantie, Ersatzbezug. Keine Rücknahme, keine CO₂-Zahlen."
 kurz: "Ein Formkissen aus 100 % Naturkautschuk mit Einlegeplatte. Bei Öko-Test 2019 eines von nur zwei Kissen mit „gut“. Bezüge gibt es einzeln nachzukaufen."
 material: "Formkern und Einlegeplatte aus 100 % Naturkautschuk, Bezug mit „Medicott“-Ausrüstung (Material nicht genannt), Ersatzbezug aus Bio-Baumwolle erhältlich"
 preis: "127,90 € (Dezember 2026)"

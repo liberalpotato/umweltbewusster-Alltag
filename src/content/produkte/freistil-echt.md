@@ -3,7 +3,7 @@ name: ECHT Sofasystem
 marke: freistil Rolf Benz
 bereich: wohnen
 unterkategorie: sofas
-beschreibung: "freistil ECHT im Check: alle Teile unverklebt und sortenrein trennbar, Ersatzteile zehn Jahre, aber Schaumstoff und keine Rücknahme."
+beschreibung: "Sofa freistil ECHT im Check: alle Teile unverklebt und sortenrein trennbar, Ersatzteile zehn Jahre, aber Schaumstoff und keine Rücknahme."
 kurz: "Ein Sofa aus Würfeln, das sich komplett zerlegen lässt. Bezug, Füße, Holzrahmen, Federn und Schaum sind nicht verklebt. Damit ist es das am besten trennbare Sofa im Check. Zurück nimmt freistil es aber nicht."
 material: "Holzrahmen, Federkern, Polyurethan-Schaum aus der Biomasse-Bilanz von BASF, Vlies, Bezug aus Stoff, Kunstleder oder Leder"
 preis: "Auf der Herstellerseite nicht genannt, nur über Fachhändler (Dezember 2026)"

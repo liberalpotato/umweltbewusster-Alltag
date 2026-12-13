@@ -3,7 +3,7 @@ name: Shoe mit Naturkautschuk-Sohle
 marke: glerups
 bereich: kleidung
 unterkategorie: schuhe
-beschreibung: "glerups Shoe im Check: ganzes Produkt Cradle to Cradle Bronze, Wolle und Naturkautschuk, aber keine Rücknahme und keine Reparatur."
+beschreibung: "Schuh glerups Shoe im Check: ganzes Produkt Cradle to Cradle Bronze, Wolle und Naturkautschuk, aber keine Rücknahme und keine Reparatur."
 kurz: "Ein leichter Filzschuh aus reiner Schafwolle mit Sohle aus Naturkautschuk, gedacht auch für draußen. Als einziger Schuh im Vergleich ist er als ganzes Produkt Cradle to Cradle zertifiziert. Eine Rücknahme oder einen Reparaturservice gibt es nicht."
 material: "Obermaterial 100 % Schafwolle von Gotland-Schafen aus Dänemark und Mischwolle aus Neuseeland (RWS, mulesingfrei), Laufsohle Naturkautschuk (Anteil nicht angegeben)"
 preis: "95 € bei die-form.de, 145 US-Dollar bei glerups (November 2026)"

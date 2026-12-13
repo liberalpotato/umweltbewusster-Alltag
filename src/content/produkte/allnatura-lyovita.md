@@ -3,7 +3,7 @@ name: "Lyocellflocken-Kissen „Lyovita“"
 marke: "allnatura"
 bereich: schlafen
 unterkategorie: nackenstuetzkissen
-beschreibung: "allnatura Lyovita im Check: Füllung aus 100 % TENCEL-Flocken, Bio-Baumwolle, Made in Germany, 5 Jahre Garantie. Keine feste Nackenform."
+beschreibung: "Tencel-Kissen allnatura Lyovita im Check: Füllung aus 100 % TENCEL-Flocken, Bio-Baumwolle, Made in Germany, 5 Jahre Garantie. Keine feste Nackenform."
 kurz: "Das beste Kissen mit reiner TENCEL-Füllung im Check. Die Füllmenge lässt sich anpassen. Eine feste Nackenform wie ein Latexkissen hat es aber nicht."
 material: "Füllung 100 % Lyocell (TENCEL) als Flocken, Bezug Bio-Baumwolle"
 preis: "70,90 € (40 x 80 cm, Dezember 2026)"

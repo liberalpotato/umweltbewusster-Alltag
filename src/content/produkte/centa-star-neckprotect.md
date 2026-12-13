@@ -3,7 +3,7 @@ name: "Nackenstützkissen NECKPROTECT Softness"
 marke: "Centa-Star"
 bereich: schlafen
 unterkategorie: nackenstuetzkissen
-beschreibung: "Centa-Star NECKPROTECT im Check: Bezug zu 74 % Lyocell, aber Kern aus 100 % PU-Schaum. 169 €, kein Siegel, keine Rücknahme."
+beschreibung: "Nackenkissen Centa-Star NECKPROTECT im Check: Bezug zu 74 % Lyocell, aber Kern aus 100 % PU-Schaum. 169 €, kein Siegel, keine Rücknahme."
 kurz: "Beispiel für Greenwashing: Der Bezug ist zu 74 % aus Lyocell. Der Kern, der den Nacken stützt, ist aber zu 100 % Polyurethan-Schaum aus Erdöl."
 material: "Kern 100 % Polyurethan-Schaum, Bezug 74 % Lyocell, 25 % Polyester, 1 % Elasthan"
 preis: "169 € (Dezember 2026)"

@@ -3,7 +3,7 @@ name: "Nackenstützkissen Latex Vario Ergonomic"
 marke: "Paradies"
 bereich: schlafen
 unterkategorie: nackenstuetzkissen
-beschreibung: "Paradies Latex Vario Ergonomic im Check: Latex-Kern mit 20 % PU, Bezug zu 70 % Polyester und 30 % Lyocell. 149 €, kein Siegel."
+beschreibung: "Nackenkissen Paradies Latex Vario Ergonomic im Check: Latex-Kern mit 20 % PU, Bezug zu 70 % Polyester und 30 % Lyocell. 149 €, kein Siegel."
 kurz: "Beispiel für Greenwashing: Klingt nach Latex und Lyocell. Der Kern ist aber zu einem Fünftel Polyurethan, dazu kommt eine PU-Platte, und der Bezug ist überwiegend Polyester."
 material: "Stützkern 80 % Latex, 20 % Polyurethan, Mittelteil Spezialschaum, Einlegeplatte 100 % Polyurethan, Bezug 70 % Polyester, 30 % Lyocell"
 preis: "149 € (Dezember 2026)"

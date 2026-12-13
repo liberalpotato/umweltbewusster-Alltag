@@ -3,7 +3,7 @@ name: "Original Schlafkissen"
 marke: "TEMPUR"
 bereich: schlafen
 unterkategorie: nackenstuetzkissen
-beschreibung: "TEMPUR Original im Check: bekannter Visco-Schaum, 3 Jahre Garantie. Öko-Test 2019: „ausreichend“, bei Kälte hart, optische Aufheller."
+beschreibung: "Nackenkissen TEMPUR Original im Check: bekannter Visco-Schaum, 3 Jahre Garantie. Öko-Test 2019: „ausreichend“, bei Kälte hart, optische Aufheller."
 kurz: "Das bekannteste Nackenkissen aus Visco-Schaum. Bei Öko-Test 2019 nur „ausreichend“: bei Kälte hart, optische Aufheller im Bezug."
 material: "Kern TEMPUR-Visco-Schaum, Bezug 99 % Polyester, 1 % Elasthan"
 preis: "116,50 € (Größe M, Outlet-Preis Dezember 2026)"

@@ -65,7 +65,7 @@ const daten = [
 const woerter: Record<Status, string> = { gut: 'erfüllt', teilweise: 'teilweise erfüllt', fehlt: 'fehlen', offen: 'offen' };
 ---
 
-<Base titel={`${d.marke} ${d.name}: Wie nachhaltig?`} beschreibung={d.beschreibung} weit daten={daten}>
+<Base titel={`${d.marke} ${d.name}: Wie nachhaltig?${d.punkte !== undefined ? ` ${d.punkte}/10 Punkte` : ''}`} beschreibung={d.beschreibung} weit daten={daten}>
   <SeitenKopf slot="kopf" farbe={farbe} brotkrumen={brotkrumen} rubrik={d.marke} titel={d.name} lead={d.kurz}>
     {d.entwurf && <p class="entwurf-banner"><strong>Entwurf:</strong> Diese Seite ist nur in der Vorschau sichtbar und noch nicht veröffentlicht.</p>}
     <dl class="fakten-zeile">

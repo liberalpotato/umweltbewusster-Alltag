@@ -3,7 +3,7 @@ name: KIVIK 3er-Sofa
 marke: IKEA
 bereich: wohnen
 unterkategorie: sofas
-beschreibung: "IKEA KIVIK im Check: günstig, 10 Jahre Garantie, waschbarer Bezug zum Nachkaufen, aber viel Kunststoff, Spanplatte und keine Rücknahme."
+beschreibung: "Sofa IKEA KIVIK im Check: günstig, 10 Jahre Garantie, waschbarer Bezug zum Nachkaufen, aber viel Kunststoff, Spanplatte und keine Rücknahme."
 kurz: "Das normale Sofa zum Vergleich. KIVIK hat einen waschbaren Bezug, den man einzeln nachkaufen kann, und zehn Jahre Garantie. Dafür steckt viel Polyester, Schaumstoff und Spanplatte darin."
 material: "Gestell aus Polyester (mind. 70 % recycelt), Spanplatte, Sperrholz, Faserplatte und Massivholz, Sitz aus Polyurethan-Schaum, Taschenfedern aus Stahl, Rückenkissen aus Polyesterfasern (100 % recycelt), Bezug Polyester (mind. 90 % recycelt)"
 preis: "649 € (Dezember 2026)"

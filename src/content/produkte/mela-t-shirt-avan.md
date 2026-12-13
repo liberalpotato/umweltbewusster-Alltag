@@ -3,7 +3,7 @@ name: Bio-T-Shirt AVAN
 marke: MELA
 bereich: kleidung
 unterkategorie: t-shirts
-beschreibung: "MELA AVAN im Check: Bio-Baumwolle mit GOTS, Fairtrade und Grünem Knopf, aber ohne Rücknahme, ohne Klimazahlen und nicht modern geschnitten."
+beschreibung: "T-Shirt MELA AVAN im Check: Bio-Baumwolle mit GOTS, Fairtrade und Grünem Knopf, aber ohne Rücknahme, ohne Klimazahlen und nicht modern geschnitten."
 kurz: "Ein schlichtes Rundhals-Shirt aus 100 % Bio-Baumwolle aus Indien. MELA hat gleich drei Siegel und nennt die ganze Lieferkette. Eine Rücknahme gibt es nicht, und zu CO₂ und Wasser macht MELA keine Angaben."
 material: "100 % Bio-Baumwolle, Single Jersey 160 g/m²"
 preis: "29,90 €, im Angebot 25,40 €"

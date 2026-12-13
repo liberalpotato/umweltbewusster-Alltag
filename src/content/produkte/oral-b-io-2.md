@@ -3,7 +3,7 @@ name: iO Series 2
 marke: Oral-B
 bereich: bad-koerperpflege
 unterkategorie: elektrische-zahnbuersten
-beschreibung: "Oral-B iO Series 2 im Check: günstiger Einstieg einer großen Marke, aber Kunststoff-Köpfe ohne Rücknahme und Akku nur über den Kundendienst."
+beschreibung: "Elektrische Zahnbürste Oral-B iO 2 im Check: günstiger Einstieg einer großen Marke, aber Kunststoff-Köpfe ohne Rücknahme, Akku nur über den Kundendienst."
 kurz: "Die günstigste iO von Oral-B, der größten Marke für elektrische Zahnbürsten. Sie putzt mit rundem, rotierendem Kopf. Für die Umwelt tut Oral-B hier wenig: Köpfe aus Kunststoff, keine Rücknahme, und der Akku ist nicht für den Tausch zu Hause gedacht."
 material: "Griff und Köpfe aus Kunststoff (Hersteller nennt keine Einzelheiten), Lithium-Ionen-Akku"
 preis: "49,99 €, 4 Bürstenköpfe 29,99 € (Rossmann, November 2026)"

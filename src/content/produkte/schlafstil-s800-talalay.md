@@ -3,7 +3,7 @@ name: "Nackenkissen S800 Talalay Naturlatex"
 marke: "Schlafstil"
 bereich: schlafen
 unterkategorie: nackenstuetzkissen
-beschreibung: "Schlafstil S800 im Check: Talalay-Naturlatex, aber der „TENCEL-Bezug“ ist zu 70 % Polyester. Kein Shop des Herstellers, keine Rücknahme."
+beschreibung: "Nackenkissen Schlafstil S800 im Check: Talalay-Naturlatex, aber der „TENCEL-Bezug“ ist zu 70 % Polyester. Kein Shop des Herstellers, keine Rücknahme."
 kurz: "Beispiel für Greenwashing: Der Kern ist aus Naturlatex, das ist gut. Aber der Bezug, beworben als „Tencel-Bezug“, besteht zu 70 % aus Polyester."
 material: "Kern Talalay-Naturlatex (medium), Bezug 70 % Polyester, 30 % Lyocell (TENCEL)"
 preis: "160,99 € (statt 169 €, Dezember 2026)"

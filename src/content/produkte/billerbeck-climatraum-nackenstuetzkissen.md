@@ -3,7 +3,7 @@ name: "Nackenstützkissen Climatraum"
 marke: "billerbeck"
 bereich: schlafen
 unterkategorie: nackenstuetzkissen
-beschreibung: "billerbeck Climatraum im Check: wirbt mit TENCEL, doch nur 15 % des Bezugs sind TENCEL. Kern aus Visco- und Gelschaum. Keine Rücknahme."
+beschreibung: "Nackenkissen billerbeck Climatraum im Check: wirbt mit TENCEL, doch nur 15 % des Bezugs sind TENCEL. Kern aus Visco- und Gelschaum. Keine Rücknahme."
 kurz: "Beispiel für Greenwashing: TENCEL steht im Namen, aber nur 15 % des Bezugs sind TENCEL. Der Kern ist dreilagiger Schaum aus Erdöl."
 material: "Kern Viscoschaum in drei Lagen (VILAX VE, VILAX HS, GELAX), Bezug 37 % Baumwolle, 33 % Polyester, 15 % Lyocell (TENCEL), 15 % Viskose"
 preis: "132,74 € (statt 179 €, Dezember 2026)"

@@ -1,6 +1,6 @@
 ---
 begriff: "Rücknahme durch den Hersteller"
-beschreibung: "Eine Sammelbox im Laden ist noch kein Kreislauf. Was mit zurückgegebener Kleidung passiert und wie eine gute Rücknahme aussieht."
+beschreibung: "Rücknahme heißt: Der Hersteller nimmt sein Produkt zurück und bringt es in einen Kreislauf. Warum eine Sammelbox im Laden dafür nicht reicht."
 stand: 2026-12-06
 titelbild: /bilder/ruecknahme.svg
 titelbildAlt: "Illustration: Eine Jeans in einem Paket mit einem Pfeil zurück zu einer kleinen Fabrik"

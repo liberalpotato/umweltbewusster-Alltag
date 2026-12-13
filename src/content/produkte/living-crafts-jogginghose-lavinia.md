@@ -3,7 +3,7 @@ name: Bio-Damen-Jogginghose Lavinia
 marke: Living Crafts
 bereich: kleidung
 unterkategorie: hosen-zuhause
-beschreibung: "Living Crafts Lavinia im Check: 100 % Bio-Baumwolle mit GOTS für 50 €. Rücknahme und Klimazahlen fehlen."
+beschreibung: "Jogginghose Living Crafts Lavinia im Check: 100 % Bio-Baumwolle mit GOTS für 50 €. Rücknahme und Klimazahlen fehlen."
 kurz: "Eine einfache Jogginghose der Naturmode-Marke aus Oberfranken, genäht in Indien. Reine Bio-Baumwolle mit GOTS-Siegel und ein vergleichsweise fairer Preis."
 material: "100 % Bio-Baumwolle (GOTS)"
 preis: "49,99 €"

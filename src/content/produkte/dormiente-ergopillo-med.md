@@ -3,7 +3,7 @@ name: "ERGOPILLO MED Nackenstützkissen"
 marke: "dormiente"
 bereich: schlafen
 unterkategorie: nackenstuetzkissen
-beschreibung: "dormiente ERGOPILLO MED im Check: Naturlatex mit GOLS-Siegel, Bezug aus Hanf, Bio-Baumwolle und TENCEL. Keine Rücknahme, keine CO₂-Zahlen."
+beschreibung: "Nackenkissen dormiente ERGOPILLO MED im Check: Naturlatex mit GOLS-Siegel, Bezug aus Hanf, Bio-Baumwolle und TENCEL. Keine Rücknahme, keine CO₂-Zahlen."
 kurz: "Ein Formkissen aus Naturlatex mit einer Platte zum Herausnehmen. Der Bezug ist aus Hanf, Bio-Baumwolle und 20 % TENCEL. Das kommt einem Tencel-Kissen ohne Erdöl am nächsten."
 material: "Kern 100 % Naturlatex (GOLS) ca. 9 cm plus Platte 2,5 cm; Bezug 52 % Hanf, 28 % Bio-Baumwolle, 20 % TENCEL Lyocell; Innenbezug Bio-Baumwolle"
 preis: "ca. 160 € (40 x 80 cm, Dezember 2026)"

@@ -3,7 +3,7 @@ name: LAVIGO Stehleuchte (gebraucht)
 marke: Waldmann
 bereich: wohnen
 unterkategorie: stehlampen
-beschreibung: "Waldmann LAVIGO gebraucht im Check: Cradle to Cradle, Ersatzteile, Rücknahme und sehr sparsam, aber kühles Bürolicht und Garantie nur für Erstkäufer."
+beschreibung: "Stehlampe Waldmann LAVIGO gebraucht im Check: Cradle to Cradle, Ersatzteile, Rücknahme und sehr sparsam, aber kühles Bürolicht, Garantie nur für Erstkäufer."
 kurz: "Eine Büro-Stehleuchte aus Deutschland, die als erste Büroleuchte ein Cradle-to-Cradle-Zertifikat bekam. Gebraucht gibt es sie aus Büroauflösungen. Sie ist sehr hell und sparsam, Ersatzteile und Rücknahme gibt es über Waldmann."
 material: "Gehäuse Stahl und Kunststoff, Abdeckung Polycarbonat, Rohr aus Stahl (Datenblatt LAVIGO.core)"
 preis: "Gebraucht etwa 250 bis 870 € plus rund 70 € Versand, neu ab 1.243 € netto (November 2026)"

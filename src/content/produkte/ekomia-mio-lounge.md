@@ -3,7 +3,7 @@ name: Sofa Mio Lounge (2-Sitzer)
 marke: ekomia
 bereich: wohnen
 unterkategorie: sofas
-beschreibung: "ekomia Mio Lounge im Check: Naturlatex, Wolle, Eiche und recycelter Schaum, alle Teile einzeln tauschbar, aber teuer und keine Rücknahme."
+beschreibung: "Sofa ekomia Mio Lounge im Check: Naturlatex, Wolle, Eiche und recycelter Schaum, alle Teile einzeln tauschbar, aber teuer und keine Rücknahme."
 kurz: "Ein Sofa mit Gestell aus geölter Eiche, Polster aus recyceltem Schaum, Naturlatex, Kokos und Schafwolle. Bezug, Kissen und Gestell gibt es einzeln. Damit ist es eines der am besten reparierbaren Sofas im Check."
 material: "Gestell massive Eiche (FSC/PEFC) und Birken-Sperrholz, Stahlverbinder, Taschenfedern, Verbundschaum 100 % recycelt, Naturlatex, Kokosfaser, Schafwolle, Bezug Leinen oder recyceltes Polyester"
 preis: "3.405 € als 2-Sitzer (Dezember 2026)"

@@ -3,7 +3,7 @@ name: Esstisch Form S (Esche)
 marke: ekomia
 bereich: wohnen
 unterkategorie: esstische
-beschreibung: "ekomia Form S im Check: Esche massiv mit Leinöl, formaldehydfreier Leim, drei Jahre Garantie und ein fairer Preis, aber keine Rücknahme."
+beschreibung: "Esstisch ekomia Form S im Check: Esche massiv mit Leinöl, formaldehydfreier Leim, drei Jahre Garantie und ein fairer Preis, aber keine Rücknahme."
 kurz: "Ein schlichter Tisch aus massiver Esche, geölt mit Leinöl und verleimt ohne Formaldehyd. Für Massivholz ist er günstig. Zurück nimmt ekomia ihn nicht, nur ein altes Möbel bei der Lieferung."
 material: "Esche massiv (FSC oder PEFC) aus Polen, Öl auf Leinölbasis, formaldehydfreier Weißleim, Stahlschienen unter der Platte"
 preis: "847 € (Dezember 2026)"

@@ -3,7 +3,7 @@ name: Kånken
 marke: Fjällräven
 bereich: freizeit-reisen
 unterkategorie: rucksaecke-sporttaschen
-beschreibung: "Fjällräven Kånken im Check: bekannter Klassiker, leicht und günstig im Angebot, aber Kunststoff ohne Rücknahme und kaum Reparatur in Deutschland."
+beschreibung: "Rucksack Fjällräven Kånken im Check: bekannter Klassiker, leicht und günstig im Angebot, aber Kunststoff ohne Rücknahme und kaum Reparatur in Deutschland."
 kurz: "Der bekannte Rucksack aus Schweden, hier als Vergleich zu den nachhaltigen Marken. Er ist leicht und robust, aber aus Kunstfaser (Vinylon F) mit Gurten aus Polypropylen. Fjällräven nennt kaum Details, nimmt ihn nicht zurück und repariert in Deutschland nach der Gewährleistung nicht. Die Variante Re-Kånken ist aus recyceltem Polyester."
 material: "100 % Vinylon F (Kunstfaser), Träger 100 % Polypropylen; 16 l, 300 g. Re-Kånken: 100 % recyceltes Polyester, 395 g"
 preis: "79,96 € statt 99,95 € bei Bergfreunde, Re-Kånken 87,96 € statt 109,95 € (November 2026)"

@@ -38,7 +38,7 @@ const daten = [
 ];
 ---
 
-<Base titel={d.begriff} beschreibung={d.beschreibung} weit lesefortschritt daten={daten} ogTyp="article">
+<Base titel={`${d.begriff} einfach erklärt`} beschreibung={d.beschreibung} weit lesefortschritt daten={daten} ogTyp="article">
   <SeitenKopf slot="kopf" farbe="himmel" rubrik="Lexikon" rubrikLink="/lexikon/" titel={d.begriff} lead={d.beschreibung} bild={d.titelbild} bildAlt={d.titelbildAlt}>
     <p class="autor-zeile">
       <span class="autor-bild" aria-hidden="true">F</span>

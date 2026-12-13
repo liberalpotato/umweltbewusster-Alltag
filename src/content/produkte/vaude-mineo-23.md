@@ -3,7 +3,7 @@ name: Mineo Backpack 23
 marke: Vaude
 bereich: freizeit-reisen
 unterkategorie: rucksaecke-sporttaschen
-beschreibung: "Vaude Mineo 23 im Check: Grüner Knopf und sehr gute Reparatur, aber Mischmaterial mit Beschichtung und ohne Rücknahme."
+beschreibung: "Rucksack Vaude Mineo 23 im Check: Grüner Knopf und sehr gute Reparatur, aber Mischmaterial mit Beschichtung und ohne Rücknahme."
 kurz: "Ein Alltags- und Laptoprucksack mit Grünem Knopf und bluesign. Bei der Reparatur ist Vaude stark: eigene Werkstatt, Ersatzteile und Annahme in neun Globetrotter-Filialen. Für einen Kreislauf taugt er kaum, weil Polyester mit PU- und TPE-Beschichtung verbunden ist und Vaude ihn nicht zurücknimmt."
 material: "Außenstoff 100 % recyceltes Polyester mit Beschichtung aus thermoplastischem Polyolefin, Futter 100 % recyceltes Polyester mit PU-Beschichtung, PVC-frei; 23 l, 800 g"
 preis: "88,20 € statt 126,00 € bei Vaude, 86,36 € bei Bergfreunde (November 2026)"

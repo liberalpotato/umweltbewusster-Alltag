@@ -3,7 +3,7 @@ name: "Nackenstützkissen Latex Contour"
 marke: "PROLANA"
 bereich: schlafen
 unterkategorie: nackenstuetzkissen
-beschreibung: "PROLANA Latex Contour im Check: Naturlatex mit Bio-Baumwolle, Made in Germany, ab 99 €. Keine Rücknahme, kein Siegel, keine CO₂-Zahlen."
+beschreibung: "Nackenkissen PROLANA Latex Contour im Check: Naturlatex mit Bio-Baumwolle, Made in Germany, ab 99 €. Keine Rücknahme, kein Siegel, keine CO₂-Zahlen."
 kurz: "Ein Formkissen aus Naturlatex mit einem Bezug aus Bio-Baumwolle. PROLANA fertigt seit 1987 in Deutschland."
 material: "Kern Naturlatex 7 cm, Bezug Double Jersey aus 100 % Bio-Baumwolle"
 preis: "99 € (40 x 60 cm) oder 129 € (40 x 80 cm), Dezember 2026"
