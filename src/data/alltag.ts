@@ -554,12 +554,14 @@ export const kriterienBezug = [
 
 /**
  * Kriterien für Waschmaschinen (2026-12-13). Claude hat sie vorgeschlagen, Florian hat zugestimmt.
- * Am wichtigsten: Der Hersteller bleibt Eigentümer (Waschen als Dienstleistung).
+ * Florian (2026-12-13): Bei Haushaltsgeräten zählt vor allem, wie gut sie ihren Job machen und entlasten,
+ * wie lange sie halten und ob es bei einem Defekt eine gute Lösung gibt. Ideal: Hersteller bleibt Eigentümer.
  */
 export const kriterienWaschmaschine = [
+  { key: 'funktion', name: 'Waschleistung & Entlastung', frage: 'Wäscht die Maschine sauber, und wie sehr nimmt sie dir Arbeit ab, zum Beispiel mit automatischer Dosierung oder einem Service, der sich um alles kümmert?' },
   { key: 'eigentum', name: 'Eigentum & Rücknahme', frage: 'Bleibt die Maschine Eigentum des Herstellers? Holt er sie zurück, bereitet sie auf und gibt sie weiter?' },
   { key: 'haltbarkeit', name: 'Haltbarkeit', frage: 'Wie lange hält die Maschine? Gibt es einen unabhängigen Dauertest oder eine lange Garantie?' },
-  { key: 'reparatur', name: 'Reparatur & Ersatzteile', frage: 'Wie lange gibt es Ersatzteile, was kosten sie, und gibt es Reparaturanleitungen?' },
+  { key: 'reparatur', name: 'Reparatur & Ersatzteile', frage: 'Findet sich bei einem Defekt eine gute Lösung, auch durch einen Handwerker für Haushaltsgeräte? Wie lange gibt es Ersatzteile, was kosten sie, und gibt es Reparaturanleitungen?' },
   { key: 'verbrauch', name: 'Strom & Wasser', frage: 'Wie viel Strom und Wasser braucht die Maschine, und wer bezahlt sie?' },
   { key: 'klima', name: 'Klima & Umweltkosten', frage: 'Wie viel CO₂ verursacht das Unternehmen, auch bei der Herstellung? Welche weiteren Umweltkosten entstehen, zum Beispiel Wasser, Elektroschrott oder Mikroplastik aus der Wäsche?' },
   { key: 'transparenz', name: 'Transparenz', frage: 'Erklärt der Anbieter offen, was mit der Maschine nach der Nutzung passiert und wie er repariert?' },

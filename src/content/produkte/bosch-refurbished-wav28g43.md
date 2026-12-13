@@ -12,6 +12,9 @@ shop:
   url: https://www.refurbed.de/p/bosch-homeprofessional-wav28g43/
 punkte: 7
 kriterien:
+  funktion:
+    status: teilweise
+    text: "Die Serie 8 erkennt Flecken automatisch und lässt sich per App steuern (Angaben bei refurbed). Einen frei zugänglichen Test der Waschleistung habe ich nicht gefunden. Lieferung und Anschluss musst du selbst organisieren."
   eigentum:
     status: teilweise
     text: "Verkäufer ist „Bosch und Siemens Hausgeräte“, also der Hersteller selbst. Er bringt gebrauchte Maschinen zurück in den Kreislauf. Nach dem Kauf gehört die Maschine aber dir, eine Rücknahme am Ende gibt es nicht."

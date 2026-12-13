@@ -12,6 +12,9 @@ shop:
   url: https://bundles.nl/en/product/miele-washing-machine-powerwash/
 punkte: 6
 kriterien:
+  funktion:
+    status: gut
+    text: "Eine Miele-Maschine, um Wartung und Reparatur kümmert sich Bundles. Einen frei zugänglichen Test der Waschleistung dieses Modells habe ich nicht gefunden."
   eigentum:
     status: teilweise
     text: "Bundles stellt die Maschine, wartet und repariert sie und holt sie am Ende ab. Bei früher Kündigung bereitet Bundles sie auf. Dass Bundles Eigentümer bleibt, steht nicht ausdrücklich auf der Seite. Eigentümer ist ein Dienstleister, nicht Miele selbst."

@@ -12,6 +12,9 @@ shop:
   url: https://www.vzug.com/ch/en/product/1104200009
 punkte: 2
 kriterien:
+  funktion:
+    status: teilweise
+    text: "V-ZUG dosiert bei diesem Modell automatisch (OptiDos) und spart bei halber Beladung Wasser (Herstellerangabe). Einen frei zugänglichen Test der Waschleistung habe ich nicht gefunden."
   eigentum:
     status: fehlt
     text: "Du kaufst die Maschine. Eine Miete oder Rücknahme mit Aufbereitung habe ich bei V-ZUG nicht gefunden. Das bekannte Abo betraf nur Waschprogramme, nicht das Gerät."
