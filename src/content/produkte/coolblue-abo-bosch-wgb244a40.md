@@ -12,6 +12,9 @@ shop:
   url: https://www.coolblue.de/waschmaschinen/abonnements/bosch
 punkte: 5
 kriterien:
+  funktion:
+    status: gut
+    text: "Die WGB244A40 dosiert Waschmittel automatisch (i-DOS) und lässt sich per App steuern. Einen frei zugänglichen Test der Waschleistung habe ich nicht gefunden. Coolblue liefert, schließt an und repariert oder tauscht innerhalb von zwei Werktagen, du musst keinen Handwerker suchen."
   eigentum:
     status: teilweise
     text: "Coolblue bleibt Eigentümer. Nach der Mindestlaufzeit holt Coolblue die Maschine kostenlos ab. Laut Coolblue bekommen Rückläufer ein „zweites Leben“, wie genau, erklärt Coolblue nicht. Eigentümer ist der Händler, nicht der Hersteller."
@@ -44,6 +47,9 @@ minuspunkte:
 entwurf: false
 stand: 2026-12-13
 quellen:
+  - titel: "Bosch: Serie 8 WGB244A40"
+    url: https://www.bosch-home.com/de/de/product/waschen-trocknen/waschmaschinen/frontlader-waschmaschinen/WGB244A40
+    hinweis: "i-DOS mit Waschmittel-Scan, Home Connect"
   - titel: "Coolblue: Waschmaschinen-Abos von Bosch"
     url: https://www.coolblue.de/waschmaschinen/abonnements/bosch
     hinweis: "WGB244A40 26,99 €/Monat, Energieklasse A (-20 %), 9 kg"

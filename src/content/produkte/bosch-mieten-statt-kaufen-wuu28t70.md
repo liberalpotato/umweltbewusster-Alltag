@@ -12,12 +12,15 @@ shop:
   url: https://www.all-in-plus.com/de-de
 punkte: 6
 kriterien:
+  funktion:
+    status: gut
+    text: "Die WUU28T70 hat bei Stiftung Warentest „gut“ (1,7) bekommen, beim Waschen „gut“ (1,6), Heft 11/2024. Dazu nimmt dir Bosch viel ab: Lieferung, Anschluss, Mitnahme der alten Maschine und jede Reparatur sind inklusive. Um einen Defekt musst du dich nicht kümmern."
   eigentum:
     status: gut
     text: "Die Maschine bleibt Eigentum von Bosch. Vertragspartner ist die BSH Hausgeräte GmbH selbst, kein Händler. Nach Vertragsende holt Bosch das Gerät ab. Laut Bosch werden 91 % der zurückgegebenen Großgeräte aufbereitet und weitervermietet, der Rest wird recycelt (Herstellerangabe)."
   haltbarkeit:
-    status: teilweise
-    text: "Geht die Maschine kaputt, repariert Bosch sie oder stellt ein gleichwertiges Ersatzgerät. Für dich ist die Haltbarkeit damit kein Risiko. Einen unabhängigen Dauertest für dieses Modell habe ich nicht gefunden."
+    status: gut
+    text: "In der Dauerprüfung von Stiftung Warentest, die zehn Jahre Nutzung nachstellt, gab es keine Ausfälle: Haltbarkeit „sehr gut“ (1,0), Heft 11/2024. Geht die Maschine trotzdem kaputt, repariert Bosch sie oder stellt ein gleichwertiges Ersatzgerät."
   reparatur:
     status: gut
     text: "Reparatur und Austausch sind in der Miete enthalten. Reparieren darf nur Bosch oder ein Servicepartner. Bosch nennt 15 Jahre Ersatzteile für Großgeräte (Herstellerangabe), gesetzlich sind es mindestens 10 Jahre."
@@ -44,6 +47,12 @@ minuspunkte:
 entwurf: false
 stand: 2026-12-13
 quellen:
+  - titel: "testberichte.de: Bosch Serie 6 WUU28T70"
+    url: https://www.testberichte.de/heim-garten/wuu28t70-serie-6.html
+    hinweis: "Stiftung Warentest gut (1,7), Heft 11/2024, Dauerprüfung über zehn Jahre ohne Ausfälle"
+  - titel: "Bosch: Waschmaschinen bei Stiftung Warentest"
+    url: https://www.bosch-home.com/de/produkte/waschen-trocknen/waschmaschinen/stiftung-warentest-waschmaschine
+    hinweis: "WUU28T70: Waschen gut (1,6), Haltbarkeit sehr gut (1,0), Heft 11/2024 (Herstellerangabe)"
   - titel: "Bosch: BlueMovement und All-in+"
     url: https://www.bosch-home.com/de/bosch-erleben/bluemovement
     hinweis: "Mieten statt Kaufen (36 oder 48 Monate), Reparatur inklusive, 91 % der Rückläufer aufbereitet, abgerufen am 13.12.2026"

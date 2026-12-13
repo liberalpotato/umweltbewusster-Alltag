@@ -12,6 +12,9 @@ shop:
   url: https://www.miele.com/media/ex/ce/Professional/appwash_brochure_de.pdf
 punkte: 7
 kriterien:
+  funktion:
+    status: teilweise
+    text: "Profimaschinen waschen nach meiner Einschätzung zuverlässig. Du buchst und bezahlst per App und siehst, wann eine Maschine frei ist. Dafür trägst du die Wäsche in den Keller, und um Defekte kümmert sich der Anbieter."
   eigentum:
     status: gut
     text: "Bei appWash Relax stellt der Anbieter seine eigenen Maschinen auf, der Vermieter kauft nichts. Installation, Wartung und Reparatur übernimmt der Anbieter. Bei appWash Pay bleiben dagegen die Maschinen des Vermieters stehen."
