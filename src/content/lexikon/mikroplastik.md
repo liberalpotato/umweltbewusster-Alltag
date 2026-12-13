@@ -1,6 +1,6 @@
 ---
 begriff: "Mikroplastik"
-beschreibung: "Ist Mikroplastik im Körper auf Dauer gefährlich? Was Forschende vermuten, was belegt ist und was noch offen ist."
+beschreibung: "Mikroplastik sind Kunststoffteilchen unter 5 Millimetern. Ist es im Körper auf Dauer gefährlich? Was belegt ist und was noch offen ist."
 stand: 2026-11-15
 titelbild: /bilder/mikroplastik.svg
 titelbildAlt: "Illustration: Ein Wassertropfen mit bunten Plastikteilchen darin"

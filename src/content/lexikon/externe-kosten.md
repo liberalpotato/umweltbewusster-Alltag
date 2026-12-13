@@ -1,6 +1,6 @@
 ---
 begriff: "Externe Kosten"
-beschreibung: "Externe Kosten sind Umweltschäden, die nicht im Preis stecken. Wie hoch sie sind und wie Hersteller sie selbst tragen könnten."
+beschreibung: "Externe Kosten heißt: Umweltschäden, die nicht im Preis stecken, sondern die Allgemeinheit zahlt. Wie hoch sie sind und wie Hersteller sie tragen könnten."
 stand: 2026-12-13
 titelbild: /bilder/externe-kosten.svg
 titelbildAlt: "Illustration: Ein Preisschild mit einem kleinen sichtbaren Preis und einem großen versteckten Teil darunter"
