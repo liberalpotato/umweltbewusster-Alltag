@@ -38,7 +38,7 @@ minuspunkte:
   - "Kein einfacher Service für Verbraucher"
   - "Aussehen ändert sich nicht"
   - "Aufarbeitung nur bei wenigen Herstellern belegt"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Wirtschaftsforum: Design, das Generationen überdauert"

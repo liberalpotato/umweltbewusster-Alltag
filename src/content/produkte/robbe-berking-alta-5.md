@@ -41,7 +41,7 @@ minuspunkte:
   - "Sehr teuer"
   - "Keine Rücknahme oder Aufarbeitung beschrieben"
   - "Keine Angaben zu Klima und Material des Kerns"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Robbe & Berking: Alta 5-teiliges Gedeck"

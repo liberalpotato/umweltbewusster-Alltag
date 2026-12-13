@@ -41,7 +41,7 @@ minuspunkte:
   - "Details zum Ersatzservice unklar"
   - "Kein Ankauf oder Aufarbeitung auf der Seite"
   - "Für Verbraucher aufwendig"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Besteckliste: Robbe & Berking"

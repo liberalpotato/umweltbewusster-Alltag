@@ -41,7 +41,7 @@ minuspunkte:
   - "Keine Rücknahme für Privatleute"
   - "Keine Angaben zu CO₂, Recyclinganteil und Herstellungsland"
   - "Preis auf der Seite nicht angezeigt"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "WMF: Silk Cromargan Besteckset 30-tlg."

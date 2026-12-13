@@ -41,7 +41,7 @@ minuspunkte:
   - "Sehr teuer pro Teil"
   - "Keine Rücknahme gegen Anreiz"
   - "Keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Culinaris: mono V Besteck"

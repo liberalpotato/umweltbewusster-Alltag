@@ -38,7 +38,7 @@ minuspunkte:
   - "Mühsam für Verbraucher: suchen, vergleichen, vollständig kaufen"
   - "Material und Zustand ungewiss"
   - "Keine Garantie"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Umweltministerium Luxemburg: Factsheet Besteck (2019)"

@@ -41,7 +41,7 @@ minuspunkte:
   - "Edelstahlsorte und Nickelgehalt nicht angegeben"
   - "Keine Rücknahme"
   - "Keine Angaben zu Klima und Herkunft"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "IKEA: FÖRNUFT Besteck 24-tlg., Edelstahl"

@@ -38,7 +38,7 @@ minuspunkte:
   - "Nicht für den Alltag"
   - "Nur in manchen Gemeinden, Angaben von 2014"
   - "Gebühr und Bedingungen unklar"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Landkreis Bayreuth: Feste feiern ohne Müll mit dem Spülmobil (2014)"

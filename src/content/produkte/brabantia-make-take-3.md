@@ -41,7 +41,7 @@ minuspunkte:
   - "Kunststoff-Etui"
   - "Keine Rücknahme"
   - "Kein Ersatz für Besteck zu Hause"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Brabantia: Make & Take Besteckset"

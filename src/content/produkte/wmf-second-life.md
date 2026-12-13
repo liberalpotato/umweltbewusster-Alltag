@@ -38,7 +38,7 @@ minuspunkte:
   - "Nur für Gewerbekunden"
   - "Kein Preis, keine Mindestmenge, keine Zahlen zu Einsparungen"
   - "Gemischte Designs, keine einheitlichen Sets (Einschätzung)"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "WMF Professional: Second Life"

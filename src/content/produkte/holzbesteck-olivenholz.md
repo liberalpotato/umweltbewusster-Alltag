@@ -38,7 +38,7 @@ minuspunkte:
   - "Kein Messer"
   - "Von Hand spülen"
   - "Nicht im Kompost abbaubar, wenn behandelt"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Otto: Kundenbewertungen Olivenholz-Besteck"

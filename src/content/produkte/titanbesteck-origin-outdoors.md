@@ -41,7 +41,7 @@ minuspunkte:
   - "Nur für Outdoor sinnvoll"
   - "Energieintensive Herstellung (Einschätzung)"
   - "Keine Angaben zu Herkunft und Recycling"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "outdoortrends: Origin Outdoors Bundeswehrbesteck Titan"

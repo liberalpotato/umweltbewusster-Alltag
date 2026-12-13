@@ -41,7 +41,7 @@ minuspunkte:
   - "Keine Angaben zu Herkunft und Klima"
   - "Keine Rücknahme"
   - "Rostbeständigkeit von 18/0 nicht belegt"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Baur: Mulex Besteck-Set Orlando"

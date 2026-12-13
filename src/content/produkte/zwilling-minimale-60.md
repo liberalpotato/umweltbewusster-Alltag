@@ -41,7 +41,7 @@ minuspunkte:
   - "Keine Rücknahme für Privatleute"
   - "Stahl mit hohem Recyclinganteil bisher nur bei Messern"
   - "Etwa sechsmal so teuer wie IKEA pro Teil"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "ZWILLING: Minimale Besteckset 60-tlg."

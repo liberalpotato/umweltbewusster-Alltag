@@ -41,7 +41,7 @@ minuspunkte:
   - "Keine Rücknahme"
   - "Herstellungsort nicht genannt"
   - "Preis etwa 17-mal so hoch wie IKEA pro Teil"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "kitchenlivingdining: Gense Thebe Edition 2024 Besteckset 16-tlg."
