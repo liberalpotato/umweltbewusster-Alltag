@@ -1,6 +1,6 @@
 ---
 begriff: "Recycling, Downcycling und Upcycling"
-beschreibung: "Recycling macht aus Altem neues Material, Downcycling minderwertigeres, Upcycling wertvolleres. Warum nur echtes Recycling ein Kreislauf ist."
+beschreibung: "Recycling heißt: Aus altem Material wird neues. Bleibt die Qualität gleich, ist es ein Kreislauf, sonst Downcycling. Und was ist Upcycling?"
 stand: 2026-12-06
 titelbild: /bilder/recycling-downcycling-upcycling.svg
 titelbildAlt: "Illustration: Drei Pfeile, einer im Kreis, einer nach unten, einer nach oben"

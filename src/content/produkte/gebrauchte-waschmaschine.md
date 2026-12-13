@@ -9,6 +9,9 @@ material: "Je nach Maschine"
 preis: "Je nach Maschine, oft ein Bruchteil des Neupreises (Einschätzung, Dezember 2026)"
 punkte: 7
 kriterien:
+  funktion:
+    status: teilweise
+    text: "Hängt von der Maschine ab. Du musst sie selbst abholen, anschließen und bei einem Defekt einen Handwerker suchen. Lass sie dir beim Verkäufer vorführen."
   eigentum:
     status: teilweise
     text: "Die Maschine bleibt in Nutzung, statt verschrottet zu werden. Einen Hersteller, der sie zurücknimmt, gibt es aber nicht."

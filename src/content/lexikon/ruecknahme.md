@@ -1,6 +1,6 @@
 ---
 begriff: "Rücknahme durch den Hersteller"
-beschreibung: "Rücknahme heißt: Der Hersteller nimmt sein Produkt zurück und bringt es in einen Kreislauf. Warum eine Sammelbox im Laden dafür nicht reicht."
+beschreibung: "Rücknahme heißt: Der Hersteller nimmt sein Produkt zurück. Was danach mit der Kleidung passiert und wie eine gute Rücknahme aussieht."
 stand: 2026-12-06
 titelbild: /bilder/ruecknahme.svg
 titelbildAlt: "Illustration: Eine Jeans in einem Paket mit einem Pfeil zurück zu einer kleinen Fabrik"

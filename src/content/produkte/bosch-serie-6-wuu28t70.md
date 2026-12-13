@@ -12,12 +12,15 @@ shop:
   url: https://www.bosch-home.com/de/de/product/waschen-trocknen/waschmaschinen/unterbaufaehig/WUU28T70
 punkte: 4
 kriterien:
+  funktion:
+    status: gut
+    text: "Bei Stiftung Warentest „gut“ (1,7), beim Waschen „gut“ (1,6), Heft 11/2024. Laut Testzusammenfassung ist die Wäsche sehr sauber und gut trocken geschleudert. Eine automatische Dosierung hat sie nicht."
   eigentum:
     status: fehlt
     text: "Du kaufst die Maschine, sie gehört dir. Eine Rücknahme mit Aufbereitung bietet Bosch nur im Mietmodell an."
   haltbarkeit:
-    status: teilweise
-    text: "Einen unabhängigen Dauertest für dieses Modell habe ich nicht gefunden. Bosch gibt die gesetzliche Gewährleistung und eine freiwillige 30-Tage-Rückgabe, aber keine längere Herstellergarantie."
+    status: gut
+    text: "In der Dauerprüfung von Stiftung Warentest, die zehn Jahre Nutzung nachstellt, gab es keine Ausfälle: Haltbarkeit „sehr gut“ (1,0), Heft 11/2024. Eine Herstellergarantie über die gesetzliche Gewährleistung hinaus gibt Bosch nicht."
   reparatur:
     status: gut
     text: "Bosch nennt 15 Jahre Ersatzteile für Großgeräte (Herstellerangabe), gesetzlich sind es mindestens 10 Jahre. Auf der Produktseite verlinkt Bosch Reparatur- und Demontagehinweise. Ein Verbrauchertest fand bei Siemens, der Schwestermarke aus demselben Konzern, das günstigste Waschmittelfach (5,95 €)."
@@ -40,10 +43,16 @@ pluspunkte:
 minuspunkte:
   - "Nur Energieklasse B"
   - "Keine Rücknahme durch Bosch"
-  - "Kein Dauertest bekannt"
+  - "Keine Garantie über das Gesetz hinaus"
 entwurf: false
 stand: 2026-12-13
 quellen:
+  - titel: "testberichte.de: Bosch Serie 6 WUU28T70"
+    url: https://www.testberichte.de/heim-garten/wuu28t70-serie-6.html
+    hinweis: "Stiftung Warentest gut (1,7), Heft 11/2024, Dauerprüfung über zehn Jahre ohne Ausfälle"
+  - titel: "Bosch: Waschmaschinen bei Stiftung Warentest"
+    url: https://www.bosch-home.com/de/produkte/waschen-trocknen/waschmaschinen/stiftung-warentest-waschmaschine
+    hinweis: "WUU28T70: Waschen gut (1,6), Haltbarkeit sehr gut (1,0), Heft 11/2024 (Herstellerangabe)"
   - titel: "Bosch: Serie 6 WUU28T70"
     url: https://www.bosch-home.com/de/de/product/waschen-trocknen/waschmaschinen/unterbaufaehig/WUU28T70
     hinweis: "619 €, Energieklasse B, 0,21 € Strom pro Zyklus, Reparatur- und Demontagehinweise, abgerufen am 13.12.2026"
