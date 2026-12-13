@@ -45,6 +45,7 @@ minuspunkte:
   - "Keine Rücknahme durch den Hersteller"
   - "Schaumstoff aus Polyurethan, noch nicht recycelbar"
   - "Keine CO₂-Zahlen, kein Preis auf der Herstellerseite"
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "Rolf Benz Contract: freistil ECHT"

@@ -44,6 +44,7 @@ minuspunkte:
   - "Keine Rücknahme, kein Reparaturservice für Möbel"
   - "Kein Preis online, keine Garantie genannt"
   - "Sitzgefühl wie auf einem Futon"
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "GEA: Alphonsa Sofano (Produktunterlage)"

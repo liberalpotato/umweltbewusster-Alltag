@@ -44,6 +44,7 @@ minuspunkte:
   - "Keine Rücknahme"
   - "Keine CO₂-Zahlen"
   - "Teuer"
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "Grüne Erde: Esstisch Tenso"

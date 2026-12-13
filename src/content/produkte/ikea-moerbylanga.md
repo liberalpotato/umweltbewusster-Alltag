@@ -44,6 +44,7 @@ minuspunkte:
   - "Spanplatte statt Massivholz"
   - "Acryllack, kaum abschleifbar"
   - "Keine Herkunft des Holzes, keine CO₂-Zahl"
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "IKEA: MÖRBYLÅNGA Tisch, Eichenfurnier braun las."

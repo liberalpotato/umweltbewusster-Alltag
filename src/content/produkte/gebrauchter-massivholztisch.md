@@ -41,6 +41,7 @@ minuspunkte:
   - "Herkunft, Leim und Lack meist unbekannt"
   - "Keine Garantie"
   - "Man muss suchen und abholen"
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "Umweltbundesamt: Umweltfreundliche Möbel"

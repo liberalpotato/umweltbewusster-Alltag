@@ -44,6 +44,7 @@ pluspunkte:
 minuspunkte:
   - "Keine Rücknahme des Tisches"
   - "Keine CO₂-Zahlen, Versand nur über Ausgleich"
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "ekomia: Esstisch Form S Esche"

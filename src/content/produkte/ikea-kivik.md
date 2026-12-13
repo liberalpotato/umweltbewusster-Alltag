@@ -45,6 +45,7 @@ minuspunkte:
   - "Viel Kunststoff, Schaum und Spanplatte"
   - "Kein Kreislauf, keine Rücknahme für Sofas belegt"
   - "Keine CO₂-Zahl"
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "IKEA: KIVIK 3er-Sofa, Gunnared blau"

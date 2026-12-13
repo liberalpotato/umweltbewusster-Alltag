@@ -44,6 +44,7 @@ minuspunkte:
   - "Keine Rücknahme"
   - "Nur zwei Jahre Gewährleistung"
   - "Sehr teuer"
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "TEAM 7: nox Tisch"

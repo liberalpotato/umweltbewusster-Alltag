@@ -43,6 +43,7 @@ minuspunkte:
   - "Langer Weg aus Indonesien, keine Zertifikate"
   - "Keine Rücknahme, keine Garantie genannt"
   - "Teuer"
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "Tischonkel: Esstisch Deep Island"

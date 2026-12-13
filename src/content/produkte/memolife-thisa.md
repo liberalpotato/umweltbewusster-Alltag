@@ -43,6 +43,7 @@ pluspunkte:
 minuspunkte:
   - "Keine Rücknahme, keine Garantie genannt"
   - "Herkunft des Holzes unklar, keine CO₂-Zahlen"
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "memolife: Esstisch Thisa"

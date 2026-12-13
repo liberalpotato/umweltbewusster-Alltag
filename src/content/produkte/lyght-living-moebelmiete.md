@@ -44,6 +44,7 @@ minuspunkte:
   - "Vor allem für Firmen, keine Preise für einzelne Möbel"
   - "Keine Angaben zu Materialien und Schadstoffen"
   - "Versand nur über CO₂-Ausgleich „kompensiert“"
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "Lyght Living: Startseite"

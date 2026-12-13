@@ -47,6 +47,7 @@ minuspunkte:
   - "Herkunft des Holzes und Zertifikate unbekannt"
   - "„Klimaneutraler“ Versand nur über Ausgleich"
   - "Keine Garantie, einzelne Berichte über Risse"
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "baumkantentische.de: Startseite"

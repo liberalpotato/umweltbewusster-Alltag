@@ -45,6 +45,7 @@ minuspunkte:
   - "Keine Rücknahme"
   - "„Klimaneutral“ zum Teil durch Ausgleich, keine absoluten CO₂-Zahlen"
   - "Kein Preis auf der Herstellerseite"
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "brühl: Care and Repair"

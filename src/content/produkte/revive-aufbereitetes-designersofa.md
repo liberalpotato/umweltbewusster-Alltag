@@ -44,6 +44,7 @@ minuspunkte:
   - "Material wie beim Original, meist mit Schaumstoff"
   - "Keine Garantie genannt, nur 30 Tage Rückgabe"
   - "Showroom nur in Köln, Lieferung bis zur Bordsteinkante"
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "revive: Reparieren statt neu kaufen"
