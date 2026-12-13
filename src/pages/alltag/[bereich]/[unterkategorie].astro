@@ -13,7 +13,7 @@ export async function getStaticPaths() {
     .filter((b) => b.aktiv)
     .flatMap((b) =>
       b.unterkategorien
-        .map((u) => ({ b, u, liste: produkte.filter((p) => p.data.bereich === b.slug && p.data.unterkategorie === u.slug) }))
+        .map((u) => ({ b, u, liste: produkte.filter((p) => p.data.bereich === b.slug && (p.data.unterkategorie === u.slug || p.data.auchIn.includes(u.slug))) }))
         .filter(({ liste }) => liste.length > 0)
         .map(({ b, u, liste }) => ({
           params: { bereich: b.slug, unterkategorie: u.slug },

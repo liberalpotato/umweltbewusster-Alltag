@@ -225,6 +225,34 @@ export const alltagsBereiche: AlltagsBereich[] = [
           ],
         },
       },
+      {
+        slug: 'kopfkissen',
+        name: 'Kopfkissen',
+        wunsch: {
+          text: 'Ein Kopfkissen soll gemütlich sein, den Kopf in der richtigen Höhe halten und viele Jahre locker bleiben. Ideal ist ein Kissen ganz aus Naturfasern, das du komplett waschen kannst und das der Hersteller am Ende zurücknimmt. Jedes Teil kommt dann wieder in einen Kreislauf: die Füllung und der Stoff in den biologischen, der Reißverschluss in den technischen.',
+          schritte: [
+            'Die Füllung ist aus Naturmaterial, zum Beispiel TENCEL, Bio-Baumwolle, Kapok, Reste von Naturlatex oder recycelte Daunen. Kein Polyester.',
+            'Die Füllmenge lässt sich anpassen, und das ganze Kissen lässt sich waschen. Wird die Füllung platt, füllst du nach, statt ein neues Kissen zu kaufen.',
+            'Bezug, Nähgarn und Etikett bauen sich nachweislich ab, ein Test belegt es. Den Reißverschluss trennt der Hersteller ab, er geht zurück in den technischen Kreislauf.',
+            'Brauchst du das Kissen nicht mehr, nimmt der Hersteller es zurück. Daunen werden zu neuen Kissen, Pflanzenfasern werden nachweislich kompostiert.',
+            'Der Hersteller macht offen, welche Kosten das Kissen der Allgemeinheit aufbürdet: CO₂, Wasser und Pestizide beim Anbau, Chemie beim Bleichen und Ausrüsten und Mikroplastik aus Polyester. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+      {
+        slug: 'kissenbezuege',
+        name: 'Kissenbezüge',
+        wunsch: {
+          text: 'Ein Kissenbezug liegt jede Nacht an deinem Gesicht. Er soll sich gut anfühlen, viele Wäschen aushalten und frei von Schadstoffen sein. Ideal ist ein Bezug, der vollständig in den biologischen Kreislauf passt und den der Hersteller zurücknimmt.',
+          schritte: [
+            'Der Stoff ist aus TENCEL, Bio-Baumwolle oder Leinen, ohne Polyester und ohne giftige Farbstoffe.',
+            'Knöpfe sind aus Steinnuss oder Holz statt aus Kunststoff. Auch Nähgarn und Etikett bauen sich ab, ein Test belegt es.',
+            'Der Bezug hält viele Jahre und viele Wäschen bei 60 °C.',
+            'Ist er verschlissen, schickst du ihn zurück. Der Hersteller macht neuen Stoff daraus oder kompostiert ihn nachweislich.',
+            'Der Hersteller macht offen, welche Kosten der Bezug der Allgemeinheit aufbürdet: CO₂, Wasser und Pestizide beim Anbau, Chemie beim Färben und Bleichen und Mikroplastik, falls Kunstfasern beim Waschen abreiben. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
     ],
   },
   {
@@ -426,6 +454,36 @@ export const kriterienKissen = [
   { key: 'preis', name: 'Preis', frage: 'Wie teuer ist es im Vergleich zu einem normalen Nackenstützkissen von IKEA?' },
 ] as const;
 
+/**
+ * Kriterien für Kopfkissen (Florian, 2026-12-13): wie bei Nackenstützkissen, mit denselben Schlüsseln.
+ * So kann ein Kissen in beiden Unterkategorien erscheinen (Feld `auchIn`).
+ */
+export const kriterienKopfkissen = [
+  { key: 'stuetze', name: 'Stütze & Höhe', frage: 'Hält das Kissen den Kopf in der richtigen Höhe, und lässt sich die Höhe an Schulterbreite und Schlaflage anpassen?' },
+  { key: 'komfort', name: 'Liegekomfort', frage: 'Ist das Kissen kuschelig und gemütlich, auch im kalten oder warmen Schlafzimmer?' },
+  { key: 'kreislauf', name: 'Kreislauf der Materialien', frage: 'Kommen Füllung und Bezug in einen biologischen oder technischen Kreislauf? Oder ist es Polyester aus Erdöl, das am Ende verbrannt wird?' },
+  { key: 'ruecknahme', name: 'Rücknahme', frage: 'Nimmt der Hersteller alte Kissen zurück? Gibt es Ersatzbezüge oder Füllung zum Nachfüllen?' },
+  { key: 'schadstoffe', name: 'Schadstoffe', frage: 'Belegt ein unabhängiges Siegel oder ein Test, dass das Kissen frei von Schadstoffen ist? Gibt es antibakterielle Zusätze?' },
+  { key: 'haltbarkeit', name: 'Formstabilität & Haltbarkeit', frage: 'Bleibt das Kissen locker, auch nach dem Waschen? Lässt sich der Bezug waschen? Wie lange gibt der Hersteller Garantie?' },
+  { key: 'klima', name: 'Klima & externe Kosten', frage: 'Welche Schäden an Klima, Wasser, Boden und Gesundheit verursacht das Kissen, ohne dass sie im Preis stecken? Nennt der Hersteller sie, macht er sie wieder gut oder bezahlt er sie?' },
+  { key: 'preis', name: 'Preis', frage: 'Wie teuer ist es im Vergleich zu einem normalen Kopfkissen von IKEA?' },
+] as const;
+
+/**
+ * Kriterien für Kissenbezüge (Florian, 2026-12-13): angelehnt an die Kriterien für Kleidung.
+ * „Hautgefühl“ ist dazugekommen, weil ein Bezug vor allem gemütlich sein soll.
+ */
+export const kriterienBezug = [
+  { key: 'kreislauf', name: 'Kreislauf (Cradle to Cradle)', frage: 'Kann der Stoff vollständig zurück in die Natur oder wird er zu neuem Stoff? Nimmt der Hersteller alte Bezüge zurück?' },
+  { key: 'schadstoffe', name: 'Schadstoffe', frage: 'Belegt ein unabhängiges Siegel, dass der Bezug frei von Schadstoffen ist, auch bei Farbe und Ausrüstung?' },
+  { key: 'transparenz', name: 'Transparenz', frage: 'Erfährt man, woraus der Bezug besteht, wo er gewebt und genäht wurde und was später damit passiert?' },
+  { key: 'haltbarkeit', name: 'Haltbarkeit & Pflege', frage: 'Hält der Bezug viele Wäschen aus? Darf er bei 60 °C gewaschen werden?' },
+  { key: 'klima', name: 'Klima & externe Kosten', frage: 'Welche Schäden an Klima, Wasser, Boden und Gesundheit verursacht der Bezug, ohne dass sie im Preis stecken? Nennt der Hersteller sie, macht er sie wieder gut oder bezahlt er sie?' },
+  { key: 'siegel', name: 'Siegel', frage: 'Gibt es unabhängige Siegel wie Cradle to Cradle, GOTS oder IVN Best?' },
+  { key: 'preis', name: 'Preis', frage: 'Wie teuer ist er im Vergleich zu einem normalen Kissenbezug von IKEA?' },
+  { key: 'gefuehl', name: 'Hautgefühl', frage: 'Wie fühlt sich der Bezug an: kuschelig, kühl, glatt oder rau?' },
+] as const;
+
 /** Die Kriterien eines Bereichs (alle, ohne Ausnahmen für Unterkategorien). */
 export function kriterienBereich(bereich: string) {
   // Rucksäcke bewertet Florian wie Kleidung (2026-11-29).
@@ -445,6 +503,8 @@ export function kriterienFuer(bereich: string, unterkategorie: string): readonly
   if (bereich === 'bad-koerperpflege') {
     return kriterienZahnbuerste.filter((k) => k.key !== 'akku' || !ohneAkkuUnterkategorien.includes(unterkategorie));
   }
+  if (bereich === 'schlafen' && unterkategorie === 'kopfkissen') return kriterienKopfkissen;
+  if (bereich === 'schlafen' && unterkategorie === 'kissenbezuege') return kriterienBezug;
   return kriterienBereich(bereich);
 }
 
