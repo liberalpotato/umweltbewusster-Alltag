@@ -1,6 +1,6 @@
 ---
 begriff: "CO₂-Ausgleich und „klimaneutral“"
-beschreibung: "CO₂-Ausgleich heißt: Eine Firma bezahlt dafür, dass anderswo CO₂ vermieden oder aus der Luft geholt wird. Was seriös ist und was „klimaneutral“ bedeutet."
+beschreibung: "CO₂-Ausgleich heißt: Eine Firma bezahlt dafür, dass anderswo CO₂ eingespart oder aus der Luft geholt wird. Was zählt und was „klimaneutral“ heißt."
 stand: 2026-12-06
 titelbild: /bilder/co2-ausgleich.svg
 titelbildAlt: "Illustration: Eine Waage, auf der einen Seite eine graue CO₂-Wolke, auf der anderen ein grünes Moor und ein Stein"
