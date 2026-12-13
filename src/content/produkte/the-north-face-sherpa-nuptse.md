@@ -3,7 +3,7 @@ name: Sherpa Nuptse Jacket
 marke: The North Face
 bereich: kleidung
 unterkategorie: jacken
-beschreibung: "The North Face Sherpa Nuptse im Check: recyceltes Polyester und recycelte Daune, Reparatur und Rücknahme im Laden. Bei mir nach zwei Jahren stark verpillt."
+beschreibung: "Jacke The North Face Sherpa Nuptse im Check: recyceltes Polyester und Daune, Reparatur und Rücknahme im Laden. Bei mir nach zwei Jahren stark verpillt."
 kurz: "Eine Daunenjacke mit Sherpa-Fleece von einer großen Outdoormarke, zum Vergleich. Ich trage sie seit zwei Jahren, und das Fleece ist stark verpillt. The North Face repariert inzwischen in deutschen Läden und nimmt alte Kleidung zurück. Die Jacke mischt aber Daune und Kunstfaser, und die Emissionen des Konzerns sinken nicht."
 material: "Außen Sherpa-Fleece aus 100 % recyceltem Polyester (240 g/m²), Füllung 600 Cuin recycelte Daune im Körper, Heatseeker Eco (70 % recyceltes Polyester) in Windschutzleiste, Taschen und Bündchen"
 preis: "Neu 300 € Listenpreis, älteres Modell, das ich bewusst zum Vergleich zeige"

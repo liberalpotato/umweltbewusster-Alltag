@@ -3,7 +3,7 @@ name: Tisch Sprokampe
 marke: Herr Lars Möbelmanufaktur
 bereich: wohnen
 unterkategorie: esstische
-beschreibung: "Herr Lars Sprokampe im Check: massive Eiche aus deutschen Wäldern, handgemacht im Münsterland, aber wenig Angaben zu Reparatur und Rücknahme."
+beschreibung: "Esstisch Herr Lars Sprokampe im Check: massive Eiche aus deutschen Wäldern, handgemacht im Münsterland, aber wenig Angaben zu Reparatur und Rücknahme."
 kurz: "Eine kleine Manufaktur in Steinfurt baut Tische aus massiver Eiche aus deutschen Wäldern, geölt und gewachst. Zu Reparatur, Rücknahme und Garantie sagt die Seite fast nichts."
 material: "Massive Eiche aus zertifizierter deutscher Forstwirtschaft, Öle und Wachse, Gestell je nach Modell aus Holz oder Stahl"
 preis: "Ab 2.586 € (Dezember 2026)"

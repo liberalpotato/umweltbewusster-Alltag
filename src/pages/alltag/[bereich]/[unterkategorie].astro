@@ -5,6 +5,7 @@ import StatusChip from '../../../components/StatusChip.astro';
 import SeitenKopf from '../../../components/SeitenKopf.astro';
 import { alltagsBereiche, kriterienFuer } from '../../../data/alltag';
 import { sichtbareProdukte } from '../../../data/inhalte';
+import { brotkrumen as ldBrotkrumen, url } from '../../../data/seo';
 
 export async function getStaticPaths() {
   const produkte = await sichtbareProdukte();
@@ -24,10 +25,45 @@ export async function getStaticPaths() {
 const { bereich, unterkategorie, produkte } = Astro.props;
 const zeigeVergleich = produkte.length > 1;
 const kriterien = kriterienFuer(bereich.slug, unterkategorie.slug);
+// Kurzantwort für Leser, Google und KI-Suche: Wer schneidet am besten ab?
+const bewertet = produkte.filter((p) => p.data.punkte !== undefined);
+const besteZahl = bewertet.length ? Math.max(...bewertet.map((p) => p.data.punkte!)) : undefined;
+const beste = bewertet.filter((p) => p.data.punkte === besteZahl);
+const schwaechste = bewertet.length > 2 ? Math.min(...bewertet.map((p) => p.data.punkte!)) : undefined;
+const nennen = (l: typeof produkte) => {
+  // Marke reicht, wenn sie in der Kategorie nur einmal vorkommt, sonst mit Produktname.
+  const n = l.map((p) => (produkte.filter((q) => q.data.marke === p.data.marke).length === 1 ? p.data.marke : `${p.data.marke} ${p.data.name}`));
+  return n.length > 1 ? `${n.slice(0, -1).join(', ')} und ${n[n.length - 1]}` : n[0];
+};
+const titel = `Nachhaltige ${unterkategorie.name} im Vergleich`;
+const beschreibung = besteZahl !== undefined
+  ? `Welche ${unterkategorie.name} sind am nachhaltigsten? ${produkte.length} im ehrlichen Check, am besten: ${beste.map((p) => p.data.marke).join(', ')} (${besteZahl} von 10 Punkten).`
+  : `${unterkategorie.name} im ehrlichen Nachhaltigkeits-Check: ${produkte.map((p) => p.data.marke).join(', ')} im Vergleich, mit Punktzahl und Quellen.`;
+const daten = [
+  {
+    '@type': 'ItemList',
+    name: titel,
+    numberOfItems: produkte.length,
+    itemListElement: produkte.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: `${p.data.marke} ${p.data.name}`, url: url(`/produkte/${p.id}/`) })),
+  },
+  ldBrotkrumen([{ name: 'Alltagsgegenstände', href: '/alltag/' }, { name: bereich.name, href: `/alltag/${bereich.slug}/` }, { name: unterkategorie.name }]),
+];
 ---
 
-<Base titel={`Nachhaltige ${unterkategorie.name}`} beschreibung={`${unterkategorie.name} im ehrlichen Nachhaltigkeits-Check: ${produkte.map((p) => p.data.marke).join(', ')} im Vergleich, mit Punktzahl und Quellen.`} weit>
+<Base titel={titel} beschreibung={beschreibung} weit daten={daten}>
   <SeitenKopf slot="kopf" farbe={bereich.farbe} brotkrumen={[{ name: 'Alltagsgegenstände', href: '/alltag/' }, { name: bereich.name, href: `/alltag/${bereich.slug}/` }, { name: unterkategorie.name }]} titel={unterkategorie.name} lead={`${produkte.length} ${produkte.length === 1 ? 'Produkt' : 'Produkte'} im Check. Ein Klick auf ein Produkt öffnet den ausführlichen Bericht.`} icon={bereich.icon} klein />
+
+  {besteZahl !== undefined && (
+    <div class="kurz-kasten seiten-start">
+      <p class="kurz-titel">Kurz gesagt: Welche {unterkategorie.name} sind am nachhaltigsten?</p>
+      <p>
+        Am besten schneid{beste.length > 1 ? 'en' : 'et'} {nennen(beste)} ab, mit {besteZahl} von 10 Punkten.
+        {schwaechste !== undefined && schwaechste < besteZahl && <> Am schwächsten sind {nennen(bewertet.filter((p) => p.data.punkte === schwaechste))} mit {`${schwaechste} ${schwaechste === 1 ? 'Punkt' : 'Punkten'}`}.</>}
+        {' '}Ich prüfe {produkte.length} {produkte.length === 1 ? 'Produkt' : 'Produkte'} nach {kriterien.length} Kriterien: {kriterien.map((k) => k.name).join(', ')}.
+        {besteZahl < 10 && <> Keines erfüllt meine Wunschvorstellung bisher ganz.</>}
+      </p>
+    </div>
+  )}
 
   {unterkategorie.wunsch && (
     <aside class="wunsch-kasten seiten-start" aria-labelledby="wunsch-titel">

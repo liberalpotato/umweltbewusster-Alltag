@@ -3,7 +3,7 @@ name: Esstisch Tenso
 marke: Grüne Erde
 bereich: wohnen
 unterkategorie: esstische
-beschreibung: "Grüne Erde Tenso im Check: massiv, ohne Metall, zerlegbar mit Keilen, Naturöl, Ersatzteile und lange Garantie, aber teuer und keine Rücknahme."
+beschreibung: "Esstisch Grüne Erde Tenso im Check: massiv, ohne Metall, zerlegbar mit Keilen, Naturöl, Ersatzteile und lange Garantie, aber teuer und keine Rücknahme."
 kurz: "Ein Tisch ganz aus Massivholz, ohne Schrauben und Metall. Platte und Gestell halten mit Keilen und lassen sich lösen. Die Oberfläche ist von Hand geölt."
 material: "Eiche oder Buche massiv aus Mitteleuropa (Eiche aus Bosnien, Kroatien und Ungarn), handgeölt mit lösemittelfreiem Öl, metallfreie Keil- und Dübelverbindungen"
 preis: "Ab 2.148 € (160 x 90 cm), 4.849 € für 200 x 100 cm in Eiche (österreichischer Shop, Dezember 2026)"

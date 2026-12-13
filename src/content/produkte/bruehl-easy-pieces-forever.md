@@ -3,7 +3,7 @@ name: easy pieces forever
 marke: brühl
 bereich: wohnen
 unterkategorie: sofas
-beschreibung: "brühl easy pieces forever im Check: Blauer Engel, Reparaturservice und 30 % Recyclingmaterial, aber keine Rücknahme und „klimaneutral“ mit Ausgleich."
+beschreibung: "Sofa brühl easy pieces forever im Check: Blauer Engel, Reparaturservice und 30 % Recyclingmaterial, aber keine Rücknahme und „klimaneutral“ mit Ausgleich."
 kurz: "brühl fertigt Polstermöbel in Bad Steben. Alle Polstermöbel tragen den Blauen Engel, und brühl bezieht Sofas in der eigenen Manufaktur neu. Das Modell easy pieces forever hat ein Siegel für zirkuläre Möbel. Zurück nimmt brühl die Sofas aber nicht."
 material: "Massivholz aus zertifizierter regionaler Forstwirtschaft (FSC/PEFC), Polster ohne Schadstoffe laut Hersteller, mindestens 30 % Recyclingmaterial (Siegel RAL Möbel Zirkulär Nachhaltig)"
 preis: "Auf der Herstellerseite nicht genannt, nur über Fachhändler, zum Beispiel Biomöbel Genske in Köln (Dezember 2026)"

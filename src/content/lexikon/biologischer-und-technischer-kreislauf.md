@@ -1,6 +1,6 @@
 ---
 begriff: "Biologischer und technischer Kreislauf"
-beschreibung: "Was verschleißt, soll Nährstoff für die Natur werden. Was nur benutzt wird, soll ohne Qualitätsverlust zu neuen Produkten werden. So geht nichts verloren."
+beschreibung: "Biologischer Kreislauf: Was verschleißt, wird Nährstoff für die Natur. Technischer Kreislauf: Was nur benutzt wird, wird ohne Qualitätsverlust neu."
 stand: 2026-12-06
 titelbild: /bilder/biologischer-und-technischer-kreislauf.svg
 titelbildAlt: "Illustration: Zwei Kreispfeile, ein grüner mit einem Blatt und ein silberner mit einer Schraube"

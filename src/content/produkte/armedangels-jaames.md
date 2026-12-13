@@ -3,7 +3,7 @@ name: T-Shirt JAAMES
 marke: Armedangels
 bereich: kleidung
 unterkategorie: t-shirts
-beschreibung: "Armedangels JAAMES im Check: Bio-Baumwolle mit GOTS, genäht in Portugal, gebraucht im eigenen Shop, aber ohne Rücknahme und Klimazahlen."
+beschreibung: "T-Shirt Armedangels JAAMES im Check: Bio-Baumwolle mit GOTS, genäht in Portugal, gebraucht im eigenen Shop, aber ohne Rücknahme und Klimazahlen."
 kurz: "Ein Basic-Shirt aus 100 % Bio-Baumwolle, genäht in Portugal. Armedangels nennt die Näherei und verkauft das Shirt auch gebraucht im eigenen Shop. Eine Rücknahme alter Shirts und Zahlen zu CO₂ gibt es nicht."
 material: "100 % Bio-Baumwolle, Jersey"
 preis: "29,90 €, gebraucht ab 18,90 €"

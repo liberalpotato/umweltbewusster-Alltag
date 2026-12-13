@@ -3,7 +3,7 @@ name: Circle Store (gebrauchte Vitra-Möbel)
 marke: Vitra
 bereich: wohnen
 unterkategorie: esstische
-beschreibung: "Vitra Circle Store im Check: gebrauchte Vitra-Möbel, geprüft, repariert und mit neuer Garantie, aber nur vor Ort in Weil am Rhein, Brüssel oder Amsterdam."
+beschreibung: "Gebrauchte Möbel im Vitra Circle Store: geprüft, repariert und mit neuer Garantie, aber nur vor Ort in Weil am Rhein, Brüssel oder Amsterdam."
 kurz: "Vitra verkauft im Circle Store gebrauchte Möbel aus Ausstellungen, Fotoshootings und Rücksendungen. Alles wird geprüft und repariert und bekommt eine neue Garantie. Kaufen kann man nur vor Ort."
 material: "Je nach Möbel aus dem Sortiment von Vitra und Artek"
 preis: "Je nach Möbel und Zustand (Dezember 2026)"

@@ -16,9 +16,9 @@ export interface AlltagsBereich {
   slug: string;
   name: string;
   beschreibung: string;
-  icon: 'kleidung' | 'bad' | 'haushalt' | 'kueche' | 'garten' | 'reisen' | 'wohnen';
+  icon: 'kleidung' | 'bad' | 'haushalt' | 'kueche' | 'garten' | 'reisen' | 'wohnen' | 'schlafen';
   /** Erkennungsfarbe des Bereichs (Magazin-Look), siehe .farbe-* in global.css */
-  farbe: 'beere' | 'himmel' | 'orange' | 'sonne' | 'mint' | 'lila' | 'petrol';
+  farbe: 'beere' | 'himmel' | 'orange' | 'sonne' | 'mint' | 'lila' | 'petrol' | 'nacht';
   aktiv: boolean;
   unterkategorien: Unterkategorie[];
 }
@@ -198,6 +198,30 @@ export const alltagsBereiche: AlltagsBereich[] = [
             'Brauchst du den Tisch nicht mehr, nimmt der Hersteller ihn zurück, arbeitet ihn auf und gibt ihn weiter.',
             'Das Holz geht am Ende in den biologischen Kreislauf, ein Gestell aus Stahl in den technischen. Beides lässt sich ohne Werkzeugkiste trennen.',
             'Der Hersteller macht offen, welche Kosten der Tisch der Allgemeinheit aufbürdet: CO₂, Abholzung, Giftstoffe aus Leim und Lacken und lange Transportwege. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+    ],
+  },
+  {
+    slug: 'schlafen',
+    name: 'Schlafen',
+    beschreibung: 'Kissen, Matratzen, Bettdecken und Bettwäsche.',
+    icon: 'schlafen',
+    farbe: 'nacht',
+    aktiv: true,
+    unterkategorien: [
+      {
+        slug: 'nackenstuetzkissen',
+        name: 'Nackenstützkissen',
+        wunsch: {
+          text: 'Ein Nackenstützkissen soll den Nacken gut stützen und viele Jahre seine Form halten. Ideal ist ein Kissen, bei dem der Hersteller jedes Teil wieder in einen Kreislauf bringen kann. Der Kern und der Bezug sind aus Naturmaterial, das sich nachweislich wieder abbaut, kleine technische Teile wie der Reißverschluss gehen zurück in den technischen Kreislauf. Und der Hersteller nimmt sein Kissen zurück, statt dass es im Restmüll verbrannt wird.',
+          schritte: [
+            'Der Kern stützt den Nacken aus Naturmaterial, zum Beispiel Naturlatex, TENCEL oder Hirse. Ein Test belegt, dass er sich abbaut. Kein Schaum aus Erdöl.',
+            'Der Bezug ist aus TENCEL oder Bio-Baumwolle ohne Polyester. Der Reißverschluss lässt sich abtrennen und geht zurück in den technischen Kreislauf.',
+            'Wird der Bezug alt, gibt es einen neuen. Wird der Kern weich, tauschst du nur den Kern, nicht das ganze Kissen.',
+            'Brauchst du das Kissen nicht mehr, nimmt der Hersteller es zurück. Er kompostiert die Naturteile nachweislich und gibt die technischen Teile ins Recycling.',
+            'Der Hersteller macht offen, welche Kosten das Kissen der Allgemeinheit aufbürdet: CO₂, Wasser und Pestizide beim Anbau, Entwaldung für Kautschukplantagen, Chemie bei der Verarbeitung und Mikroplastik aus Polyester. Am besten trägt er diese Kosten selbst.',
           ],
         },
       },
@@ -431,6 +455,21 @@ export const kriterienSpuelmittel = [
 /** Unterkategorien ohne Akku: Dort entfällt das Kriterium „Akku & Reparatur“. */
 export const ohneAkkuUnterkategorien = ['handzahnbuersten'];
 
+/**
+ * Kriterien für Kissen (Florian, 2026-12-13). Claude hat sie vorgeschlagen, Florian hat zugestimmt.
+ * Am wichtigsten ist die Stütze für den Nacken, danach Komfort, dann möglichst wenig externe Kosten.
+ */
+export const kriterienKissen = [
+  { key: 'stuetze', name: 'Stütze für den Nacken', frage: 'Hat das Kissen eine stützende Form, und lässt sich die Höhe an Schulterbreite und Schlaflage anpassen?' },
+  { key: 'komfort', name: 'Liegekomfort', frage: 'Liegt man darauf gemütlich, auch im kalten oder warmen Schlafzimmer?' },
+  { key: 'kreislauf', name: 'Kreislauf der Materialien', frage: 'Kommen Kern und Bezug in einen biologischen oder technischen Kreislauf? Oder ist es Schaum aus Erdöl, der am Ende verbrannt wird?' },
+  { key: 'ruecknahme', name: 'Rücknahme', frage: 'Nimmt der Hersteller alte Kissen zurück? Gibt es Ersatzbezüge oder einen Ersatzkern?' },
+  { key: 'schadstoffe', name: 'Schadstoffe', frage: 'Belegt ein unabhängiges Siegel oder ein Test, dass das Kissen frei von Schadstoffen ist? Gibt es antibakterielle Zusätze?' },
+  { key: 'haltbarkeit', name: 'Formstabilität & Haltbarkeit', frage: 'Behält das Kissen seine Form? Wie lange gibt der Hersteller Garantie?' },
+  { key: 'klima', name: 'Klima & Umweltkosten', frage: 'Wie viel CO₂ verursacht das Unternehmen, auch bei der Herstellung? Welche weiteren Umweltkosten entstehen, zum Beispiel Wasser, Pestizide oder Entwaldung?' },
+  { key: 'preis', name: 'Preis', frage: 'Wie teuer ist es im Vergleich zu einem normalen Nackenstützkissen von IKEA?' },
+] as const;
+
 /** Die Kriterien eines Bereichs (alle, ohne Ausnahmen für Unterkategorien). */
 export function kriterienBereich(bereich: string) {
   // Rucksäcke bewertet Florian wie Kleidung (2026-11-29).
@@ -438,6 +477,7 @@ export function kriterienBereich(bereich: string) {
   if (bereich === 'wohnen') return kriterienLicht;
   if (bereich === 'bad-koerperpflege') return kriterienZahnbuerste;
   if (bereich === 'haushalt-putzen') return kriterienSpuelmittel;
+  if (bereich === 'schlafen') return kriterienKissen;
   return [];
 }
 

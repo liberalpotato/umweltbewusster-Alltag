@@ -3,7 +3,7 @@ name: Eco Vibe 3+
 marke: happybrush
 bereich: bad-koerperpflege
 unterkategorie: elektrische-zahnbuersten
-beschreibung: "happybrush Eco Vibe 3+ im Check: Gehäuse recycelt, Köpfe aus Bambus, günstig. Aber Akku nur über den Kundendienst und kein Kreislauf für die Köpfe."
+beschreibung: "Elektrische Zahnbürste happybrush Eco Vibe 3+ im Check: Gehäuse recycelt, Köpfe aus Bambus, günstig. Aber Akku nur über den Kundendienst, kein Kreislauf."
 kurz: "happybrush ist ein Start-up aus München und B Corp. Die Eco Vibe 3+ hat ein Gehäuse aus recyceltem Material und Köpfe aus Bambus. Sie ist die günstigste nachhaltige Schallzahnbürste im Check. Einen Kreislauf für die Köpfe gibt es aber nicht."
 material: "Gehäuse von Griff und Ladestation aus 100 % recyceltem Material, Köpfe aus Bambus (Borsten aus Kunststoff), Lithium-Ionen-Akku"
 preis: "49,99 €, 3 Bürstenköpfe 9,99 € (Rossmann, November 2026)"

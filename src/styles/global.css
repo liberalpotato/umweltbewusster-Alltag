@@ -444,6 +444,7 @@ th { background: var(--flaeche); }
   --mint: #138a5a;   --mint-hell: #d8f5e7;   --mint-ton: #0f7a4f;
   --lila: #6c4ee0;   --lila-hell: #e8e3fd;   --lila-ton: #5a3dcc;
   --petrol: #0e7c86; --petrol-hell: #d6f1f3; --petrol-ton: #0b6770;
+  --nacht: #2f3e9e;  --nacht-hell: #e1e5fb;  --nacht-ton: #27348a;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -454,6 +455,7 @@ th { background: var(--flaeche); }
     --mint-hell: #11301f;   --mint-ton: #7fd9ab;
     --lila-hell: #241c45;   --lila-ton: #b9a8ff;
     --petrol-hell: #0f2d30; --petrol-ton: #7fd6de;
+    --nacht-hell: #181d3d;  --nacht-ton: #a9b4ff;
   }
 }
 .farbe-beere  { --b: var(--beere);  --b-hell: var(--beere-hell);  --b-ton: var(--beere-ton);  --b-auf: #ffffff; }
@@ -463,6 +465,7 @@ th { background: var(--flaeche); }
 .farbe-mint   { --b: var(--mint);   --b-hell: var(--mint-hell);   --b-ton: var(--mint-ton);   --b-auf: #ffffff; }
 .farbe-lila   { --b: var(--lila);   --b-hell: var(--lila-hell);   --b-ton: var(--lila-ton);   --b-auf: #ffffff; }
 .farbe-petrol { --b: var(--petrol); --b-hell: var(--petrol-hell); --b-ton: var(--petrol-ton); --b-auf: #ffffff; }
+.farbe-nacht  { --b: var(--nacht);  --b-hell: var(--nacht-hell);  --b-ton: var(--nacht-ton);  --b-auf: #ffffff; }
 
 h1, h2, h3, .logo, .randzitat p, .grosse-zahl strong, .kurz-titel, .schritte-titel {
   font-family: var(--titel-schrift);

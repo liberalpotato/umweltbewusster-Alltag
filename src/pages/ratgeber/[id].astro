@@ -5,6 +5,7 @@ import Quellen from '../../components/Quellen.astro';
 import SeitenKopf from '../../components/SeitenKopf.astro';
 import { findeBereich } from '../../data/alltag';
 import { veroeffentlichteRatgeber, datum, lesezeit } from '../../data/inhalte';
+import { brotkrumen as ldBrotkrumen, HERAUSGEBER, isoDatum, url } from '../../data/seo';
 
 export async function getStaticPaths() {
   const alle = await veroeffentlichteRatgeber();
@@ -18,9 +19,26 @@ const bereich = findeBereich(d.bereich);
 const bereichLink = bereich?.aktiv ? `/alltag/${bereich.slug}/` : '/alltag/';
 const farbe = bereich?.farbe ?? 'mint';
 const kapitel = headings.filter((h) => h.depth === 2);
+const daten = [
+  {
+    '@type': 'Article',
+    headline: d.titel,
+    description: d.beschreibung,
+    abstract: d.fazit,
+    inLanguage: 'de-DE',
+    dateModified: isoDatum(d.stand),
+    datePublished: isoDatum(d.stand),
+    author: { '@type': 'Person', name: 'Florian', url: url('/ueber/') },
+    publisher: HERAUSGEBER,
+    mainEntityOfPage: url(`/ratgeber/${eintrag.id}/`),
+    ...(d.titelbild ? { image: url(d.titelbild) } : {}),
+    citation: d.quellen.map((q) => q.url),
+  },
+  ldBrotkrumen([{ name: 'Ratgeber', href: '/ratgeber/' }, { name: d.titel }]),
+];
 ---
 
-<Base titel={d.titel} beschreibung={d.beschreibung} weit lesefortschritt>
+<Base titel={d.titel} beschreibung={d.beschreibung} weit lesefortschritt daten={daten} ogTyp="article">
   <SeitenKopf slot="kopf" farbe={farbe} rubrik={bereich?.name ?? d.bereich} rubrikLink={bereichLink} titel={d.titel} lead={d.beschreibung} bild={d.titelbild} bildAlt={d.titelbildAlt}>
     <p class="autor-zeile">
       <span class="autor-bild" aria-hidden="true">F</span>

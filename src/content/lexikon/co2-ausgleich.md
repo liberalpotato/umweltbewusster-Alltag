@@ -1,6 +1,6 @@
 ---
 begriff: "CO₂-Ausgleich und „klimaneutral“"
-beschreibung: "Am besten ist ein CO₂-Ausgleich, der CO₂ nachweisbar und dauerhaft aus der Luft holt. Woran man seriösen Ausgleich erkennt und was „klimaneutral“ heißt."
+beschreibung: "CO₂-Ausgleich heißt: Eine Firma bezahlt dafür, dass anderswo CO₂ vermieden oder aus der Luft geholt wird. Was seriös ist und was „klimaneutral“ bedeutet."
 stand: 2026-12-06
 titelbild: /bilder/co2-ausgleich.svg
 titelbildAlt: "Illustration: Eine Waage, auf der einen Seite eine graue CO₂-Wolke, auf der anderen ein grünes Moor und ein Stein"
