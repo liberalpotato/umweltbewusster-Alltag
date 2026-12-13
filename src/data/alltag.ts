@@ -383,11 +383,27 @@ export const alltagsBereiche: AlltagsBereich[] = [
   {
     slug: 'kueche',
     name: 'Küche',
-    beschreibung: 'Geschirr, Flaschen, Vorratsdosen und Küchengeräte.',
+    beschreibung: 'Besteck, Geschirr, Flaschen, Vorratsdosen und Küchengeräte.',
     icon: 'kueche',
     farbe: 'sonne',
-    aktiv: false,
-    unterkategorien: [],
+    aktiv: true,
+    unterkategorien: [
+      {
+        slug: 'besteck',
+        name: 'Besteck',
+        wunsch: {
+          text: 'Das Wichtigste zuerst: Das Besteck liegt gut in der Hand, schneidet, sieht schön aus und hält ein Leben lang. Die meisten geben Besteck nicht ab, weil es kaputt ist, sondern weil ihnen das Aussehen nicht mehr gefällt. Ideal ist deshalb ein Hersteller, der es zurücknimmt, aufbereitet und als „refurbished“ weiterverkauft.',
+          schritte: [
+            'Das Besteck gibt keine Schadstoffe ab, und es gibt eine Variante ohne Nickel für Allergiker. Keine Beschichtung löst sich ab.',
+            'Es hält ein Leben lang und sieht auch nach Jahren gut aus. Fehlende Teile kaufst du jahrzehntelang nach.',
+            'Gefällt dir dein Besteck nicht mehr, schickst du es einfach zurück und bekommst dafür einen Anreiz, zum Beispiel eine Gutschrift auf neues Besteck.',
+            'Der Hersteller schleift die Messer nach, poliert Kratzer weg und verkauft das Besteck als „refurbished“ weiter. WMF Second Life macht das schon, bisher aber nur für Gastronomie.',
+            'Was nicht mehr geht, schmilzt er zu neuem Besteck ein, mit Ökostrom und möglichst viel Schrott. Edelstahl lässt sich ohne Verbundteile beliebig oft recyceln.',
+            'Der Hersteller macht offen, welche Kosten das Besteck der Allgemeinheit aufbürdet: CO₂ aus der Stahlherstellung, Giftstoffe aus dem Abbau von Nickel und Chrom und Energie fürs Polieren. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+    ],
   },
   {
     slug: 'garten',
@@ -594,6 +610,20 @@ export const kriterienWaschmaschine = [
   { key: 'preis', name: 'Preis pro Nutzungsjahr', frage: 'Was kostet die Maschine pro Jahr Nutzung, verglichen mit einer günstigen Maschine aus dem Elektromarkt?' },
 ] as const;
 
+/**
+ * Kriterien für Besteck (2026-12-13). Claude hat sie vorgeschlagen.
+ * Florian: Wichtig sind Haltbarkeit, Aussehen, Preis und Funktion, und es muss für Verbraucher einfach sein.
+ */
+export const kriterienBesteck = [
+  { key: 'funktion', name: 'Funktion', frage: 'Schneiden die Messer, liegt das Besteck gut in der Hand, und ist es spülmaschinenfest?' },
+  { key: 'haltbarkeit', name: 'Haltbarkeit', frage: 'Hält das Besteck ein Leben lang? Gibt es Garantie oder Nachkauf einzelner Teile?' },
+  { key: 'aussehen', name: 'Aussehen', frage: 'Gefällt das Design auch in zehn Jahren noch? Das ist der häufigste Grund, Besteck auszutauschen.' },
+  { key: 'preis', name: 'Preis', frage: 'Was kostet ein Gedeck (Messer, Gabel, Löffel, Teelöffel) im Vergleich zu IKEA?' },
+  { key: 'gesundheit', name: 'Gesundheit', frage: 'Enthält der Stahl Nickel? Gibt es eine Beschichtung, die sich ablösen kann?' },
+  { key: 'kreislauf', name: 'Kreislauf & Rücknahme', frage: 'Nimmt der Hersteller Besteck zurück, bereitet es auf und verkauft es als „refurbished“? Kommt das Material in einen Kreislauf?' },
+  { key: 'klima', name: 'Klima & externe Kosten', frage: 'Wie viel CO₂ steckt im Besteck, zum Beispiel durch den Anteil an Schrott im Stahl? Welche weiteren Kosten trägt die Allgemeinheit? Nennt der Hersteller sie, senkt er sie, trägt er sie selbst?' },
+] as const;
+
 /** Die Kriterien eines Bereichs (alle, ohne Ausnahmen für Unterkategorien). */
 export function kriterienBereich(bereich: string) {
   // Rucksäcke bewertet Florian wie Kleidung (2026-11-29).
@@ -603,6 +633,7 @@ export function kriterienBereich(bereich: string) {
   if (bereich === 'haushalt-putzen') return kriterienSpuelmittel;
   if (bereich === 'schlafen') return kriterienKissen;
   if (bereich === 'haushaltsgeraete') return kriterienWaschmaschine;
+  if (bereich === 'kueche') return kriterienBesteck;
   return [];
 }
 
