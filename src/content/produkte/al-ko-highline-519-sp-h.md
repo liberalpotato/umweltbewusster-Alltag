@@ -7,6 +7,7 @@ beschreibung: "Benzin-Rasenmäher AL-KO Highline 51.9 SP-H im Check: stark für 
 kurz: "Ein Benziner mit Honda-Motor, Radantrieb und 51 cm Schnittbreite für Flächen bis 1.800 m². Er ist das Gerät, das ich zum Vergleich zeige: Er mäht kräftig, kostet aber Abgase, Lärm und Kraftstoff. Der Blaue Engel nimmt Verbrenner inzwischen nicht mehr auf."
 material: "Stahlblech, Honda-GCVx170-Motor 3,2 kW, 70-Liter-Fangbox"
 preis: "629 € bei einem Händler (Dezember 2026)"
+punkte: 2
 kriterien:
   funktion:
     status: gut
@@ -43,7 +44,7 @@ minuspunkte:
   - "Abgase, 98 dB(A) Schallleistung und CO₂"
   - "Wartung und Kraftstoff"
   - "Kein Blauer Engel möglich"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Deutsche Umwelthilfe: Wie umweltfreundlich sind Rasenmäher, Laubbläser und Co.?"

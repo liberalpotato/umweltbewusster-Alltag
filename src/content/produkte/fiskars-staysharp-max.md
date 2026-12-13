@@ -7,6 +7,7 @@ beschreibung: "Spindelmäher Fiskars StaySharp Max im Check: ohne Strom und Abga
 kurz: "Ein Handmäher ohne Motor: Du schiebst, die Spindel schneidet das Gras wie eine Schere. Es gibt keine Abgase, keinen Akku und kaum Lärm. Laut Händlerseite bleiben die Klingen ohne jährliches Schärfen scharf. Für kleine, ebene Rasenflächen ist er die einfachste Lösung."
 material: "Stahl und Kunststoff, 23,5 kg (laut Händlerseite)"
 preis: "242,13 € bei einem Händler (Dezember 2026, dort nicht mehr lieferbar)"
+punkte: 7
 kriterien:
   funktion:
     status: teilweise
@@ -43,7 +44,7 @@ minuspunkte:
   - "Nur für kleine, ebene Flächen, ab etwa 100 m² mühsam"
   - "Kein Fangkorb, Schnitt bleibt liegen oder muss geharkt werden"
   - "Keine Rücknahme und keine CO₂-Angaben"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Verbraucherzentrale Hamburg: Rasenmäher, Hand oder Motor?"

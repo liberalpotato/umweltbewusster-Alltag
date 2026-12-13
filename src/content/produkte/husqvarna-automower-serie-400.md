@@ -7,6 +7,7 @@ beschreibung: "Mähroboter Husqvarna Automower Serie 400 mit Kamera im Check: Se
 kurz: "Die Automower der Serie 400 sind der bekannteste Mähroboter aus dem Fachhandel. Husqvarna nennt über 10 Jahre Ersatzteilverfügbarkeit, Händler übernehmen Einrichtung, Service und Winterlager. Neuere Modelle haben eine Kamera mit Infrarot, die Igel auch nachts erkennen soll."
 material: "Mähroboter mit Mulchsystem, Messer wechselbar, Lithium-Ionen-Akku"
 preis: "Preis je Modell, auf den gelesenen Herstellerseiten keine Angabe"
+punkte: 6
 kriterien:
   funktion:
     status: gut
@@ -43,7 +44,7 @@ minuspunkte:
   - "Keine Rücknahme zur Aufbereitung"
   - "Igelschutz nicht unabhängig belegt"
   - "Keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "ÖKO-TEST: Tote und verletzte Igel, Ministerium empfiehlt Nachtfahrverbot für Mähroboter"

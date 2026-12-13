@@ -10,6 +10,7 @@ preis: "z. B. Ecovacs Goat O800 RTK 449,90 € statt 999 €, Kärcher RCX 4 1.0
 shop:
   name: "refurbed"
   url: https://www.refurbed.de/en-de/c/garden/
+punkte: 6
 kriterien:
   funktion:
     status: teilweise
@@ -46,7 +47,7 @@ minuspunkte:
   - "Garantie kürzer als bei Neugeräten"
   - "Gerät und Zustand wechseln je nach Angebot"
   - "Igelschutz nicht belegt"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "refurbed: Garten (aufbereitete Mähroboter und Rasenmäher)"

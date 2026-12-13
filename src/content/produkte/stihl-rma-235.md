@@ -7,6 +7,7 @@ beschreibung: "Akku-Rasenmäher STIHL RMA 235 im Check: kompakt für kleine Gär
 kurz: "Ein kleiner Akkumäher für Gärten bis etwa 300 m². Er hat einen Eco-Modus, der die Messerdrehzahl anpasst, und nutzt das AK-System von STIHL. Verkauft wird er über den Fachhandel, genau dort lässt er sich auch reparieren lassen."
 material: "Kunststoffgehäuse, 36-V-Akku AK 20 (4 Ah), 30-Liter-Fangkorb"
 preis: "304,99 € mit Akku und Ladegerät bei einem Händler (Dezember 2026)"
+punkte: 6
 kriterien:
   funktion:
     status: teilweise
@@ -43,7 +44,7 @@ minuspunkte:
   - "Nur für kleine Flächen bis 300 m²"
   - "Keine Mulchfunktion, nicht für Regen"
   - "Keine Rücknahme, keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Verbraucherzentrale Hamburg: Rasenmäher, Hand oder Motor?"

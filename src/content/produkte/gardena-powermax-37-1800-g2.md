@@ -7,6 +7,7 @@ beschreibung: "Elektro-Rasenmäher Gardena PowerMax 37/1800 G2 im Check: Kabelm�
 kurz: "Ein Kabelmäher mit 1800 Watt und 37 cm Schnittbreite für Rasen bis etwa 500 m². Er hat keinen Akku, der altert, und ist in der Umweltbilanz laut Verbraucherzentrale besser als ein Akkumäher. Gardena repariert in eigenen Werkstätten und liefert Ersatzteile online."
 material: "Kunststoffgehäuse, Elektromotor 1800 W, 45-Liter-Fangkorb"
 preis: "168,99 € bei einem Händler, UVP 219,99 € (Dezember 2026)"
+punkte: 7
 kriterien:
   funktion:
     status: gut
@@ -43,7 +44,7 @@ minuspunkte:
   - "Kabel stört, Steckdose im Garten nötig"
   - "Keine Rücknahme zur Aufbereitung"
   - "Keine CO₂-Angaben"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Verbraucherzentrale Hamburg: Rasenmäher, Hand oder Motor?"

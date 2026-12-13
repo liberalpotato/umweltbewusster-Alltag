@@ -7,6 +7,7 @@ beschreibung: "Akku-Rasenmäher im Baumarkt mieten (OBI): 43 € pro Tag, 64,50 
 kurz: "Im OBI-Markt leihst du einen Akku-Rasenmäher mit 42 cm Schnittbreite, Akkus sind dabei. Du zahlst pro Tag, Wochenende oder Woche und hinterlegst 30 € Kaution. Das lohnt sich, wenn du nur ab und zu mähen musst, etwa bei einem Hochgras-Notfall."
 material: "Akku-Rasenmäher 420 mm mit Batteriesatz, Marke laut Seite nicht genannt"
 preis: "43 € pro Tag, 64,50 € Wochenende, 150,50 € Woche, 30 € Kaution (Dezember 2026)"
+punkte: 6
 kriterien:
   funktion:
     status: teilweise
@@ -43,7 +44,7 @@ minuspunkte:
   - "Teuer bei regelmäßiger Nutzung"
   - "Abholen und zurückbringen nötig"
   - "Marke und Modell sind vorab unbekannt"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "OBI: Mietgerät Rasenmäher 420 mm Akku (inkl. Batteriesatz)"

@@ -7,6 +7,7 @@ beschreibung: "Mähroboter im Abo (RasenRobo, Stadtwerke Gießen): Husqvarna ab 
 kurz: "Die Stadtwerke Gießen vermieten Husqvarna-Mähroboter von 1.000 bis 5.000 m². Du zahlst 49,90 bis 84,90 € im Monat plus 199 bis 339 € Einrichtung, mindestens 12 Monate. Beratung im Garten, Installation, Wartung und Winterlager mit Abholung sind dabei. Bei Defekt gibt es Ersatz."
 material: "Husqvarna-Mähroboter (315 X bis 550), gemietet"
 preis: "49,90 bis 84,90 € im Monat plus 199 bis 339 € einmalig, Mindestlaufzeit 12 Monate (Stand April 2025)"
+punkte: 8
 kriterien:
   funktion:
     status: gut
@@ -43,7 +44,7 @@ minuspunkte:
   - "Nur regional, Stadtwerke Gießen"
   - "Strom zahlst du"
   - "Mindestlaufzeit 12 Monate, Vertragsende nicht im Flyer"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Stadtwerke Gießen: Flyer RasenRobo (April 2025)"

@@ -7,6 +7,7 @@ beschreibung: "Gebrauchter Rasenmäher von privat im Check: kein neues Gerät n�
 kurz: "Ein gebrauchter Mäher aus dem Bekanntenkreis, von Kleinanzeigen oder aus dem Sozialkaufhaus. Dafür wird kein neues Gerät gebaut. Am besten eignen sich Hand- und Kabelmäher, denn sie haben keinen Akku, der mit den Jahren nachlässt."
 material: "Je nach Gerät"
 preis: "Je nach Gerät, oft ein Bruchteil des Neupreises (Einschätzung, Dezember 2026)"
+punkte: 8
 kriterien:
   funktion:
     status: teilweise
@@ -43,7 +44,7 @@ minuspunkte:
   - "Keine Garantie"
   - "Alte Akkus lassen nach"
   - "Kein Hersteller nimmt das Gerät zurück"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Verbraucherzentrale Hamburg: Rasenmäher, Hand oder Motor?"

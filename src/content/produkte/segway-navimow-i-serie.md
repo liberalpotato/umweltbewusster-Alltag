@@ -7,6 +7,7 @@ beschreibung: "Mähroboter Segway Navimow i-Serie im Check: ohne Kabel, Tiermodu
 kurz: "Die Navimow-Roboter navigieren per Satellit und Kamera ohne Begrenzungskabel. Ein Software-Update brachte einen Tiermodus: Die Kamera erkennt 13 Tierarten, darunter Igel, und der Roboter mäht erst nach der Morgendämmerung und bricht bei Dunkelheit ab. Das ist ein Versprechen des Herstellers, unabhängig belegt ist es nicht."
 material: "Mähroboter ohne Begrenzungskabel, RTK-Satellitennavigation mit Kamera oder LiDAR"
 preis: "i105E 799 €, i108E 999 €, i205 AWD 899 € bis i220 LiDAR Pro 1.999 € (EU-Shop, Dezember 2026)"
+punkte: 5
 kriterien:
   funktion:
     status: teilweise
@@ -43,7 +44,7 @@ minuspunkte:
   - "Tiermodus nur Herstellerangabe"
   - "Service in Deutschland und Ersatzteile unklar"
   - "Keine Rücknahme, keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Segway Navimow: Produkte (EU-Shop)"

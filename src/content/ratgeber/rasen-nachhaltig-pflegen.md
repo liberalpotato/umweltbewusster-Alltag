@@ -6,7 +6,7 @@ fazit: "Am nachhaltigsten ist ein Rasen, der mit wenig Technik auskommt: regelm�
 stand: 2026-12-13
 titelbild: /bilder/rasen-nachhaltig-pflegen.svg
 titelbildAlt: "Illustration: Ein Mähroboter auf grünem Rasen, daneben ein Igel"
-entwurf: true
+entwurf: false
 quellen:
   - titel: "ÖKO-TEST: Tote und verletzte Igel, Ministerium empfiehlt Nachtfahrverbot für Mähroboter"
     url: https://www.oekotest.de/freizeit-technik/Tote-und-verletzte-Igel-Ministerium-empfiehlt-Nachtfahrverbot-fuer-Maehroboter_14397_1.html

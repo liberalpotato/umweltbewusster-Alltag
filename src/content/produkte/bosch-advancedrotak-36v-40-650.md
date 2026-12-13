@@ -10,6 +10,7 @@ preis: "615,99 € UVP mit zwei 2-Ah-Akkus und Ladegerät (Dezember 2026)"
 shop:
   name: "Bosch Gartengeräte"
   url: https://www.bosch-diy.com/de/de/p/advancedrotak-36v-40-650-06008b9f01
+punkte: 5
 kriterien:
   funktion:
     status: gut
@@ -46,7 +47,7 @@ minuspunkte:
   - "Teuer, Akkuproduktion belastet die Umweltbilanz"
   - "Keine Garantieangabe auf der Produktseite"
   - "Keine Rücknahme, keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Verbraucherzentrale Hamburg: Rasenmäher, Hand oder Motor?"

@@ -7,6 +7,7 @@ beschreibung: "Mähroboter STIHL iMOW 5 EVO im Check: Einrichtung und Service du
 kurz: "Der iMOW ist ein Mulchmäher ohne Fangkorb, der nach Mähplan fährt. Ein autorisierter STIHL-Fachhändler kann ihn einrichten: Begrenzungskabel verlegen, Ladestation aufstellen, Mähplan erstellen. Damit kommt er dem Dienstleistungsgedanken im Fachhandel am nächsten, auch wenn du das Gerät kaufst."
 material: "Mähroboter mit Mulchsystem, Lithium-Ionen-Akku"
 preis: "Preis auf der STIHL-Serviceseite nicht genannt"
+punkte: 6
 kriterien:
   funktion:
     status: gut
@@ -43,7 +44,7 @@ minuspunkte:
   - "Garantie und Tiererkennung nicht auf der Seite"
   - "Begrenzungskabel nötig"
   - "Keine Rücknahme, keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "STIHL: Der Mähroboter iMOW"

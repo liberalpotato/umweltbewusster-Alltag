@@ -7,6 +7,7 @@ beschreibung: "Mähroboter Mammotion LUBA mini 2 AWD im Check: ohne Kabel, 3 Jah
 kurz: "Ein kompakter Allradroboter ohne Begrenzungskabel. Mammotion gibt 3 Jahre Garantie auf den Akku. Ich habe für diese Seite nur die Garantiebedingungen gelesen, nicht die Testberichte. Der Weg zur Reparatur führt über den Kundendienst und das Einsenden des Geräts, einen Fachhändler vor Ort gibt es nicht überall."
 material: "Allradroboter mit Lithium-Ionen-Akku"
 preis: "Preis auf den gelesenen Seiten nicht genannt"
+punkte: 4
 kriterien:
   funktion:
     status: teilweise
@@ -43,7 +44,7 @@ minuspunkte:
   - "Reparatur nur über Einsenden, nicht beim Fachhändler"
   - "Igelschutz nicht unabhängig belegt"
   - "Keine Rücknahme, keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Mammotion: Garantiebedingungen"

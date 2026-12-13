@@ -7,6 +7,7 @@ beschreibung: "Mähroboter Gardena smart SILENO life im Check: Reparatur in Gard
 kurz: "Ein Mähroboter, der leise sein soll, per App läuft und mit der LONA-Technik arbeitet. Gardena bietet einen Reparaturservice mit eigenen Werkstätten an. Das gelesene Modell ist als Vorgängermodell gekennzeichnet, andere Größen gibt es weiter."
 material: "Mähroboter mit Akku, App-Steuerung, Wetterschutz (laut Gardena)"
 preis: "Auf der Herstellerseite kein Preis genannt"
+punkte: 5
 kriterien:
   funktion:
     status: teilweise
@@ -43,7 +44,7 @@ minuspunkte:
   - "Gelesenes Modell ist ein Vorgänger"
   - "Igelschutz nicht belegt"
   - "Keine Rücknahme, keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Gardena: smart SILENO life 1000 m²"

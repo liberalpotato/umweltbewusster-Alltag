@@ -7,6 +7,7 @@ beschreibung: "Mähroboter Bosch Indego S+ 500 im Check: für bis 500 m², Ersat
 kurz: "Ein einfacher Mähroboter für Gärten bis 500 m² mit 150 m Begrenzungskabel. Bosch gibt bei Registrierung 3 statt 2 Jahre Garantie und verkauft Ersatzteile online. Zum Schutz von Tieren steht auf der Produktseite nichts."
 material: "Mähroboter mit 18-V-Akku, Begrenzungskabel 150 m"
 preis: "Preis auf der Bosch-Seite nicht genannt"
+punkte: 5
 kriterien:
   funktion:
     status: teilweise
@@ -43,7 +44,7 @@ minuspunkte:
   - "Begrenzungskabel nötig"
   - "Kein Hinweis auf Tierschutz"
   - "Keine Rücknahme, keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Bosch: Indego S+ 500"

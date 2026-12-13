@@ -7,6 +7,7 @@ beschreibung: "Mähroboter Dreame A1 Pro im Check: ohne Kabel mit LiDAR, bis 2.0
 kurz: "Der A1 Pro navigiert mit LiDAR ohne Begrenzungskabel und ist für bis 2.000 m² ausgelegt. In Tests ist er gut, bei kleinen Hindernissen und bei Igeln aber nicht zuverlässig. Ich nutze ihn selbst und habe damit gelernt, dass ein Roboter nicht alles allein macht."
 material: "Mähroboter mit LiDAR (OmniSense 3D), ohne Kamera, 22 cm Schnittbreite"
 preis: "579 bis 599 € bei Händlern, 999 € direkt bei Dreame (13.12.2026)"
+punkte: 4
 kriterien:
   funktion:
     status: teilweise
@@ -43,7 +44,7 @@ minuspunkte:
   - "Igel nur teils erkannt"
   - "Kleine Hindernisse, 12 cm Rand bleiben stehen"
   - "Service und Garantie in Deutschland unklar"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Notebookcheck: Dreame A1 Pro im Test"
