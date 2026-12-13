@@ -10,7 +10,7 @@ preis: "15,99 € für 1,4 kg, bei 20 g pro Tab rechnerisch etwa 0,23 € pro Ta
 shop:
   name: "knuspr.de"
   url: https://www.knuspr.de/en-DE/26151-ecover-classic-spuelmaschinentabs-zitrone
-punkte: 4
+punkte: 6
 kriterien:
   spuelleistung:
     status: teilweise
@@ -23,26 +23,28 @@ kriterien:
     text: "Ohne Phosphate und Phosphonate seit 1979. Laut Ecover sind alle Inhaltsstoffe außer den Mineralien biologisch abbaubar (DID-Liste und OECD-Tests, Herstellerangabe)."
   folie:
     status: fehlt
-    text: "Die Tabs stecken in einer Folie aus Polyethylen (PE), die du vor dem Spülen abziehst. Das ist Plastikmüll bei jedem Spülgang. Sie gehört in den gelben Sack."
+    text: "Die Tabs stecken in einer Hülle aus Polypropylen (PP), die du vor dem Spülen abziehst. Sie ist laut Ecover zu 100 % recycelbar und gehört in den gelben Sack (Quelle: Utopia). Trotzdem ist es Plastikmüll bei jedem Spülgang."
   verpackung:
     status: teilweise
-    text: "Der Karton ist laut Ecover aus 100 % Altpapier. Dazu kommt aber die Plastikfolie."
+    text: "Der Karton besteht zu 95 % aus recyceltem Karton (Utopia). Knuspr nennt 100 % Altpapier, die Angaben weichen also leicht ab. Dazu kommt die Plastikhülle um die Tabs."
   klima:
     status: fehlt
     text: "CO₂-Zahlen für die Tabs oder das Unternehmen habe ich nicht gefunden. Ecover nennt nur Maßnahmen: Rohstoffe möglichst aus Europa, eine Fabrik aus wiederverwendetem Holz im belgischen Malle, 98,1 % der Produktionsabfälle werden nicht deponiert oder verbrannt (Herstellerangaben)."
   transparenz:
     status: teilweise
-    text: "Die Inhaltsstoffe stehen vollständig auf der Packung. Dass Ecover seit 2017 zu SC Johnson (WC-Ente, Autan) gehört, erfährst du auf der Packung nicht."
+    text: "Die Inhaltsstoffe stehen vollständig auf der Packung. Siegel: Ecocert (natürliche Herkunft, laut Händler 93 % natürlichen Ursprungs), vegan und Leaping Bunny (ohne Tierversuche). Ein C2C-Zertifikat oder das EU Ecolabel habe ich nicht gefunden. Dass Ecover seit 2017 zu SC Johnson (WC-Ente, Autan) gehört, erfährst du auf der Packung nicht."
   preis:
     status: teilweise
     text: "Etwa 0,23 € pro Tab, also gut doppelt so viel wie die Testsieger. Die günstigen Testsieger kosten etwa 9 Cent pro Spülgang (Stiftung Warentest 08/2026)."
 pluspunkte:
   - "Ohne Phosphate und Phosphonate"
   - "Inhaltsstoffe laut Ecover biologisch abbaubar"
-  - "Karton aus 100 % Altpapier"
+  - "Karton aus 95 % recyceltem Karton, Hülle zu 100 % recycelbar"
+  - "Ecocert, vegan, Leaping Bunny (ohne Tierversuche)"
+  - "Bei Utopia Platz 2 von 6 Öko-Tabs (3,8 von 5 Sternen bei 9 Bewertungen)"
 minuspunkte:
   - "Nur „befriedigend“ bei Stiftung Warentest"
-  - "Tabs in Plastikfolie (PE)"
+  - "Tabs in Plastikhülle (PP)"
   - "Duftstoffe und Enzyme"
   - "Gehört zu SC Johnson"
 entwurf: false
@@ -50,7 +52,13 @@ stand: 2026-12-13
 quellen:
   - titel: "Knuspr: Ecover Classic Spülmaschinentabs Zitrone"
     url: https://www.knuspr.de/en-DE/26151-ecover-classic-spuelmaschinentabs-zitrone
-    hinweis: "Inhaltsstoffe, PE-Folie, Karton 100 % Altpapier, Preis"
+    hinweis: "Inhaltsstoffe, Preis, Karton 100 % Altpapier (Händlerangabe, weicht von Utopia ab)"
+  - titel: "Utopia: Ecover Classic Spülmaschinen-Tabs"
+    url: https://utopia.de/produkt/ecover-classic-spuelmaschinen-tabs
+    hinweis: "Hülle aus Polypropylen, zu 100 % recycelbar. Karton 95 % recycelt. Siegel vegan und Leaping Bunny. Platz 2 von 6, 3,8 von 5 Sternen bei 9 Bewertungen"
+  - titel: "violey: Ecover Essential Classic Tabs Zitrone"
+    url: https://www.violey.com/en/ecover-essential-classic-dishwasher-tablets-lemon_p_33467.html
+    hinweis: "Ecocert-Logo, 93 % natürlichen Ursprungs, Inhaltsstoffe"
   - titel: "Codecheck: Ecover Geschirrspültabs Classic"
     url: https://www.codecheck.info/p/haushalt/waschen-reinigen/waschmittel-feinwaesche/ecover-geschirrspueltabs-classic.html
     hinweis: "Citral als Allergen eingestuft"
