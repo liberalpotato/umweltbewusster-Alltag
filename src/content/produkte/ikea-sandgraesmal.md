@@ -45,7 +45,7 @@ minuspunkte:
   - "Mikroplastik beim Waschen"
   - "Kein Öko-Siegel"
   - "Keine Rücknahme"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "IKEA: SANDGRÄSMAL Kopfkissen 80x80"

@@ -45,7 +45,7 @@ minuspunkte:
   - "Nur 1 Jahr Garantie"
   - "Keine Rücknahme"
   - "Keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Yumeko: Kissen Kapok 40x80 Medium"

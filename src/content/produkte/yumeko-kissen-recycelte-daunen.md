@@ -46,7 +46,7 @@ minuspunkte:
   - "Kaum Stütze für den Nacken"
   - "Teuer"
   - "Keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Yumeko: Kissen Recycled Daunen 40x80 Medium"
