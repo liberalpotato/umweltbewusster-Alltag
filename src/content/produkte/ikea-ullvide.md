@@ -44,7 +44,7 @@ minuspunkte:
   - "Kein Siegel"
   - "Herkunft unbekannt"
   - "Keine Rücknahme"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "IKEA: ULLVIDE Kopfkissenbezug 80x80"

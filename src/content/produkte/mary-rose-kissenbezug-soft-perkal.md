@@ -45,7 +45,7 @@ minuspunkte:
   - "Aus Bio-Baumwolle, nicht aus TENCEL"
   - "Klimaausgleich ohne genannte Projekte"
   - "Bestellung aus Österreich, kostenloser Versand erst ab 100 €"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Mary Rose: Kissenbezüge Perkal Soft, Bio-Baumwolle"

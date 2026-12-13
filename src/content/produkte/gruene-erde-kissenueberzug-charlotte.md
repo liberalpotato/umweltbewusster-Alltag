@@ -46,7 +46,7 @@ minuspunkte:
   - "Leinen aus China"
   - "Keine Rücknahme"
   - "Keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Grüne Erde: Kissenüberzug Charlotte"

@@ -45,7 +45,7 @@ minuspunkte:
   - "Keine Rücknahme"
   - "Keine CO₂-Zahlen"
   - "Teuer, nur 40 x 60 cm mit Preis"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Grüne Erde: Schlafkissen „Das Pflegeleichte Klassik“"

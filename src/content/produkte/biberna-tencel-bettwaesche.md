@@ -45,7 +45,7 @@ minuspunkte:
   - "Fertigungsort nicht genannt"
   - "Keine Rücknahme"
   - "Keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "biberna: TENCEL Bettwäsche"
