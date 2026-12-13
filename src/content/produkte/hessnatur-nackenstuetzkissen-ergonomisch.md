@@ -10,6 +10,7 @@ preis: "179,99 € (Dezember 2026)"
 shop:
   name: "hessnatur.com"
   url: https://www.hessnatur.com/en-DE/neck-support-pillow-ergonomic/p/49071
+punkte: 6
 kriterien:
   stuetze:
     status: gut
@@ -44,7 +45,7 @@ minuspunkte:
   - "Kein Siegel für das Kissen selbst"
   - "Keine CO₂-Zahlen"
   - "Teuer"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "hessnatur: Neck support pillow ERGONOMIC"

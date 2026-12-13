@@ -10,6 +10,7 @@ preis: "ca. 160 € (40 x 80 cm, Dezember 2026)"
 shop:
   name: "dormiente.com"
   url: https://www.dormiente.com/natur-kissen-ergopillo-med/
+punkte: 7
 kriterien:
   stuetze:
     status: gut
@@ -43,7 +44,7 @@ minuspunkte:
   - "Keine Rücknahme"
   - "Keine CO₂-Zahlen"
   - "Teuer"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "dormiente: Nackenstützkissen ERGOPILLO MED"

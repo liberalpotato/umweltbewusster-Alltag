@@ -10,6 +10,7 @@ preis: "Preis wurde auf der Seite beim Abruf nicht angezeigt (Dezember 2026)"
 shop:
   name: "franknatur.de"
   url: https://www.franknatur.de/kissen/kopfkissen/kopfkissen-mit-tencel-hoehenverstellbar-40x80-80x80-waschbar_8456_7123
+punkte: 3
 kriterien:
   stuetze:
     status: teilweise
@@ -44,7 +45,7 @@ minuspunkte:
   - "Füllung zu 70 % Polyester"
   - "Keine feste Nackenform"
   - "Preis nicht angezeigt"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "franknatur: Kopfkissen mit Tencel höhenverstellbar"

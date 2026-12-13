@@ -10,6 +10,7 @@ preis: "116,50 € (Größe M, Outlet-Preis Dezember 2026)"
 shop:
   name: "tempur.com"
   url: http://de.tempur.com/kissen/ergonomische-schlafkissen/original-schlafkissen-TDE90M.html
+punkte: 3
 kriterien:
   stuetze:
     status: teilweise
@@ -43,7 +44,7 @@ minuspunkte:
   - "Optische Aufheller (Öko-Test)"
   - "Kern aus Erdöl-Schaum"
   - "Höhe nicht verstellbar"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "TEMPUR: Ergonomisches Original Nackenstützkissen"

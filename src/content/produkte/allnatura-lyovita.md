@@ -10,6 +10,7 @@ preis: "70,90 € (40 x 80 cm, Dezember 2026)"
 shop:
   name: "allnatura.de"
   url: https://www.allnatura.de/p/lyocellflocken-kopfkissen-lyovita-8660
+punkte: 6
 kriterien:
   stuetze:
     status: teilweise
@@ -45,7 +46,7 @@ minuspunkte:
   - "Kein Siegel genannt"
   - "Keine Rücknahme"
   - "Keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "allnatura: Lyocellflocken-Kissen Lyovita"

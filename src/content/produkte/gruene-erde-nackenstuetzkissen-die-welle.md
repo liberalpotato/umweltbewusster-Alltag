@@ -10,6 +10,7 @@ preis: "219 € (32 x 68 cm, Dezember 2026)"
 shop:
   name: "grueneerde.com"
   url: https://www.grueneerde.com/de-at/p/nackenstuetzkissen/ge-p-74769
+punkte: 7
 kriterien:
   stuetze:
     status: gut
@@ -44,7 +45,7 @@ minuspunkte:
   - "Lieferzeit rund 81 Tage"
   - "Keine Rücknahme"
   - "Keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Grüne Erde: Nackenstützkissen 3-teilig, 100 % Naturlatex"

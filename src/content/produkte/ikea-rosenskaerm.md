@@ -10,6 +10,7 @@ preis: "14,99 €, Kissenbezug extra 6,99 € (Dezember 2026)"
 shop:
   name: "ikea.com"
   url: https://www.ikea.com/de/en/p/rosenskaerm-ergonomic-pillow-side-back-sleeper-90444366/
+punkte: 3
 kriterien:
   stuetze:
     status: teilweise
@@ -43,7 +44,7 @@ minuspunkte:
   - "Höhe nicht verstellbar"
   - "Keine Rücknahme"
   - "Kein Siegel"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "IKEA: ROSENSKÄRM Ergonomic pillow, side/back sleeper"

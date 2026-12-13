@@ -10,6 +10,7 @@ preis: "Shop zeigte beim Abruf nur US-Dollar: 92 bis 163 $ je nach Modell (Dezem
 shop:
   name: "gorillagesund.de"
   url: https://gorillagesund.de/de-en/collections/nackenkissen-comfort-neck
+punkte: 3
 kriterien:
   stuetze:
     status: gut
@@ -43,7 +44,7 @@ minuspunkte:
   - "Als TENCEL-Kissen beworben, aber Schaum aus Erdöl"
   - "Bezug zu 60 % Polyester"
   - "Keine Rücknahme"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Gorilla Gesund: TENCEL Lyocell Nackenkissen Comfort Neck"

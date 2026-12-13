@@ -10,6 +10,7 @@ preis: "ab 132 € (Dezember 2026)"
 shop:
   name: "lamodula.de"
   url: https://www.lamodula.de/nackenstuetzkissen-hoch
+punkte: 6
 kriterien:
   stuetze:
     status: gut
@@ -44,7 +45,7 @@ minuspunkte:
   - "Keine Rücknahme"
   - "Keine CO₂-Zahlen"
   - "6 bis 7 Wochen Lieferzeit"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "LaModula: Nackenstützkissen aus Naturlatex"

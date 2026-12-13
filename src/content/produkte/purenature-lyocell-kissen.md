@@ -10,6 +10,7 @@ preis: "ab 54,40 € (40 x 60 cm, Dezember 2026)"
 shop:
   name: "purenature.de"
   url: https://www.purenature.de/kissen-mit-lyocellfaser-fuellung
+punkte: 4
 kriterien:
   stuetze:
     status: teilweise
@@ -44,7 +45,7 @@ minuspunkte:
   - "Keine feste Nackenform"
   - "Wo gefertigt wird, steht nicht da"
   - "Keine Rücknahme"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "PureNature: TENCEL Lyocell Kissen mit Bio-Baumwollbezug"

@@ -10,6 +10,7 @@ preis: "169 € (Dezember 2026)"
 shop:
   name: "inhofer.de (Händler)"
   url: https://www.inhofer.de/p/35931800/nackenstuetzkissen
+punkte: 2
 kriterien:
   stuetze:
     status: teilweise
@@ -42,7 +43,7 @@ minuspunkte:
   - "Teuer"
   - "Kein Siegel"
   - "Keine Rücknahme"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Inhofer: Centa-Star Nackenstützkissen"

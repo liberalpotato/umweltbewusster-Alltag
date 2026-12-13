@@ -10,6 +10,7 @@ preis: "127,90 € (Dezember 2026)"
 shop:
   name: "allnatura.de"
   url: https://www.allnatura.de/p/nackenstuetzkissen-sana-vario-2-198
+punkte: 7
 kriterien:
   stuetze:
     status: gut
@@ -44,7 +45,7 @@ minuspunkte:
   - "Material des Bezugs und „Medicott“ nicht erklärt"
   - "Keine Rücknahme"
   - "Keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "allnatura: Nackenstützkissen Sana-Vario 2"

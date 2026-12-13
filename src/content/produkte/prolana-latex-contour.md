@@ -10,6 +10,7 @@ preis: "99 € (40 x 60 cm) oder 129 € (40 x 80 cm), Dezember 2026"
 shop:
   name: "prolana.com"
   url: https://prolana.com/en/products/neck-support-pillow-latex-contour-vario
+punkte: 6
 kriterien:
   stuetze:
     status: teilweise
@@ -44,7 +45,7 @@ minuspunkte:
   - "Kein Siegel genannt"
   - "Keine Rücknahme"
   - "Keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "PROLANA: Neck support pillow Latex Contour Vario"

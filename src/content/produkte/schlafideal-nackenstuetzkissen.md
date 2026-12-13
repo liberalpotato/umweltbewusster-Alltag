@@ -10,6 +10,7 @@ preis: "ab 80 € (40 x 80 cm, Dezember 2026)"
 shop:
   name: "schlafideal.at"
   url: https://www.schlafideal.at/produktauswahl/kissen/Nackenst%C3%BCtzkissen
+punkte: 2
 kriterien:
   stuetze:
     status: teilweise
@@ -43,7 +44,7 @@ minuspunkte:
   - "Material der Füllung nicht genannt"
   - "Keine feste Nackenform"
   - "Kein Siegel"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Schlafideal: Nackenstützkissen"

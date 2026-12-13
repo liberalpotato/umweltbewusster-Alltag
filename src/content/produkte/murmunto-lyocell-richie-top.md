@@ -10,6 +10,7 @@ preis: "72,90 € (Dezember 2026)"
 shop:
   name: "murmuntoorganics.com"
   url: https://www.murmuntoorganics.com/collections/biokopfkissen
+punkte: 3
 kriterien:
   stuetze:
     status: fehlt
@@ -43,7 +44,7 @@ minuspunkte:
   - "Kein Siegel genannt"
   - "Keine Rücknahme"
   - "Keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "murmunto: Bio-Kopfkissen"

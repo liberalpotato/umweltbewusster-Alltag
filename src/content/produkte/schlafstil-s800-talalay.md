@@ -10,6 +10,7 @@ preis: "160,99 € (statt 169 €, Dezember 2026)"
 shop:
   name: "baur.de (Schlafstil ist eine Händlermarke)"
   url: https://www.baur.de/p/AKLBB869485293
+punkte: 4
 kriterien:
   stuetze:
     status: gut
@@ -42,7 +43,7 @@ minuspunkte:
   - "Kein Siegel"
   - "Hersteller und Herkunft nicht genannt"
   - "Teuer"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "BAUR: Schlafstil Nackenkissen S800 Talalay Naturlatex"

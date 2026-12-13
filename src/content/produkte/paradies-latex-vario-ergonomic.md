@@ -10,6 +10,7 @@ preis: "149 € (Dezember 2026)"
 shop:
   name: "inhofer.de (Händler)"
   url: https://www.inhofer.de/p/100714600/nackenstuetzkissen
+punkte: 2
 kriterien:
   stuetze:
     status: gut
@@ -42,7 +43,7 @@ minuspunkte:
   - "Bezug zu 70 % Polyester"
   - "Kein Siegel"
   - "Keine Rücknahme"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Inhofer: Nackenstützkissen Paradies"

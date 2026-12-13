@@ -10,6 +10,7 @@ preis: "89,99 € (Dezember 2026)"
 shop:
   name: "am-qualitaetsmatratzen.de"
   url: https://am-qualitaetsmatratzen.de/produkt/premium-nackenstuetzkissen/
+punkte: 3
 kriterien:
   stuetze:
     status: gut
@@ -42,7 +43,7 @@ minuspunkte:
   - "TENCEL nur auf einer Bezugsseite"
   - "Kern aus Erdöl-Schaum"
   - "Kein Siegel"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "AM Qualitätsmatratzen: Premium Nackenstützkissen"

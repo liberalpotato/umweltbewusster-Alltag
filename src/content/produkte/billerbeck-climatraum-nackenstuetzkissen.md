@@ -10,6 +10,7 @@ preis: "132,74 € (statt 179 €, Dezember 2026)"
 shop:
   name: "baur.de (Händler)"
   url: https://www.baur.de/p/AKLBB1777840875
+punkte: 2
 kriterien:
   stuetze:
     status: gut
@@ -42,7 +43,7 @@ minuspunkte:
   - "Kern aus Erdöl-Schaum"
   - "Kein Siegel"
   - "Keine Rücknahme"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "BAUR: billerbeck Nackenstützkissen Climatraum 40 x 80 cm"

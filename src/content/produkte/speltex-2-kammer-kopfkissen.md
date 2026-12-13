@@ -10,6 +10,7 @@ preis: "152 € (40 x 80 cm, Händlerpreis Dezember 2026)"
 shop:
   name: "shop-apotheke.com (Händler)"
   url: https://www.shop-apotheke.com/sanitaetshaus/upmKEU7XG/speltex-ergonomisches-2-kammer-kopfkissen-mit-bio-dinkelspelzen-bio-hirse-fuellung.htm
+punkte: 5
 kriterien:
   stuetze:
     status: teilweise
@@ -44,7 +45,7 @@ minuspunkte:
   - "Teuer"
   - "Keine Rücknahme"
   - "Kein Shop des Herstellers gefunden"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Shop Apotheke: speltex ergonomisches 2-Kammer-Kopfkissen"
