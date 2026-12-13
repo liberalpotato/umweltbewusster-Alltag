@@ -10,6 +10,7 @@ preis: "3.405 € als 2-Sitzer (Dezember 2026)"
 shop:
   name: ekomia.de
   url: https://ekomia.de/en/products/sofa-mio-lounge-2-seater
+punkte: 6
 kriterien:
   kreislauf:
     status: teilweise
@@ -31,7 +32,7 @@ kriterien:
     text: "Es gilt nur die gesetzliche Gewährleistung von zwei Jahren. Die tauschbaren Teile sprechen aber für ein langes Leben (Einschätzung)."
   klima:
     status: fehlt
-    text: "ekomia nennt keine CO₂-Zahlen für das Sofa. Die Lieferung wird über CO₂-Ausgleich „kompensiert“."
+    text: "ekomia nennt keine CO₂-Zahlen für das Sofa. Die Lieferung wird über CO₂-Ausgleich „kompensiert“. Zum Vergleich: Ein 90 cm breites Sofa-Modul von Northern verursacht laut geprüfter Umweltdeklaration bei der Herstellung rund 140 kg CO₂. Das sind rund 140 € externe Klimakosten, die niemand bezahlt. Ein ganzes Sofa verursacht eher mehr (Einschätzung). ekomia nennt seine externen Kosten nicht, macht sie nicht wieder gut und bezahlt sie nicht. Ein CO₂-Ausgleich ist kein Wiedergutmachen am selben Ort."
   preis:
     status: fehlt
     text: "3.405 € für einen 2-Sitzer, dazu Armkissen für 260 €. Das ist mehr als das Fünffache eines normalen 3er-Sofas von IKEA (649 €)."
@@ -56,4 +57,10 @@ quellen:
   - titel: "IKEA: KIVIK 3er-Sofa"
     url: https://www.ikea.com/de/de/p/kivik-3er-sofa-gunnared-blau-s49484765/
     hinweis: "Vergleichspreis 649 €, abgerufen am 06.12.2026"
+  - titel: "Northern: Umweltdeklaration (EPD) Daybe dining sofa modular 90"
+    url: https://www.northern.no/cdn/shop/files/NEPD-14166-14510_Daybe-dining-sofa-modular---90.pdf
+    hinweis: "138,74 kg CO₂e Herstellung (A1–A3), unabhängig geprüft nach EN 15804"
+  - titel: "Umweltbewusster Alltag: Lexikon Externe Kosten"
+    url: https://www.umweltbewusster-alltag.de/lexikon/externe-kosten/
+    hinweis: "1.000 € pro Tonne CO₂ (Umweltbundesamt, gleiche Gewichtung künftiger Generationen)"
 ---

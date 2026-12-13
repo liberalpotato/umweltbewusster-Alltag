@@ -10,6 +10,7 @@ preis: "Je nach Sofa, zum Beispiel COR Conseta 2-Sitzer 2.499 € statt 4.000 �
 shop:
   name: revive.de
   url: https://revive.de/en/blogs/blog/reparieren-statt-neu-kaufen
+punkte: 7
 kriterien:
   kreislauf:
     status: teilweise
@@ -31,7 +32,7 @@ kriterien:
     text: "Designersofas sind auf lange Nutzung gebaut (Einschätzung). revive gibt 30 Tage Rückgabe, eine Garantie nennt die Seite nicht."
   klima:
     status: teilweise
-    text: "Für ein gebrauchtes Sofa muss kein neues hergestellt werden. revive nennt dazu aber keine Zahlen."
+    text: "Für ein gebrauchtes Sofa muss kein neues hergestellt werden. revive nennt dazu aber keine Zahlen. Zum Vergleich: Ein 90 cm breites Sofa-Modul von Northern verursacht laut geprüfter Umweltdeklaration bei der Herstellung rund 140 kg CO₂. Das sind rund 140 € externe Klimakosten, die niemand bezahlt. Ein ganzes Sofa verursacht eher mehr (Einschätzung). Weil kein neues Möbel hergestellt wird, entstehen diese Herstellungskosten nicht noch einmal (Einschätzung)."
   preis:
     status: teilweise
     text: "Deutlich unter Neupreis, aber immer noch mehr als ein neues 3er-Sofa von IKEA (649 €). Zum Beispiel COR Conseta für 2.499 € statt 4.000 €."
@@ -54,4 +55,10 @@ quellen:
   - titel: "IKEA: KIVIK 3er-Sofa"
     url: https://www.ikea.com/de/de/p/kivik-3er-sofa-gunnared-blau-s49484765/
     hinweis: "Vergleichspreis 649 €, abgerufen am 06.12.2026"
+  - titel: "Northern: Umweltdeklaration (EPD) Daybe dining sofa modular 90"
+    url: https://www.northern.no/cdn/shop/files/NEPD-14166-14510_Daybe-dining-sofa-modular---90.pdf
+    hinweis: "138,74 kg CO₂e Herstellung (A1–A3), unabhängig geprüft nach EN 15804"
+  - titel: "Umweltbewusster Alltag: Lexikon Externe Kosten"
+    url: https://www.umweltbewusster-alltag.de/lexikon/externe-kosten/
+    hinweis: "1.000 € pro Tonne CO₂ (Umweltbundesamt, gleiche Gewichtung künftiger Generationen)"
 ---

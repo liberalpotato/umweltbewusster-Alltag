@@ -10,6 +10,7 @@ preis: "649 € (Dezember 2026)"
 shop:
   name: ikea.com
   url: https://www.ikea.com/de/de/p/kivik-3er-sofa-gunnared-blau-s49484765/
+punkte: 4
 kriterien:
   kreislauf:
     status: fehlt
@@ -31,7 +32,7 @@ kriterien:
     text: "IKEA gibt zehn Jahre Garantie."
   klima:
     status: fehlt
-    text: "Für das Sofa nennt IKEA auf der Produktseite keine CO₂-Zahl und keine weiteren Umweltkosten."
+    text: "Für das Sofa nennt IKEA auf der Produktseite keine CO₂-Zahl und keine weiteren Umweltkosten. Zum Vergleich: Ein 90 cm breites Sofa-Modul von Northern verursacht laut geprüfter Umweltdeklaration bei der Herstellung rund 140 kg CO₂. Das sind rund 140 € externe Klimakosten, die niemand bezahlt. Ein ganzes Sofa verursacht eher mehr (Einschätzung). IKEA nennt seine externen Kosten nicht, macht sie nicht wieder gut und bezahlt sie nicht."
   preis:
     status: gut
     text: "649 € für ein 3er-Sofa. Das ist das normale, günstige Sofa, mit dem ich die anderen vergleiche."
@@ -55,4 +56,10 @@ quellen:
   - titel: "Umweltbundesamt: Umweltfreundliche Möbel"
     url: https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/umweltfreundliche-moebel-ressourcenschonung-einem
     hinweis: "Formaldehyd in Holzwerkstoffen, Raumgewicht mind. 35 kg/m³"
+  - titel: "Northern: Umweltdeklaration (EPD) Daybe dining sofa modular 90"
+    url: https://www.northern.no/cdn/shop/files/NEPD-14166-14510_Daybe-dining-sofa-modular---90.pdf
+    hinweis: "138,74 kg CO₂e Herstellung (A1–A3), unabhängig geprüft nach EN 15804"
+  - titel: "Umweltbewusster Alltag: Lexikon Externe Kosten"
+    url: https://www.umweltbewusster-alltag.de/lexikon/externe-kosten/
+    hinweis: "1.000 € pro Tonne CO₂ (Umweltbundesamt, gleiche Gewichtung künftiger Generationen)"
 ---

@@ -10,6 +10,7 @@ preis: "2.998 € (160 x 95 cm, österreichischer Shop, Dezember 2026)"
 shop:
   name: grueneerde.com
   url: https://www.grueneerde.com/de-at/moebel/sofas-und-couches/
+punkte: 7
 kriterien:
   kreislauf:
     status: gut
@@ -31,7 +32,7 @@ kriterien:
     text: "20 Jahre Garantie auf Holzrahmen, Gestell und Füße, zehn Jahre auf Polster. Für den Bezug gelten zwei Jahre."
   klima:
     status: fehlt
-    text: "Grüne Erde nennt keine CO₂-Zahlen. Die Wärme für die Möbelfertigung kommt laut Hersteller aus Holzabfällen."
+    text: "Grüne Erde nennt keine CO₂-Zahlen. Die Wärme für die Möbelfertigung kommt laut Hersteller aus Holzabfällen. Zum Vergleich: Ein 90 cm breites Sofa-Modul von Northern verursacht laut geprüfter Umweltdeklaration bei der Herstellung rund 140 kg CO₂. Das sind rund 140 € externe Klimakosten, die niemand bezahlt. Ein ganzes Sofa verursacht eher mehr (Einschätzung). Grüne Erde nennt seine externen Kosten nicht, macht sie nicht wieder gut und bezahlt sie nicht."
   preis:
     status: fehlt
     text: "2.998 € für ein Einzelsofa von 1,60 m. Das ist mehr als das Vierfache eines normalen 3er-Sofas von IKEA (649 €)."
@@ -58,4 +59,10 @@ quellen:
   - titel: "IKEA: KIVIK 3er-Sofa"
     url: https://www.ikea.com/de/de/p/kivik-3er-sofa-gunnared-blau-s49484765/
     hinweis: "Vergleichspreis 649 €, abgerufen am 06.12.2026"
+  - titel: "Northern: Umweltdeklaration (EPD) Daybe dining sofa modular 90"
+    url: https://www.northern.no/cdn/shop/files/NEPD-14166-14510_Daybe-dining-sofa-modular---90.pdf
+    hinweis: "138,74 kg CO₂e Herstellung (A1–A3), unabhängig geprüft nach EN 15804"
+  - titel: "Umweltbewusster Alltag: Lexikon Externe Kosten"
+    url: https://www.umweltbewusster-alltag.de/lexikon/externe-kosten/
+    hinweis: "1.000 € pro Tonne CO₂ (Umweltbundesamt, gleiche Gewichtung künftiger Generationen)"
 ---

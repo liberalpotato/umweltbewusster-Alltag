@@ -10,6 +10,7 @@ preis: "Preis hängt von der Konfiguration ab, online nicht genannt. utopia.de n
 shop:
   name: gea-waldviertler.at
   url: https://gea-waldviertler.at/shop/alphonsa-sofano.html
+punkte: 6
 kriterien:
   kreislauf:
     status: gut
@@ -31,7 +32,7 @@ kriterien:
     text: "Massives Buchengestell ohne Metall, das lässt ein langes Leben erwarten (Einschätzung). Eine Garantie nennt GEA nicht. Ein Futon wird mit der Zeit fester."
   klima:
     status: fehlt
-    text: "GEA nennt keine CO₂-Zahlen und keine weiteren Umweltkosten."
+    text: "GEA nennt keine CO₂-Zahlen und keine weiteren Umweltkosten. Zum Vergleich: Ein 90 cm breites Sofa-Modul von Northern verursacht laut geprüfter Umweltdeklaration bei der Herstellung rund 140 kg CO₂. Das sind rund 140 € externe Klimakosten, die niemand bezahlt. Ein ganzes Sofa verursacht eher mehr (Einschätzung). GEA nennt seine externen Kosten nicht, macht sie nicht wieder gut und bezahlt sie nicht."
   preis:
     status: teilweise
     text: "Online steht kein Preis, er hängt von der Größe ab. utopia.de nennt ab etwa 500 €. Damit wäre es günstiger als ein normales 3er-Sofa von IKEA (649 €), aber es ist eher ein Futon als ein Polstersofa."
@@ -60,4 +61,10 @@ quellen:
   - titel: "IKEA: KIVIK 3er-Sofa"
     url: https://www.ikea.com/de/de/p/kivik-3er-sofa-gunnared-blau-s49484765/
     hinweis: "Vergleichspreis 649 €, abgerufen am 06.12.2026"
+  - titel: "Northern: Umweltdeklaration (EPD) Daybe dining sofa modular 90"
+    url: https://www.northern.no/cdn/shop/files/NEPD-14166-14510_Daybe-dining-sofa-modular---90.pdf
+    hinweis: "138,74 kg CO₂e Herstellung (A1–A3), unabhängig geprüft nach EN 15804"
+  - titel: "Umweltbewusster Alltag: Lexikon Externe Kosten"
+    url: https://www.umweltbewusster-alltag.de/lexikon/externe-kosten/
+    hinweis: "1.000 € pro Tonne CO₂ (Umweltbundesamt, gleiche Gewichtung künftiger Generationen)"
 ---

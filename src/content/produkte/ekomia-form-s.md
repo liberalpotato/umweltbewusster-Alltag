@@ -10,6 +10,7 @@ preis: "847 € (Dezember 2026)"
 shop:
   name: ekomia.de
   url: https://ekomia.de/en/products/esstisch-form-s-esche
+punkte: 7
 kriterien:
   kreislauf:
     status: teilweise
@@ -31,7 +32,7 @@ kriterien:
     text: "Drei Jahre Garantie, länger als gesetzlich. Massivholz hält bei guter Pflege Jahrzehnte (Einschätzung)."
   klima:
     status: fehlt
-    text: "ekomia nennt keine CO₂-Zahlen. Die Lieferung wird über CO₂-Ausgleich „kompensiert“."
+    text: "ekomia nennt keine CO₂-Zahlen. Die Lieferung wird über CO₂-Ausgleich „kompensiert“. Zum Vergleich: Ein Esstisch von Helland (180 x 90 cm, Spanplatte und Birke) verursacht laut geprüfter Umweltdeklaration bei der Herstellung 33 kg CO₂. Das sind rund 33 € externe Klimakosten, die niemand bezahlt. ekomia nennt seine externen Kosten nicht, macht sie nicht wieder gut und bezahlt sie nicht. Ein CO₂-Ausgleich ist kein Wiedergutmachen am selben Ort."
   preis:
     status: teilweise
     text: "847 €, also etwa 40 % mehr als ein normaler Esstisch von IKEA (599 €). Für Massivholz statt Spanplatte ist das nach meiner Einschätzung fair."
@@ -54,4 +55,10 @@ quellen:
   - titel: "IKEA: MÖRBYLÅNGA Tisch, Eichenfurnier"
     url: https://www.ikea.com/de/de/p/moerbylanga-tisch-eichenfurnier-braun-las-50386245/
     hinweis: "Vergleichspreis 599 €, abgerufen am 06.12.2026"
+  - titel: "One Click LCA: Helland Bo Esstisch 180 x 90 (EPD NEPD-14632-15239)"
+    url: https://materials.oneclicklca.com/en/material/wooden-dining-table/6985ee09cff81b68b0c4bdb6
+    hinweis: "33 kg CO₂e Herstellung (A1–A3), geprüft nach ISO 14025"
+  - titel: "Umweltbewusster Alltag: Lexikon Externe Kosten"
+    url: https://www.umweltbewusster-alltag.de/lexikon/externe-kosten/
+    hinweis: "1.000 € pro Tonne CO₂ (Umweltbundesamt, gleiche Gewichtung künftiger Generationen)"
 ---

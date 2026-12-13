@@ -10,6 +10,7 @@ preis: "Ab 2.586 € (Dezember 2026)"
 shop:
   name: herr-lars.com
   url: https://www.herr-lars.com/shop/tisch-sprokampe/
+punkte: 5
 kriterien:
   kreislauf:
     status: teilweise
@@ -31,7 +32,7 @@ kriterien:
     text: "Massive Eiche hält bei guter Pflege Jahrzehnte (Einschätzung). Eine Garantie nennt Herr Lars nicht."
   klima:
     status: fehlt
-    text: "Herr Lars nennt keine CO₂-Zahlen. Kurze Wege für das Holz sprechen für wenig Transport (Einschätzung)."
+    text: "Herr Lars nennt keine CO₂-Zahlen. Kurze Wege für das Holz sprechen für wenig Transport (Einschätzung). Zum Vergleich: Ein Esstisch von Helland (180 x 90 cm, Spanplatte und Birke) verursacht laut geprüfter Umweltdeklaration bei der Herstellung 33 kg CO₂. Das sind rund 33 € externe Klimakosten, die niemand bezahlt. Herr Lars nennt seine externen Kosten nicht, macht sie nicht wieder gut und bezahlt sie nicht."
   preis:
     status: fehlt
     text: "Ab 2.586 €, also mehr als viermal so viel wie ein normaler Esstisch von IKEA (599 €)."
@@ -54,4 +55,10 @@ quellen:
   - titel: "IKEA: MÖRBYLÅNGA Tisch, Eichenfurnier"
     url: https://www.ikea.com/de/de/p/moerbylanga-tisch-eichenfurnier-braun-las-50386245/
     hinweis: "Vergleichspreis 599 €, abgerufen am 06.12.2026"
+  - titel: "One Click LCA: Helland Bo Esstisch 180 x 90 (EPD NEPD-14632-15239)"
+    url: https://materials.oneclicklca.com/en/material/wooden-dining-table/6985ee09cff81b68b0c4bdb6
+    hinweis: "33 kg CO₂e Herstellung (A1–A3), geprüft nach ISO 14025"
+  - titel: "Umweltbewusster Alltag: Lexikon Externe Kosten"
+    url: https://www.umweltbewusster-alltag.de/lexikon/externe-kosten/
+    hinweis: "1.000 € pro Tonne CO₂ (Umweltbundesamt, gleiche Gewichtung künftiger Generationen)"
 ---

@@ -10,6 +10,7 @@ preis: "Etwa 150 € im Monat für eine 1- bis 2-Zimmer-Wohnung über rund zwei 
 shop:
   name: lyght-living.com
   url: https://lyght-living.com/en/
+punkte: 6
 kriterien:
   kreislauf:
     status: teilweise
@@ -31,7 +32,7 @@ kriterien:
     text: "Wer mietet, trägt kein Risiko: Die Möbel sind während der Miete versichert, Schäden repariert der Anbieter."
   klima:
     status: teilweise
-    text: "Jedes Möbel wird mehrmals genutzt, das spart Neuware. Zahlen nennt Lyght Living nicht. Lieferung und Abholung sind „CO₂-kompensiert“, also über Ausgleich."
+    text: "Jedes Möbel wird mehrmals genutzt, das spart Neuware. Zahlen nennt Lyght Living nicht. Lieferung und Abholung sind „CO₂-kompensiert“, also über Ausgleich. Zum Vergleich: Ein 90 cm breites Sofa-Modul von Northern verursacht laut geprüfter Umweltdeklaration bei der Herstellung rund 140 kg CO₂. Das sind rund 140 € externe Klimakosten, die niemand bezahlt. Ein ganzes Sofa verursacht eher mehr (Einschätzung). Weil kein neues Möbel hergestellt wird, entstehen diese Herstellungskosten nicht noch einmal (Einschätzung). Ein CO₂-Ausgleich ist kein Wiedergutmachen am selben Ort."
   preis:
     status: teilweise
     text: "Etwa 150 € im Monat für eine kleine Wohnung über zwei Jahre. Für ein einzelnes Sofa nennt die Seite keinen Preis. Das Angebot richtet sich vor allem an Firmen, Pendler und Expats."
@@ -51,4 +52,10 @@ quellen:
   - titel: "Lyght Living: Möbel mieten statt kaufen (ZDF-Bericht)"
     url: https://lyght-living.com/en/blog/moebel-mieten-statt-kaufen/
     hinweis: "Rund 150 € im Monat, europäische Lieferanten, Versicherung"
+  - titel: "Northern: Umweltdeklaration (EPD) Daybe dining sofa modular 90"
+    url: https://www.northern.no/cdn/shop/files/NEPD-14166-14510_Daybe-dining-sofa-modular---90.pdf
+    hinweis: "138,74 kg CO₂e Herstellung (A1–A3), unabhängig geprüft nach EN 15804"
+  - titel: "Umweltbewusster Alltag: Lexikon Externe Kosten"
+    url: https://www.umweltbewusster-alltag.de/lexikon/externe-kosten/
+    hinweis: "1.000 € pro Tonne CO₂ (Umweltbundesamt, gleiche Gewichtung künftiger Generationen)"
 ---

@@ -10,6 +10,7 @@ preis: "Je nach Möbel und Zustand (Dezember 2026)"
 shop:
   name: vitra.com
   url: https://vitra.com/en-us/campus/news/details/circle-store
+punkte: 6
 kriterien:
   kreislauf:
     status: teilweise
@@ -31,7 +32,7 @@ kriterien:
     text: "Jedes Möbel wird geprüft und bei Bedarf repariert, damit Vitra eine neue Garantie geben kann."
   klima:
     status: teilweise
-    text: "Für ein gebrauchtes Möbel muss kein neues hergestellt werden. Vitra nennt dazu keine Zahlen."
+    text: "Für ein gebrauchtes Möbel muss kein neues hergestellt werden. Vitra nennt dazu keine Zahlen. Zum Vergleich: Ein Esstisch von Helland (180 x 90 cm, Spanplatte und Birke) verursacht laut geprüfter Umweltdeklaration bei der Herstellung 33 kg CO₂. Das sind rund 33 € externe Klimakosten, die niemand bezahlt. Weil kein neues Möbel hergestellt wird, entstehen diese Herstellungskosten nicht noch einmal (Einschätzung)."
   preis:
     status: teilweise
     text: "Der Preis hängt vom Zustand ab. Vitra-Tische sind auch gebraucht meist teurer als ein normaler Esstisch von IKEA (599 €) (Einschätzung)."
@@ -57,4 +58,10 @@ quellen:
   - titel: "IKEA: MÖRBYLÅNGA Tisch, Eichenfurnier"
     url: https://www.ikea.com/de/de/p/moerbylanga-tisch-eichenfurnier-braun-las-50386245/
     hinweis: "Vergleichspreis 599 €, abgerufen am 06.12.2026"
+  - titel: "One Click LCA: Helland Bo Esstisch 180 x 90 (EPD NEPD-14632-15239)"
+    url: https://materials.oneclicklca.com/en/material/wooden-dining-table/6985ee09cff81b68b0c4bdb6
+    hinweis: "33 kg CO₂e Herstellung (A1–A3), geprüft nach ISO 14025"
+  - titel: "Umweltbewusster Alltag: Lexikon Externe Kosten"
+    url: https://www.umweltbewusster-alltag.de/lexikon/externe-kosten/
+    hinweis: "1.000 € pro Tonne CO₂ (Umweltbundesamt, gleiche Gewichtung künftiger Generationen)"
 ---

@@ -10,6 +10,7 @@ preis: "Auf der Herstellerseite nicht genannt, nur über Fachhändler, zum Beisp
 shop:
   name: bruehl.com
   url: https://bruehl.com/en/product_category/sofas/
+punkte: 6
 kriterien:
   kreislauf:
     status: teilweise
@@ -31,7 +32,7 @@ kriterien:
     text: "Der Reparaturservice spricht für ein langes Leben. Eine Garantiedauer nennt brühl auf den gelesenen Seiten nicht."
   klima:
     status: teilweise
-    text: "brühl bilanziert Scope 1 bis 3 nach dem Greenhouse Gas Protocol und meldet 34 % weniger Emissionen von 2022 bis 2024. Absolute Zahlen in Tonnen CO₂ nennt der Bericht nicht. „Klimaneutral“ ist brühl nur zum Teil durch CO₂-Ausgleich."
+    text: "brühl bilanziert Scope 1 bis 3 nach dem Greenhouse Gas Protocol und meldet 34 % weniger Emissionen von 2022 bis 2024. Absolute Zahlen in Tonnen CO₂ nennt der Bericht nicht. „Klimaneutral“ ist brühl nur zum Teil durch CO₂-Ausgleich. Zum Vergleich: Ein 90 cm breites Sofa-Modul von Northern verursacht laut geprüfter Umweltdeklaration bei der Herstellung rund 140 kg CO₂. Das sind rund 140 € externe Klimakosten, die niemand bezahlt. Ein ganzes Sofa verursacht eher mehr (Einschätzung). brühl nennt seine externen Kosten nicht, macht sie nicht wieder gut und bezahlt sie nicht. Ein CO₂-Ausgleich ist kein Wiedergutmachen am selben Ort."
   preis:
     status: fehlt
     text: "Der Preis steht nicht auf der Herstellerseite, man muss beim Händler fragen. Ein normales Sofa von IKEA kostet ab etwa 650 €."
@@ -58,4 +59,10 @@ quellen:
   - titel: "Biomöbel Genske, Köln"
     url: https://www.biomoebel-genske.de/
     hinweis: "Händler für brühl-Polstermöbel"
+  - titel: "Northern: Umweltdeklaration (EPD) Daybe dining sofa modular 90"
+    url: https://www.northern.no/cdn/shop/files/NEPD-14166-14510_Daybe-dining-sofa-modular---90.pdf
+    hinweis: "138,74 kg CO₂e Herstellung (A1–A3), unabhängig geprüft nach EN 15804"
+  - titel: "Umweltbewusster Alltag: Lexikon Externe Kosten"
+    url: https://www.umweltbewusster-alltag.de/lexikon/externe-kosten/
+    hinweis: "1.000 € pro Tonne CO₂ (Umweltbundesamt, gleiche Gewichtung künftiger Generationen)"
 ---

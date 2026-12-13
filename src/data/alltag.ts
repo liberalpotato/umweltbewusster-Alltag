@@ -361,7 +361,7 @@ export const kriterienMoebel = [
   { key: 'schadstoffe', name: 'Schadstoffe', frage: 'Kommt das Möbel ohne Formaldehyd aus Spanplatten, ohne Flammschutzmittel und ohne Lacke aus, die ausgasen?' },
   { key: 'material', name: 'Material & Herkunft', frage: 'Woraus besteht das Möbel, woher kommt das Holz, und wie viel ist Kunststoff oder Schaumstoff?' },
   { key: 'haltbarkeit', name: 'Haltbarkeit & Garantie', frage: 'Wie lange hält das Möbel, und wie lange gibt der Hersteller Garantie?' },
-  { key: 'klima', name: 'Klima & Umweltkosten', frage: 'Wie viel CO₂ verursacht das Unternehmen, auch bei der Herstellung? Welche weiteren Umweltkosten entstehen?' },
+  { key: 'klima', name: 'Klima & externe Kosten', frage: 'Welche Schäden an Klima, Wasser, Boden und Gesundheit verursacht das Möbel, ohne dass sie im Preis stecken? Nennt der Hersteller sie, macht er sie wieder gut oder bezahlt er sie? CO₂ rechne ich mit 1.000 € pro Tonne in Euro um.' },
   { key: 'preis', name: 'Preis', frage: 'Wie teuer ist es im Vergleich zu einem normalen Möbel von IKEA?' },
 ] as const;
 

@@ -10,6 +10,7 @@ preis: "Ab etwa 160 €, zum Beispiel THEA ab 355,59 € (Dezember 2026)"
 shop:
   name: baumkantentische.de
   url: https://www.baumkantentische.de/
+punkte: 5
 kriterien:
   kreislauf:
     status: fehlt
@@ -25,13 +26,13 @@ kriterien:
     text: "Je nach Modell geölt oder lackiert. Welche Öle, Lacke und Leime, steht nicht auf der Seite."
   material:
     status: fehlt
-    text: "Woher Eiche, Akazie und Mango kommen und ob das Holz zertifiziert ist, sagt die Firma nicht. Akazie und Mango wachsen meist in den Tropen (Einschätzung)."
+    text: "Woher Eiche, Akazie und Mango kommen und ob das Holz zertifiziert ist, sagt die Firma nicht. Akazie und Mango wachsen meist in den Tropen (Einschätzung). Unser Tisch kam in einem Karton."
   haltbarkeit:
     status: teilweise
-    text: "Bei Trusted Shops hat der Shop 4,49 von 5 Sternen. Einzelne Kunden berichten von Rissen und Abplatzern. Eine Garantie nennt die Seite nicht."
+    text: "Wir haben zu Hause selbst einen Tisch von baumkantentische.de, ich glaube aus Akazie. Er hält sich bisher gut. Bei Trusted Shops hat der Shop 4,49 von 5 Sternen, einzelne Kunden berichten aber von Rissen und Abplatzern. Eine Garantie nennt die Seite nicht."
   klima:
     status: fehlt
-    text: "Keine CO₂-Zahlen. Der Versand heißt „klimaneutral“, das läuft über CO₂-Ausgleich bei DHL GoGreen und GLS Klima Protect. Auf Werbung aus Papier und Ausstellungsräume verzichtet die Firma."
+    text: "Keine CO₂-Zahlen. Der Versand heißt „klimaneutral“, das läuft über CO₂-Ausgleich bei DHL GoGreen und GLS Klima Protect. Auf Werbung aus Papier und Ausstellungsräume verzichtet die Firma. Zum Vergleich: Ein Esstisch von Helland (180 x 90 cm, Spanplatte und Birke) verursacht laut geprüfter Umweltdeklaration bei der Herstellung 33 kg CO₂. Das sind rund 33 € externe Klimakosten, die niemand bezahlt. baumkantentische.de nennt seine externen Kosten nicht, macht sie nicht wieder gut und bezahlt sie nicht. Ein CO₂-Ausgleich ist kein Wiedergutmachen am selben Ort."
   preis:
     status: gut
     text: "Ab etwa 160 €, oft günstiger als ein normaler Esstisch von IKEA (599 €), und dabei Massivholz statt Spanplatte."
@@ -39,6 +40,7 @@ pluspunkte:
   - "Massivholz zu günstigem Preis"
   - "Retouren werden in eigener Tischlerei aufbereitet"
   - "Keine Papierwerbung, keine Ausstellungsräume"
+  - "Unser eigener Tisch hält sich gut"
 minuspunkte:
   - "Herkunft des Holzes und Zertifikate unbekannt"
   - "„Klimaneutraler“ Versand nur über Ausgleich"
@@ -63,4 +65,10 @@ quellen:
   - titel: "IKEA: MÖRBYLÅNGA Tisch, Eichenfurnier"
     url: https://www.ikea.com/de/de/p/moerbylanga-tisch-eichenfurnier-braun-las-50386245/
     hinweis: "Vergleichspreis 599 €, abgerufen am 06.12.2026"
+  - titel: "One Click LCA: Helland Bo Esstisch 180 x 90 (EPD NEPD-14632-15239)"
+    url: https://materials.oneclicklca.com/en/material/wooden-dining-table/6985ee09cff81b68b0c4bdb6
+    hinweis: "33 kg CO₂e Herstellung (A1–A3), geprüft nach ISO 14025"
+  - titel: "Umweltbewusster Alltag: Lexikon Externe Kosten"
+    url: https://www.umweltbewusster-alltag.de/lexikon/externe-kosten/
+    hinweis: "1.000 € pro Tonne CO₂ (Umweltbundesamt, gleiche Gewichtung künftiger Generationen)"
 ---

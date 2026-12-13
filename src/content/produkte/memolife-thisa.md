@@ -10,6 +10,7 @@ preis: "599 € statt 859 € für 200 x 100 cm (Dezember 2026)"
 shop:
   name: memolife.de
   url: https://memolife.de/esstisch-thisa-200-x-100-cm-kernbuche-geoelt-l9499
+punkte: 6
 kriterien:
   kreislauf:
     status: teilweise
@@ -31,7 +32,7 @@ kriterien:
     text: "Massivholz hält bei guter Pflege Jahrzehnte (Einschätzung). Eine Garantie nennt die Seite nicht."
   klima:
     status: fehlt
-    text: "memolife nennt keine CO₂-Zahlen."
+    text: "memolife nennt keine CO₂-Zahlen. Zum Vergleich: Ein Esstisch von Helland (180 x 90 cm, Spanplatte und Birke) verursacht laut geprüfter Umweltdeklaration bei der Herstellung 33 kg CO₂. Das sind rund 33 € externe Klimakosten, die niemand bezahlt. memolife nennt seine externen Kosten nicht, macht sie nicht wieder gut und bezahlt sie nicht."
   preis:
     status: gut
     text: "599 € für 2 m Massivholz, so viel wie der viel kleinere normale Esstisch von IKEA (599 € für 140 cm)."
@@ -50,4 +51,10 @@ quellen:
   - titel: "IKEA: MÖRBYLÅNGA Tisch, Eichenfurnier"
     url: https://www.ikea.com/de/de/p/moerbylanga-tisch-eichenfurnier-braun-las-50386245/
     hinweis: "Vergleichspreis 599 €, abgerufen am 06.12.2026"
+  - titel: "One Click LCA: Helland Bo Esstisch 180 x 90 (EPD NEPD-14632-15239)"
+    url: https://materials.oneclicklca.com/en/material/wooden-dining-table/6985ee09cff81b68b0c4bdb6
+    hinweis: "33 kg CO₂e Herstellung (A1–A3), geprüft nach ISO 14025"
+  - titel: "Umweltbewusster Alltag: Lexikon Externe Kosten"
+    url: https://www.umweltbewusster-alltag.de/lexikon/externe-kosten/
+    hinweis: "1.000 € pro Tonne CO₂ (Umweltbundesamt, gleiche Gewichtung künftiger Generationen)"
 ---

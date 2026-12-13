@@ -10,6 +10,7 @@ preis: "Auf der Herstellerseite nicht genannt, nur über Fachhändler (Dezember 
 shop:
   name: rolf-benz.com
   url: https://contract.rolf-benz.com/en/furniture/sofas/freistil-echt
+punkte: 5
 kriterien:
   kreislauf:
     status: teilweise
@@ -31,7 +32,7 @@ kriterien:
     text: "Ersatzteile für mindestens zehn Jahre sprechen für ein langes Leben. Eine Garantiedauer nennt die Seite nicht."
   klima:
     status: fehlt
-    text: "freistil nennt keine CO₂-Zahlen für das Sofa oder das Unternehmen und keine weiteren Umweltkosten."
+    text: "freistil nennt keine CO₂-Zahlen für das Sofa oder das Unternehmen und keine weiteren Umweltkosten. Zum Vergleich: Ein 90 cm breites Sofa-Modul von Northern verursacht laut geprüfter Umweltdeklaration bei der Herstellung rund 140 kg CO₂. Das sind rund 140 € externe Klimakosten, die niemand bezahlt. Ein ganzes Sofa verursacht eher mehr (Einschätzung). freistil nennt seine externen Kosten nicht, macht sie nicht wieder gut und bezahlt sie nicht."
   preis:
     status: fehlt
     text: "Der Preis steht nicht auf der Herstellerseite, man muss beim Händler fragen. Ein normales Sofa von IKEA kostet ab etwa 650 €."
@@ -55,4 +56,10 @@ quellen:
   - titel: "IKEA: KIVIK 3er-Sofa"
     url: https://www.ikea.com/de/de/p/kivik-3er-sofa-gunnared-blau-s49484765/
     hinweis: "Vergleichspreis 649 €, abgerufen am 06.12.2026"
+  - titel: "Northern: Umweltdeklaration (EPD) Daybe dining sofa modular 90"
+    url: https://www.northern.no/cdn/shop/files/NEPD-14166-14510_Daybe-dining-sofa-modular---90.pdf
+    hinweis: "138,74 kg CO₂e Herstellung (A1–A3), unabhängig geprüft nach EN 15804"
+  - titel: "Umweltbewusster Alltag: Lexikon Externe Kosten"
+    url: https://www.umweltbewusster-alltag.de/lexikon/externe-kosten/
+    hinweis: "1.000 € pro Tonne CO₂ (Umweltbundesamt, gleiche Gewichtung künftiger Generationen)"
 ---

@@ -7,6 +7,7 @@ beschreibung: "Gebrauchter Massivholztisch im Check: kein neues Holz, günstig u
 kurz: "Ein gebrauchter Tisch aus Massivholz, zum Beispiel von Kleinanzeigen, vom Flohmarkt oder aus dem Sozialkaufhaus. Abgeschliffen und neu geölt sieht er oft aus wie neu. Für ihn wird kein Baum gefällt."
 material: "Je nach Tisch, am besten Massivholz statt Spanplatte"
 preis: "Je nach Tisch, oft deutlich unter 599 € (Einschätzung, Dezember 2026)"
+punkte: 8
 kriterien:
   kreislauf:
     status: teilweise
@@ -28,7 +29,7 @@ kriterien:
     text: "Ein Tisch, der schon Jahrzehnte gehalten hat, hält meist noch lange (Einschätzung). Garantie gibt es von privat nicht."
   klima:
     status: gut
-    text: "Für einen gebrauchten Tisch muss kein neuer hergestellt werden. In Deutschland werden laut Umweltbundesamt jedes Jahr rund 3,6 Millionen Tonnen Möbel neu gekauft, viele landen nach kurzer Zeit im Sperrmüll."
+    text: "Für einen gebrauchten Tisch muss kein neuer hergestellt werden. In Deutschland werden laut Umweltbundesamt jedes Jahr rund 3,6 Millionen Tonnen Möbel neu gekauft, viele landen nach kurzer Zeit im Sperrmüll. Zum Vergleich: Ein Esstisch von Helland (180 x 90 cm, Spanplatte und Birke) verursacht laut geprüfter Umweltdeklaration bei der Herstellung 33 kg CO₂. Das sind rund 33 € externe Klimakosten, die niemand bezahlt. Weil kein neues Möbel hergestellt wird, entstehen diese Herstellungskosten nicht noch einmal (Einschätzung)."
   preis:
     status: gut
     text: "Gebrauchte Massivholztische gibt es oft günstiger als den normalen Esstisch von IKEA (Einschätzung)."
@@ -48,4 +49,10 @@ quellen:
   - titel: "IKEA: MÖRBYLÅNGA Tisch, Eichenfurnier"
     url: https://www.ikea.com/de/de/p/moerbylanga-tisch-eichenfurnier-braun-las-50386245/
     hinweis: "Vergleichspreis 599 €, abgerufen am 06.12.2026"
+  - titel: "One Click LCA: Helland Bo Esstisch 180 x 90 (EPD NEPD-14632-15239)"
+    url: https://materials.oneclicklca.com/en/material/wooden-dining-table/6985ee09cff81b68b0c4bdb6
+    hinweis: "33 kg CO₂e Herstellung (A1–A3), geprüft nach ISO 14025"
+  - titel: "Umweltbewusster Alltag: Lexikon Externe Kosten"
+    url: https://www.umweltbewusster-alltag.de/lexikon/externe-kosten/
+    hinweis: "1.000 € pro Tonne CO₂ (Umweltbundesamt, gleiche Gewichtung künftiger Generationen)"
 ---
