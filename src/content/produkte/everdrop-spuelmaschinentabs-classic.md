@@ -3,7 +3,7 @@ name: "Spülmaschinen-Tabs Classic"
 marke: "everdrop"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
-beschreibung: "everdrop Classic im Check: Testsieger bei Stiftung Warentest, ohne Folie. Aber mit Parfum und Farbstoff, obwohl dm „ohne Parfüm“ schreibt."
+beschreibung: "Spülmaschinentabs everdrop Classic im Check: Testsieger bei Stiftung Warentest, ohne Folie. Aber mit Parfum, obwohl dm „ohne Parfüm“ schreibt."
 kurz: "everdrop ist ein Start-up aus München. Der Classic-Tab war 2024 Testsieger der Stiftung Warentest bei den Mono-Tabs, vor allen großen Marken. Salz und Klarspüler brauchst du extra."
 material: "Soda, Natriumcitrat, MGDA, Natriumpercarbonat, Cellulose, TAED, Tenside, Enzyme (Subtilisin, Amylase), Parfum, Farbstoff"
 preis: "5,95 € für 30 Tabs, 0,20 € pro Tab (dm, Dezember 2026)"

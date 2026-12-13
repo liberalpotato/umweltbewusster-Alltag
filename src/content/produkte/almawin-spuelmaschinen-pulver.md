@@ -3,7 +3,7 @@ name: "Spülmaschinen-Pulver"
 marke: "AlmaWin"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinenpulver
-beschreibung: "AlmaWin Pulver im Check: ohne Folie, mit Zuckertensiden und 94 % natürlichen Inhaltsstoffen. Aber mit Eukalyptusöl und Enzymen."
+beschreibung: "Spülmaschinenpulver AlmaWin im Check: ohne Folie, mit Zuckertensiden und 94 % natürlichen Inhaltsstoffen. Aber mit Eukalyptusöl und Enzymen."
 kurz: "Das Pulver von AlmaWin reicht für 50 Spülgänge pro 1,25 kg. Es duftet nach Eukalyptus."
 material: "Sauerstoffbleiche, Zuckertenside, Enzyme, Eukalyptusöl, Natriumcitrat, Soda, Natriumhydrogencarbonat, Silikate, Polyasparaginsäure"
 preis: "1,25 kg für 50 Spülgänge. Der Preis hängt bei REWE vom Markt ab."

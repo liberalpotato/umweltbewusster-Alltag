@@ -3,7 +3,7 @@ name: "Geschirrspülmittel Pulver Classic"
 marke: "claro"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinenpulver
-beschreibung: "claro Pulver im Check: ohne Folie und mit EU Ecolabel. Aber mit Phosphonaten, Duftstoffen und Enzymen."
+beschreibung: "Spülmaschinenpulver claro im Check: ohne Folie und mit EU Ecolabel. Aber mit Phosphonaten, Duftstoffen und Enzymen."
 kurz: "Das Pulver Classic von claro dosierst du mit 18 bis 25 g pro Spülgang."
 material: "Sauerstoffbleiche, nichtionische Tenside, Phosphonate, Enzyme (Protease, Amylase), Duftstoffe"
 preis: "5,45 € für 900 g, bei 18 bis 25 g rechnerisch 0,11 bis 0,15 € pro Spülgang (dm, Dezember 2026)"

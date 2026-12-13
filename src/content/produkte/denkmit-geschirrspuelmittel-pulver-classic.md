@@ -3,7 +3,7 @@ name: "Geschirrspülmittel Pulver Classic"
 marke: "Denkmit"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinenpulver
-beschreibung: "Denkmit Pulver im Check: ohne Folie und sehr günstig. Aber mit Phosphonaten, Polycarboxylaten, Duftstoffen und Enzymen und ohne Öko-Siegel."
+beschreibung: "Spülmaschinenpulver Denkmit im Check: ohne Folie und sehr günstig. Aber mit Phosphonaten, Polycarboxylaten, Duftstoffen und Enzymen und ohne Öko-Siegel."
 kurz: "Das günstigste Spülmittel im Check, als Vergleich. Kein Öko-Produkt, aber ohne Folie."
 material: "Sauerstoffbleiche, nichtionische Tenside, Phosphonate, Polycarboxylate, Enzyme (Amylase, Protease), Duftstoffe"
 preis: "2,95 € für 1,5 kg (dm, Dezember 2026). Spülgänge nennt dm nicht."

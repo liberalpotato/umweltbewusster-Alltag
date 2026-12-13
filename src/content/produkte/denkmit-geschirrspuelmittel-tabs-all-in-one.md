@@ -3,7 +3,7 @@ name: "Geschirrspülmittel-Tabs All in One (früher Nature)"
 marke: "Denkmit"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
-beschreibung: "Denkmit All in One im Check: EU Ecolabel, ohne Parfüm und nur 10 Cent pro Tab. Aber mit PVA-Folie und Polycarboxylaten."
+beschreibung: "Spülmaschinentabs Denkmit All in One im Check: EU Ecolabel, ohne Parfüm und nur 10 Cent pro Tab. Aber mit PVA-Folie und Polycarboxylaten."
 kurz: "Die dm-Eigenmarke Denkmit verkauft diesen Tab unter derselben Artikelnummer wie früher den „Denkmit Nature“. Er trägt das EU Ecolabel und kommt ohne Parfüm, Farb- und Konservierungsstoffe aus. Es gibt ihn nur bei dm."
 material: "Polycarboxylate, Sauerstoffbleiche, nichtionische Tenside, Enzyme (Protease, Amylase)"
 preis: "2,95 € für 30 Tabs, 0,10 € pro Tab (dm, Dezember 2026)"

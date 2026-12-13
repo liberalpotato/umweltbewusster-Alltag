@@ -3,7 +3,7 @@ name: "Maschinenspülmittel Pulver"
 marke: "Sodasan"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinenpulver
-beschreibung: "Sodasan Pulver im Check: ohne Enzyme und ohne Folie, aber mit Duftstoff Citral, obwohl es als duftneutral beworben wird."
+beschreibung: "Spülmaschinenpulver Sodasan im Check: ohne Enzyme und ohne Folie, aber mit Duftstoff Citral, obwohl es als duftneutral beworben wird."
 kurz: "Das Pulver von Sodasan reicht laut Hersteller für 66 Spülgänge pro Kilo. Es wird als duftneutral beworben, enthält laut Liste aber Parfum und Citral."
 material: "Trinatriumcitrat, Soda, Silikat, Natriumpercarbonat, Zuckertenside aus Weizenkleie und Stroh, Wasser, Parfum, Citral"
 preis: "1 kg reicht für 66 Spülgänge. Einen aktuellen Preis fand ich nicht, das Pulver war im Dezember 2026 nicht lieferbar."

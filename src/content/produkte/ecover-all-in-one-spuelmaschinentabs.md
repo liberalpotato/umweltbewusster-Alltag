@@ -3,7 +3,7 @@ name: "All-in-One Spülmaschinentabs Zitrone & Mandarine"
 marke: "Ecover"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
-beschreibung: "Ecover All-in-One im Check: Tabs ohne Plastikfolie, aber mit Duftstoffen und Enzymen. Unabhängig getestet ist der Tab noch nicht."
+beschreibung: "Spülmaschinentabs Ecover All-in-One im Check: Tabs ohne Plastikfolie, aber mit Duftstoffen und Enzymen. Unabhängig getestet ist der Tab noch nicht."
 kurz: "Der All-in-One-Tab von Ecover soll Reiniger, Klarspüler und Salz ersetzen. Er kommt ohne Folie in einer kleinen Schachtel. Ich teste ihn gerade selbst. Die Ergebnisse trage ich hier nach."
 material: "Sauerstoffbleiche, nichtionische Tenside, Enzyme (Subtilisin), Duftstoff Limonen. Mehr nennt der Händler nicht."
 preis: "6,59 € für 24 Tabs, etwa 0,27 € pro Tab (violey, Dezember 2026)"

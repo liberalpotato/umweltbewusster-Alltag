@@ -3,7 +3,7 @@ name: "Eco Geschirr-Reiniger Tabs"
 marke: "domol"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
-beschreibung: "domol Eco im Check: EU Ecolabel, ohne Parfum, Packung aus 85 % Altpapier, 11 Cent pro Tab. Mit Enzymen, nur bei Rossmann."
+beschreibung: "Spülmaschinentabs domol Eco im Check: EU Ecolabel, ohne Parfum, Packung aus 85 % Altpapier, 11 Cent pro Tab. Mit Enzymen, nur bei Rossmann."
 kurz: "domol ist die Eigenmarke von Rossmann. Die Eco-Tabs tragen das EU Ecolabel und kommen ohne Parfum, Farb- und Konservierungsstoffe aus. Es gibt sie nur bei Rossmann."
 material: "Die vollständige Liste zeigt Rossmann online nicht. Enthält das Enzym Subtilisin."
 preis: "3,35 € für 30 Tabs, etwa 0,11 € pro Tab (Rossmann, Dezember 2026)"

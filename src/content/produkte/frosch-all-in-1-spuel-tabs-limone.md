@@ -3,7 +3,7 @@ name: "All-in-1 Spül-Tabs Limone"
 marke: "Frosch"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
-beschreibung: "Frosch All-in-1 im Check: „mangelhaft“ bei Stiftung Warentest 2026, weil das Sieb verstopfte. Mit Folie, Duftstoffen und Enzymen."
+beschreibung: "Spülmaschinentabs Frosch All-in-1 im Check: „mangelhaft“ bei Stiftung Warentest 2026, weil das Sieb verstopfte. Mit Folie, Duftstoffen und Enzymen."
 kurz: "Im Test der Stiftung Warentest 08/2026 war der All-in-1-Tab von Frosch Schlusslicht. Rückstände setzten das Sieb zu, die Maschine fiel aus. Frosch sagt, die Rezeptur wurde im Dezember 2025 geändert. Ich teste den Tab gerade selbst."
 material: "Sauerstoffbleiche, Polycarboxylate, nichtionische Tenside, Enzyme, Duftstoffe, Zitronenschalenöl"
 preis: "5,95 € für 30 Tabs, 0,20 € pro Tab (dm, Dezember 2026)"

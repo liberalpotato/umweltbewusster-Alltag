@@ -3,7 +3,7 @@ name: "Classic Spülmaschinentabs"
 marke: "Ecover"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
-beschreibung: "Ecover Classic im Check: pflanzliche Rezeptur, aber nur „befriedigend“ bei Stiftung Warentest, mit Duftstoffen und Tabs in Plastikfolie."
+beschreibung: "Spülmaschinentabs Ecover Classic im Check: pflanzliche Rezeptur, aber nur „befriedigend“ bei Stiftung Warentest, mit Duftstoffen und Tabs in Plastikfolie."
 kurz: "Ecover ist eine der bekanntesten Öko-Marken für Spülmittel und gehört seit 2017 zum US-Konzern SC Johnson. Die Classic-Tabs sind Mono-Tabs, Salz und Klarspüler brauchst du extra. Im Test der Stiftung Warentest spülten sie nur befriedigend."
 material: "Sauerstoffbleiche, Soda, Citrat, Disilikat, nichtionische Tenside, Enzyme, Duftstoff Limonen, Rapsöl, Sorbit, Glycerin"
 preis: "15,99 € für 1,4 kg, bei 20 g pro Tab rechnerisch etwa 0,23 € pro Tab (Knuspr, Dezember 2026)"
