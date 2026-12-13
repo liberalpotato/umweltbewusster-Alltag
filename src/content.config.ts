@@ -50,6 +50,8 @@ const produkte = defineCollection({
     marke: z.string(),
     bereich: z.string(),
     unterkategorie: z.string(),
+    /** Weitere Unterkategorien im selben Bereich, in denen das Produkt auch erscheint (z. B. Lyovita bei Nacken- und Kopfkissen). */
+    auchIn: z.array(z.string()).default([]),
     beschreibung: z.string().max(160),
     kurz: z.string(),
     material: z.string(),

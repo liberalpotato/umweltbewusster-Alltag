@@ -3,6 +3,7 @@ name: "LYOCELL RICHIE TOP"
 marke: "murmunto"
 bereich: schlafen
 unterkategorie: nackenstuetzkissen
+auchIn: [kopfkissen]
 beschreibung: "murmunto RICHIE TOP im Check: 100 % Lyocell und Bio-Baumwolle, Made in Germany, 72,90 €. Flach und weich, also kein Nackenstützkissen."
 kurz: "Ein flaches, sehr weiches Kissen mit Lyocell-Füllung, gedacht für Bauchschläfer. Gute Materialien, aber keine Nackenstütze."
 material: "Füllung 100 % Lyocell, Bezug 100 % Bio-Baumwolle"

@@ -22,7 +22,7 @@ export const GET: APIRoute = async () => {
   ];
   for (const b of alltagsBereiche.filter((b) => b.aktiv)) {
     for (const u of b.unterkategorien) {
-      const liste = produkte.filter((p) => p.data.bereich === b.slug && p.data.unterkategorie === u.slug);
+      const liste = produkte.filter((p) => p.data.bereich === b.slug && (p.data.unterkategorie === u.slug || p.data.auchIn.includes(u.slug)));
       if (!liste.length) continue;
       z.push(`## ${b.name}: ${u.name}`, '', `- [Nachhaltige ${u.name} im Vergleich](${url(`/alltag/${b.slug}/${u.slug}/`)})`);
       for (const p of liste) {
