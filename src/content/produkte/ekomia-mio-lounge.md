@@ -46,6 +46,7 @@ minuspunkte:
   - "Nur zwei Jahre Gewährleistung"
   - "Keine CO₂-Zahlen"
   - "Teuer"
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "ekomia: Sofa Mio Lounge 2-Sitzer"

@@ -44,6 +44,7 @@ minuspunkte:
   - "Keine Angaben zu Reparatur, Rücknahme und Garantie"
   - "Keine CO₂-Zahlen"
   - "Teuer"
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "Herr Lars Möbelmanufaktur: Startseite"

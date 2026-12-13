@@ -44,6 +44,7 @@ minuspunkte:
   - "Kauf nur vor Ort: Weil am Rhein, Brüssel, Amsterdam"
   - "Angebot wechselt, Tische nicht immer da"
   - "Keine Angaben zu Ankauf von Privatleuten"
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "Vitra: Circle Store auf dem Vitra Campus"

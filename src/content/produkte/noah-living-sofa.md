@@ -45,6 +45,7 @@ minuspunkte:
   - "Keine Rücknahme gebrauchter Sofas"
   - "Keine CO₂-Zahlen, „CO₂-neutraler“ Versand nicht erklärt"
   - "Teuer"
+entwurf: false
 stand: 2026-12-06
 quellen:
   - titel: "noah living: Noah Sofa 2-Sitzer"
