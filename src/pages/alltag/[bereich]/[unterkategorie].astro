@@ -58,7 +58,7 @@ const daten = [
       <p class="kurz-titel">Kurz gesagt: Welche {unterkategorie.name} sind am nachhaltigsten?</p>
       <p>
         Am besten schneid{beste.length > 1 ? 'en' : 'et'} {nennen(beste)} ab, mit {besteZahl} von 10 Punkten.
-        {schwaechste !== undefined && schwaechste < besteZahl && <> Am schwächsten sind {nennen(bewertet.filter((p) => p.data.punkte === schwaechste))} mit {schwaechste} Punkten.</>}
+        {schwaechste !== undefined && schwaechste < besteZahl && <> Am schwächsten sind {nennen(bewertet.filter((p) => p.data.punkte === schwaechste))} mit {schwaechste} {schwaechste === 1 ? 'Punkt' : 'Punkten'}.</>}
         {' '}Ich prüfe {produkte.length} {produkte.length === 1 ? 'Produkt' : 'Produkte'} nach {kriterien.length} Kriterien: {kriterien.map((k) => k.name).join(', ')}.
         {besteZahl < 10 && <> Keines erfüllt meine Wunschvorstellung bisher ganz.</>}
       </p>
