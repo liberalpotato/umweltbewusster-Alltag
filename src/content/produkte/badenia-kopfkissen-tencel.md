@@ -43,7 +43,7 @@ minuspunkte:
   - "Kein Siegel genannt"
   - "Herkunft nicht genannt"
   - "Keine Rücknahme"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Lidl: Badenia Trendline Kopfkissen TENCEL"

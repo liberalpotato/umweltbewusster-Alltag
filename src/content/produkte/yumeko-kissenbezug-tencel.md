@@ -45,7 +45,7 @@ minuspunkte:
   - "Nur 40 °C"
   - "Keine Rücknahme für Bettwäsche"
   - "Keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "Yumeko: Kissenbezug TENCEL Pure White"

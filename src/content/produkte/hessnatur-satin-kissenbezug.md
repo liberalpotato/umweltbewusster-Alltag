@@ -43,7 +43,7 @@ minuspunkte:
   - "Herkunft und Pflege nicht angegeben"
   - "Keine Rücknahme"
   - "Keine CO₂-Zahlen"
-entwurf: true
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "hessnatur: Satin Kissenbezug aus reiner Bio-Baumwolle"
