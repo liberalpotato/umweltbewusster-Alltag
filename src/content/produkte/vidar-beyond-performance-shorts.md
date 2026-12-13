@@ -2,7 +2,7 @@
 name: BEYOND Plant-Based Performance Shorts
 marke: VIDAR
 bereich: kleidung
-unterkategorie: sporthosen
+unterkategorie: sportkleidung
 beschreibung: "VIDAR Laufshorts im Check: fast nur Holzfaser statt Polyester, genäht in Griechenland. Wenig Elasthan, aber kein Abbautest und keine Rücknahme."
 kurz: "Sportshorts ohne Polyester, das ist selten. VIDAR aus Frankfurt nimmt dafür TENCEL Lyocell, eine Faser aus Buchenholz aus Österreich. Nur die Innenhose enthält etwas Elasthan. Ich halte VIDAR für eine der besten Marken für Sporthosen im biologischen Kreislauf."
 material: "Außen 100 % TENCEL Lyocell (gewebt), Innenhose 95 % TENCEL Lyocell und 5 % ROICA Elasthan"
