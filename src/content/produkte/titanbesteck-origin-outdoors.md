@@ -10,6 +10,7 @@ preis: "33,55 € für ein 4-teiliges Set mit Halterung (UVP 39,89 €), etwa 8,
 shop:
   name: "outdoortrends (Händler)"
   url: "https://www.outdoortrends.de/origin-outdoors-bundeswehrbesteck-titan-16683/"
+punkte: 3
 kriterien:
   funktion:
     status: teilweise

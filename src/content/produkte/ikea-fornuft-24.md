@@ -10,6 +10,7 @@ preis: "12,99 € für 24 Teile, etwa 0,54 € pro Teil (Stand Dezember 2026)"
 shop:
   name: "IKEA"
   url: "https://www.ikea.com/at/de/p/foernuft-besteck-24-tlg-edelstahl-70014999"
+punkte: 4
 kriterien:
   funktion:
     status: teilweise

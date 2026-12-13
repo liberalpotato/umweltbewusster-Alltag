@@ -7,6 +7,7 @@ beschreibung: "Altes Besteck aufarbeiten lassen im Check: kürzeste Schleife und
 kurz: "Das vorhandene oder geerbte Besteck behalten, Messer nachschleifen und Kratzer polieren lassen. Laut Geschäftsführung kann mono sein Besteck aufarbeiten. Für Verbraucher ist das umständlich, weil es keinen einfachen, einheitlichen Service gibt."
 material: "Das, was du schon hast"
 preis: "Je nach Aufarbeitung, nicht geprüft (Dezember 2026)"
+punkte: 6
 kriterien:
   funktion:
     status: gut

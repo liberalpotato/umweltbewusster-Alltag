@@ -10,6 +10,7 @@ preis: "149,00 € für 16 Teile (Händler, Dezember 2026), etwa 9,31 € pro Te
 shop:
   name: "kitchenlivingdining (Händler, Herstellerseite nicht abrufbar)"
   url: "https://www.kitchenlivingdining.com/eu/gense-thebe-edition-2024-cutlery-set-16-parts-34296.html"
+punkte: 6
 kriterien:
   funktion:
     status: gut

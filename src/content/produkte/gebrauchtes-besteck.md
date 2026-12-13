@@ -7,6 +7,7 @@ beschreibung: "Gebrauchtes Besteck im Check: kein neuer Stahl nötig und oft gü
 kurz: "Besteck aus zweiter Hand, zum Beispiel von Kleinanzeigen, aus dem Sozialkaufhaus oder als ausgemustertes Hotelbesteck. Dafür wird kein neues Besteck gebaut. Für Verbraucher ist es aber mühsam: Man muss suchen, und ein vollständiges Set zu finden ist Glückssache."
 material: "Je nach Besteck, meist Edelstahl oder versilbert"
 preis: "Je nach Angebot, oft ein Bruchteil des Neupreises (Einschätzung, Dezember 2026)"
+punkte: 7
 kriterien:
   funktion:
     status: gut

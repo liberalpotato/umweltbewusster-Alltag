@@ -10,6 +10,7 @@ preis: "Je nach Serie, keine Preise geprüft (Dezember 2026)"
 shop:
   name: "Besteckliste"
   url: "https://besteckliste.com/en/Robbe-Berking-living.04.html"
+punkte: 5
 kriterien:
   funktion:
     status: teilweise

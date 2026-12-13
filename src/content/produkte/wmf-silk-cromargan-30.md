@@ -10,6 +10,7 @@ preis: "Preis beim Abruf auf der Herstellerseite nicht angezeigt (Dezember 2026)
 shop:
   name: "WMF"
   url: "https://www.wmf.com/de/en/cutlery-set-silk-cromargan-30-piece-3201112488.html"
+punkte: 5
 kriterien:
   funktion:
     status: gut

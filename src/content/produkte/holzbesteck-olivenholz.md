@@ -7,6 +7,7 @@ beschreibung: "Holzbesteck aus Olivenholz im Check: nickelfrei und schonend, abe
 kurz: "Löffel und Gabeln aus Olivenholz sind leicht und schonen Töpfe. Laut Umweltministerium Luxemburg liegt Holz im Ökoranking von Mehrwegbesteck hinter Metall auf Platz 2. Messer aus Holz gibt es praktisch nicht, und behandeltes Holz verrottet im Kompost nicht."
 material: "Olivenholz, meist geölt"
 preis: "Je nach Set, nicht geprüft (Dezember 2026)"
+punkte: 3
 kriterien:
   funktion:
     status: teilweise

@@ -10,6 +10,7 @@ preis: "52,49 € für 30 Teile bei Baur (UVP 129,00 €), etwa 1,75 € pro Tei
 shop:
   name: "Baur (Händler)"
   url: "https://www.baur.de/p/AKLBB1634608163"
+punkte: 5
 kriterien:
   funktion:
     status: gut

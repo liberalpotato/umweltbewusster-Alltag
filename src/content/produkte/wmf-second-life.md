@@ -7,6 +7,7 @@ beschreibung: "WMF Second Life im Check: aufbereitetes Besteck aus Rückläufern
 kurz: "WMF bereitet gebrauchtes Besteck, Rückläufer und Restbestände auf: Stonewashing, Reinigen, Nachschleifen der Messer. So entsteht „refurbished“ Besteck mit Vintage-Look und gemischten Designs. Das Angebot richtet sich leider nur an Gewerbekunden, zum Beispiel Gastronomie. Ich will ausprobieren, ob ich mein altes WMF-Besteck dorthin schicken kann, und trage das Ergebnis hier nach."
 material: "Aufbereitetes Besteck (Material nicht ausdrücklich genannt, Einschätzung: Cromargan)"
 preis: "Auf Anfrage, kein Preis genannt (Dezember 2026)"
+punkte: 7
 kriterien:
   funktion:
     status: gut

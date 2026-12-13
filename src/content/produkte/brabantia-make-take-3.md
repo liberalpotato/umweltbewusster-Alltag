@@ -10,6 +10,7 @@ preis: "£ 9,95 bei einem britischen Händler, etwa £ 3,32 pro Teil (Dezember 2
 shop:
   name: "Brabantia"
   url: "https://brabantia.com/make-take-cutlery-set-3-pieces-dark-grey"
+punkte: 5
 kriterien:
   funktion:
     status: gut

@@ -10,6 +10,7 @@ preis: "92,00 € für 4 Teile (Händler Culinaris, Dezember 2026), etwa 23 € 
 shop:
   name: "mono"
   url: "https://www.mono.de"
+punkte: 6
 kriterien:
   funktion:
     status: gut

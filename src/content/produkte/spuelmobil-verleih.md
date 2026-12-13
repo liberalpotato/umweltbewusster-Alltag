@@ -7,6 +7,7 @@ beschreibung: "Spülmobil und Mehrweg-Verleih im Check: Besteck und Geschirr fü
 kurz: "Für Feiern gibt es in manchen Gemeinden ein Spülmobil: einen Anhänger mit Geschirr und Besteck für bis zu 500 Personen und einer Industriespülmaschine. Das ersetzt Einwegbesteck. Als Besteck für jeden Tag taugt es nicht."
 material: "Geliehenes Mehrwegbesteck"
 preis: "Leihgebühr, Höhe nicht genannt (Angaben des Landkreises Bayreuth von 2014)"
+punkte: 6
 kriterien:
   funktion:
     status: gut

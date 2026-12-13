@@ -10,6 +10,7 @@ preis: "199,99 € (Normalpreis 379,00 €, Stand Dezember 2026), etwa 3,33 € 
 shop:
   name: "ZWILLING"
   url: "https://www.zwilling.com/de/zwilling-minimale-besteckset-60-tlg-mattiert/1026483.html"
+punkte: 5
 kriterien:
   funktion:
     status: gut

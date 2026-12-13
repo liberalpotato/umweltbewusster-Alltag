@@ -10,6 +10,7 @@ preis: "£ 499,17 zzgl. MwSt. für ein 5-teiliges Gedeck (britische Herstellerse
 shop:
   name: "Robbe & Berking"
   url: "https://robbeberking.com/en-gb/Alta-5-piece-place-setting-150g-massive-silverplated/05002-05-1"
+punkte: 5
 kriterien:
   funktion:
     status: teilweise
