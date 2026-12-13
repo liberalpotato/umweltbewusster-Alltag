@@ -294,8 +294,37 @@ export const alltagsBereiche: AlltagsBereich[] = [
     beschreibung: 'Putzmittel, Spülmaschinen-Tabs, Wäsche, Mülleimer.',
     icon: 'haushalt',
     farbe: 'orange',
-    aktiv: false,
-    unterkategorien: [],
+    aktiv: true,
+    unterkategorien: [
+      {
+        slug: 'spuelmaschinentabs',
+        name: 'Spülmaschinentabs',
+        wunsch: {
+          text: 'Das Wichtigste zuerst: Das Geschirr wird zuverlässig sauber, und das Mittel schadet weder deiner Gesundheit noch dem Wasser. Ideal ist ein Tab, der nach dem Spülen vollständig in den biologischen Kreislauf zurückgeht.',
+          schritte: [
+            'Der Tab spült so gut wie die Testsieger der Stiftung Warentest.',
+            'Er kommt ohne Duftstoffe und ohne andere Stoffe aus, die Allergien auslösen können.',
+            'Alle Inhaltsstoffe bauen sich in der Kläranlage vollständig ab. Nichts bleibt im Wasser oder im Klärschlamm zurück.',
+            'Um den Tab ist keine Folie, auch keine wasserlösliche. Die Packung ist aus Altpapier, oder du füllst beim Hersteller nach.',
+            'Der Hersteller macht offen, welche Kosten das Spülmittel der Allgemeinheit aufbürdet: CO₂, Belastung der Gewässer, Kunststoff aus Folien und Rohstoffe wie Palmöl. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+      {
+        slug: 'spuelmaschinenpulver',
+        name: 'Spülmaschinenpulver',
+        wunsch: {
+          text: 'Pulver kommt ohne Folie aus und lässt sich genau nach Bedarf dosieren. Ideal ist ein Pulver, das so gut spült wie die besten Tabs und vollständig in den biologischen Kreislauf zurückgeht.',
+          schritte: [
+            'Das Pulver spült so gut wie die Testsieger der Stiftung Warentest.',
+            'Es kommt ohne Duftstoffe und ohne andere Stoffe aus, die Allergien auslösen können.',
+            'Alle Inhaltsstoffe bauen sich in der Kläranlage vollständig ab.',
+            'Die Packung ist aus Altpapier, oder du füllst sie beim Hersteller oder im Laden wieder auf.',
+            'Der Hersteller macht offen, welche Kosten das Spülmittel der Allgemeinheit aufbürdet: CO₂, Belastung der Gewässer und Rohstoffe wie Palmöl. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+    ],
   },
   {
     slug: 'kueche',
@@ -432,6 +461,21 @@ export const kriterienZahnbuerste = [
   { key: 'handhabung', name: 'Putzen & Reisen', frage: 'Wie lange hält der Akku? Wie handlich ist die Zahnbürste unterwegs?' },
 ] as const;
 
+/**
+ * Kriterien für Spülmaschinentabs und -pulver (2026-12-13). Claude hat sie vorgeschlagen, Florian prüft.
+ * Am wichtigsten sind Florian Spülleistung und Gesundheit (Florian, 2026-12-13).
+ */
+export const kriterienSpuelmittel = [
+  { key: 'spuelleistung', name: 'Spülleistung', frage: 'Wird das Geschirr sauber? Was sagen unabhängige Tests wie die Stiftung Warentest?' },
+  { key: 'gesundheit', name: 'Gesundheit', frage: 'Kommt das Mittel ohne Duftstoffe und Enzyme aus, die Allergien auslösen können?' },
+  { key: 'gewaesser', name: 'Abbaubarkeit & Gewässer', frage: 'Bauen sich alle Inhaltsstoffe in der Kläranlage ab? Oder enthält es schwer abbaubare Stoffe wie Phosphonate und Polycarboxylate?' },
+  { key: 'folie', name: 'Folie & Kunststoff', frage: 'Steckt der Tab in einer Folie? Auch wasserlösliche Folie (PVA) ist Kunststoff, ob sie sich in der Kläranlage ganz abbaut, ist umstritten.' },
+  { key: 'verpackung', name: 'Verpackung', frage: 'Ist die Packung aus Altpapier oder aus Plastik?' },
+  { key: 'klima', name: 'Klima & externe Kosten', frage: 'Wie viel CO₂ und welche weiteren Schäden verursacht der Hersteller? Nennt er sie, senkt er sie, trägt er sie selbst?' },
+  { key: 'transparenz', name: 'Transparenz', frage: 'Nennt der Hersteller alle Inhaltsstoffe, und stimmen seine Versprechen?' },
+  { key: 'preis', name: 'Preis pro Spülgang', frage: 'Was kostet ein Spülgang im Vergleich zu den günstigen Testsiegern für etwa 9 Cent?' },
+] as const;
+
 /** Unterkategorien ohne Akku: Dort entfällt das Kriterium „Akku & Reparatur“. */
 export const ohneAkkuUnterkategorien = ['handzahnbuersten'];
 
@@ -470,6 +514,7 @@ export function kriterienBereich(bereich: string) {
   if (bereich === 'kleidung' || bereich === 'freizeit-reisen') return kriterienKleidung;
   if (bereich === 'wohnen') return kriterienLicht;
   if (bereich === 'bad-koerperpflege') return kriterienZahnbuerste;
+  if (bereich === 'haushalt-putzen') return kriterienSpuelmittel;
   if (bereich === 'schlafen') return kriterienKissen;
   if (bereich === 'haushaltsgeraete') return kriterienWaschmaschine;
   return [];
