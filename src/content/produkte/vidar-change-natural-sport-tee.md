@@ -19,7 +19,7 @@ kriterien:
     text: "VIDAR nennt jeden Schritt: Fasern von Lenzing (Österreich), Garn von Tearfil (Portugal), Nähen bei Creative Textile Solutions in Barcelos (Portugal). Das Holz stammt laut VIDAR meist aus höchstens 300 bis 400 km Entfernung von Lenzing."
   haltbarkeit:
     status: teilweise
-    text: "VIDAR lässt die Qualität mit dem Partner Brakeable prüfen (Herstellerangabe, ohne Testablauf). Runner's World gab einem ähnlichen VIDAR-Shirt nur 3 von 10 Punkten bei der Funktion. Meine Langzeiterfahrung trage ich noch nach."
+    text: "VIDAR lässt die Qualität mit dem Partner Brakeable prüfen (Herstellerangabe, ohne Testablauf). Runner's World gab einem ähnlichen VIDAR-Shirt nur 3 von 10 Punkten bei der Funktion. Ich habe das Shirt noch nicht oft getragen und gewaschen, eine Langzeiterfahrung fehlt also noch."
   klima:
     status: fehlt
     text: "Keine CO₂- oder Wasserzahlen, VIDAR ist nicht CO₂-negativ. Die kurzen Wege in Europa helfen laut VIDAR dem CO₂-Fußabdruck (Herstellerangabe ohne Zahl). Einschätzung: Lyocell braucht deutlich weniger Wasser als Baumwolle."

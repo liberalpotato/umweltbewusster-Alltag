@@ -18,8 +18,8 @@ kriterien:
     status: gut
     text: "Runamics erklärt Material, Herkunft und Produktionsländer je Produktgruppe auf einer eigenen Seite. Die Baumwolle wird in Indien angebaut und genäht."
   haltbarkeit:
-    status: offen
-    text: "Zur Haltbarkeit gibt es keine Angabe und keine eigene Erfahrung. Runamics empfiehlt, nicht nach jedem Training zu waschen, weil Naturfasern antibakteriell wirkten (Herstellerangabe)."
+    status: gut
+    text: "Bei mir hält die Runamics-Kleidung gut. Runamics empfiehlt, nicht nach jedem Training zu waschen, weil Naturfasern antibakteriell wirkten (Herstellerangabe)."
   klima:
     status: fehlt
     text: "Runamics nennt keine CO₂-Zahlen und keinen Ausgleich. Zum Wasser sagt die Firma nur, Bio-Baumwolle brauche deutlich weniger Wasser und Pestizide als konventionelle (ohne Menge)."
@@ -33,8 +33,8 @@ kriterien:
     status: gut
     text: "44 €. Sportshirts großer Sportmarken beginnen bei etwa 30 € (Stand Dezember 2026). Das ist weniger als das Doppelte."
   aussehen:
-    status: offen
-    text: "Basic-Shirt mit Kaffee-und-Laufen-Aufdruck. Zum Tragegefühl habe ich keine eigene Erfahrung. Baumwolle trocknet bei Nässe langsamer als Kunstfaser (Einschätzung)."
+    status: gut
+    text: "Bei mir: Aussehen und Tragekomfort sind gut. Basic-Shirt mit Kaffee-und-Laufen-Aufdruck. Baumwolle trocknet bei Nässe langsamer als Kunstfaser (Einschätzung)."
 pluspunkte:
   - "Rücknahme getragener Teile mit Gutschein"
   - "Bio-Baumwolle mit GOTS, kein Mikroplastik aus dem Stoff"
