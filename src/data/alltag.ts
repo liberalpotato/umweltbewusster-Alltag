@@ -16,9 +16,9 @@ export interface AlltagsBereich {
   slug: string;
   name: string;
   beschreibung: string;
-  icon: 'kleidung' | 'bad' | 'haushalt' | 'kueche' | 'garten' | 'reisen' | 'wohnen' | 'schlafen';
+  icon: 'kleidung' | 'bad' | 'haushalt' | 'kueche' | 'garten' | 'reisen' | 'wohnen' | 'schlafen' | 'geraete';
   /** Erkennungsfarbe des Bereichs (Magazin-Look), siehe .farbe-* in global.css */
-  farbe: 'beere' | 'himmel' | 'orange' | 'sonne' | 'mint' | 'lila' | 'petrol' | 'nacht';
+  farbe: 'beere' | 'himmel' | 'orange' | 'sonne' | 'mint' | 'lila' | 'petrol' | 'nacht' | 'stahl';
   aktiv: boolean;
   unterkategorien: Unterkategorie[];
 }
@@ -222,6 +222,30 @@ export const alltagsBereiche: AlltagsBereich[] = [
             'Wird der Bezug alt, gibt es einen neuen. Wird der Kern weich, tauschst du nur den Kern, nicht das ganze Kissen.',
             'Brauchst du das Kissen nicht mehr, nimmt der Hersteller es zurück. Er kompostiert die Naturteile nachweislich und gibt die technischen Teile ins Recycling.',
             'Der Hersteller macht offen, welche Kosten das Kissen der Allgemeinheit aufbürdet: CO₂, Wasser und Pestizide beim Anbau, Entwaldung für Kautschukplantagen, Chemie bei der Verarbeitung und Mikroplastik aus Polyester. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+    ],
+  },
+  {
+    slug: 'haushaltsgeraete',
+    name: 'Haushaltsgeräte',
+    beschreibung: 'Waschmaschine, Staubsauger und andere Geräte, die viele Jahre laufen sollen.',
+    icon: 'geraete',
+    farbe: 'stahl',
+    aktiv: true,
+    unterkategorien: [
+      {
+        slug: 'waschmaschinen',
+        name: 'Waschmaschinen',
+        wunsch: {
+          text: 'Ideal ist Waschen als Dienstleistung: Die Waschmaschine bleibt Eigentum des Herstellers, und er zahlt auch Strom und Wasser. Du zahlst nur für saubere Wäsche. Dann hat der Hersteller jeden Grund, die Maschine so sparsam, haltbar und reparierbar wie möglich zu bauen. Bosch vermietet Waschmaschinen schon und bleibt Eigentümer. Strom und Wasser zahlt bisher aber überall der Kunde.',
+          schritte: [
+            'Du zahlst pro Waschgang oder pro Monat, die Maschine gehört weiter dem Hersteller.',
+            'Der Hersteller zahlt Strom und Wasser. Je sparsamer seine Maschine wäscht, desto mehr verdient er.',
+            'Geht etwas kaputt, repariert er es schnell. Defekte Teile wie Motor, Pumpe oder Platine bereitet er auf oder bringt sie zurück in den technischen Kreislauf.',
+            'Brauchst du die Maschine nicht mehr, holt er sie ab, bereitet sie auf und gibt sie weiter. Was nicht mehr geht, recycelt er sortenrein: Edelstahltrommel, Kupfer, Kunststoffe.',
+            'Der Hersteller macht offen, welche Kosten die Maschine der Allgemeinheit aufbürdet: CO₂ aus Herstellung und Strom, Wasserverbrauch, Elektroschrott und Mikroplastik, das beim Waschen aus der Kleidung ins Abwasser gelangt. Am besten trägt er diese Kosten selbst, zum Beispiel mit einem eingebauten Mikroplastikfilter.',
           ],
         },
       },
@@ -470,6 +494,20 @@ export const kriterienKissen = [
   { key: 'preis', name: 'Preis', frage: 'Wie teuer ist es im Vergleich zu einem normalen Nackenstützkissen von IKEA?' },
 ] as const;
 
+/**
+ * Kriterien für Waschmaschinen (2026-12-13). Claude hat sie vorgeschlagen, Florian hat zugestimmt.
+ * Am wichtigsten: Der Hersteller bleibt Eigentümer (Waschen als Dienstleistung).
+ */
+export const kriterienWaschmaschine = [
+  { key: 'eigentum', name: 'Eigentum & Rücknahme', frage: 'Bleibt die Maschine Eigentum des Herstellers? Holt er sie zurück, bereitet sie auf und gibt sie weiter?' },
+  { key: 'haltbarkeit', name: 'Haltbarkeit', frage: 'Wie lange hält die Maschine? Gibt es einen unabhängigen Dauertest oder eine lange Garantie?' },
+  { key: 'reparatur', name: 'Reparatur & Ersatzteile', frage: 'Wie lange gibt es Ersatzteile, was kosten sie, und gibt es Reparaturanleitungen?' },
+  { key: 'verbrauch', name: 'Strom & Wasser', frage: 'Wie viel Strom und Wasser braucht die Maschine, und wer bezahlt sie?' },
+  { key: 'klima', name: 'Klima & Umweltkosten', frage: 'Wie viel CO₂ verursacht das Unternehmen, auch bei der Herstellung? Welche weiteren Umweltkosten entstehen, zum Beispiel Wasser, Elektroschrott oder Mikroplastik aus der Wäsche?' },
+  { key: 'transparenz', name: 'Transparenz', frage: 'Erklärt der Anbieter offen, was mit der Maschine nach der Nutzung passiert und wie er repariert?' },
+  { key: 'preis', name: 'Preis pro Nutzungsjahr', frage: 'Was kostet die Maschine pro Jahr Nutzung, verglichen mit einer günstigen Maschine aus dem Elektromarkt?' },
+] as const;
+
 /** Die Kriterien eines Bereichs (alle, ohne Ausnahmen für Unterkategorien). */
 export function kriterienBereich(bereich: string) {
   // Rucksäcke bewertet Florian wie Kleidung (2026-11-29).
@@ -478,6 +516,7 @@ export function kriterienBereich(bereich: string) {
   if (bereich === 'bad-koerperpflege') return kriterienZahnbuerste;
   if (bereich === 'haushalt-putzen') return kriterienSpuelmittel;
   if (bereich === 'schlafen') return kriterienKissen;
+  if (bereich === 'haushaltsgeraete') return kriterienWaschmaschine;
   return [];
 }
 
