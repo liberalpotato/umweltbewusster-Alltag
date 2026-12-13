@@ -703,6 +703,9 @@ main.breite .artikel-text ol li { margin-bottom: 0.4rem; }
 .wunsch-schritte { margin: 0.4rem 0 0.8rem; padding-left: 1.4rem; }
 .wunsch-schritte li { margin: 0.25rem 0; }
 .wunsch-kasten .wunsch-hinweis { margin: 0; font-size: 0.92rem; opacity: 0.85; }
+.wunsch-kasten .wunsch-link { margin: 0 0 0.6rem; }
+.wunsch-kasten .wunsch-link a { display: inline-block; padding: 0.45rem 0.8rem; border: 2px solid var(--tinte); border-radius: 999px; background: #fff; color: var(--tinte); text-decoration: none; font-size: 0.95rem; }
+.wunsch-kasten .wunsch-link a:hover { background: var(--tinte); color: #fff; }
 
 /* ---------- Erfahrungsberichte von Lesern (2026-11-29) ---------- */
 .mitmach-schritte { list-style: none; counter-reset: mitmach; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 0.75rem; margin: 0 0 2rem; padding: 0; }

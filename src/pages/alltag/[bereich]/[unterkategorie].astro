@@ -33,7 +33,15 @@ const kriterien = kriterienFuer(bereich.slug, unterkategorie.slug);
     <aside class="wunsch-kasten seiten-start" aria-labelledby="wunsch-titel">
       <p class="wunsch-titel" id="wunsch-titel">Meine Wunschvorstellung</p>
       <p>{unterkategorie.wunsch.text}</p>
-      <ol class="wunsch-schritte">{unterkategorie.wunsch.schritte.map((s) => <li>{s}</li>)}</ol>
+      <ol class="wunsch-schritte">{unterkategorie.wunsch.schritte.map((s) => {
+        const i = s.indexOf('Kosten');
+        return s.includes('Allgemeinheit') && i >= 0
+          ? <li>{s.slice(0, i)}<a href="/lexikon/externe-kosten/">Kosten</a>{s.slice(i + 6)}</li>
+          : <li>{s}</li>;
+      })}</ol>
+      {unterkategorie.wunsch.schritte.some((s) => s.includes('Allgemeinheit')) && (
+        <p class="wunsch-link"><a href="/lexikon/externe-kosten/"><strong>Was sind externe Kosten?</strong> Warum Hersteller dafür zahlen sollten →</a></p>
+      )}
       <p class="wunsch-hinweis">So gibt es das heute noch nicht. Die Produkte unten kommen dem unterschiedlich nah.</p>
     </aside>
   )}
