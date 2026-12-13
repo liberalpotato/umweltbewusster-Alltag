@@ -11,6 +11,9 @@ quellen:
   - titel: "Öko-Institut für den NABU: Textilrecycling – Status Quo und aktuelle Entwicklungen (17.09.2024)"
     url: https://oeko.de/fileadmin/oekodoc/Textilrecycling-Status-Quo.pdf
     hinweis: "Zahlen zu Altkleidern in Deutschland (Stand 2018) und zum Faser-zu-Faser-Recycling, S. 3, 8–13, 16"
+  - titel: "Fashion Dive: Ghana, Kantamanto und der Streit um die Abfallzahlen"
+    url: https://www.fashiondive.com/news/ghana-secondhand-Kantamanto-accra-waste/717515/
+    hinweis: "Zahlen von GUCDA und Or Foundation, strittig"
   - titel: "G-Star RAW: Certified Tailors"
     url: https://www.g-star.com/certified-tailors
     hinweis: "Kostenlose Reparatur von Reißverschluss, Nähten, abgenutzten Stellen und Knöpfen (Herstellerangabe)"
@@ -77,11 +80,16 @@ Eine durchgescheuerte Jeans ist keine Second-Hand-Ware mehr. Das Öko-Institut h
 
 - Etwa **1 Million Tonnen** werden gesammelt, eine Sammelquote von 64 %.
 - Rund **62 %** davon gehen in die Wiederverwendung, mindestens die Hälfte wird exportiert. Nur 1 bis 2 % der Ware, die zur Wiederverwendung sortiert wurde, verkauft sich auf dem deutschen Second-Hand-Markt.
+- Über das, was im Ausland passiert, gibt es **keine verlässlichen Zahlen.** Die Studie schreibt, ein nicht unerheblicher Teil werde später verbrannt oder deponiert.
 - Was nicht wiederverwendet wird, geht meist in minderwertige Nutzung: Putzlappen, Dämmstoffe, Vliesstoffe. Zu neuer Kleidung wird weltweit weniger als 1 % der Alttextilien.
 
 <div class="grosse-zahl"><strong>20 %</strong><p>der Alttextilien haben eine einheitliche Faserzusammensetzung. Nur sie lassen sich gut zu neuer Faser recyceln.</p><small>Öko-Institut für den NABU, S. 8</small></div>
 
 Dazu kommt: Zum Recycling muss man wissen, woraus ein Stück besteht. Die Studie sagt, dafür sei eine präzise Sortierung nach der Faserzusammensetzung nötig, und automatisch werde in der EU weniger als 1 % der Alttextilien so sortiert. Für mechanisches Recycling von Baumwolle wird meist ein Baumwollanteil von über 50 % verlangt.
+
+### Wird die Jeans nicht in Afrika weitergetragen?
+
+Gut erhaltene Kleidung wird tatsächlich exportiert und dort getragen, zum Beispiel auf dem Kantamanto-Markt in Ghana. Das ist die Wiederverwendung. Eine Jeans mit Löchern an Naht und Taschen findet dort aber kaum noch Käufer, das ist meine Einschätzung. Wie viel Ware dort am Ende Abfall ist, ist umstritten: Der Händlerverband GUCDA nennt unter 5 %, eine Studie der Or Foundation von 2022 rund 4 % eines Ballens. Eine weitere, vom Händlerverband bestrittene Zahl der Or Foundation sagt, 40 % der Kleidung könnten die Händler nicht verkaufen. Gesichert ist nur: Es fehlen verlässliche Daten.
 
 Das heißt nicht, dass die Container nutzlos sind. Es heißt: Aus einer verschlissenen Jeans wird dort **selten wieder eine Jeans.**
 
@@ -114,6 +122,6 @@ Nächste Woche bringe ich meine alte G-Star zu einem „Certified Tailor“ oder
 ## Typische Irrtümer
 
 - **„Eine gute Jeans hält ewig.“** Nein. Auch eine gute Jeans reibt sich an den Taschen, am Saum und an den Nähten durch. Gut gemacht heißt: Sie hält lange und lässt sich reparieren.
-- **„Altkleidercontainer ist Recycling.“** Nicht unbedingt. Von dort geht vieles in den Export oder in minderwertige Nutzung. Zu neuer Kleidung wird weltweit weniger als 1 % (Öko-Institut für den NABU).
+- **„Altkleidercontainer ist Recycling.“** Nicht unbedingt. Von dort geht vieles in den Export. Gut erhaltene Ware wird dort getragen, kaputte Ware kaum, der Rest geht in minderwertige Nutzung. Zu neuer Kleidung wird weltweit weniger als 1 % (Öko-Institut für den NABU).
 - **„Ein Loch heißt: wegwerfen.“** Meist nicht. Nähte, Knöpfe und kleine Löcher lassen sich reparieren, bei manchen Marken kostenlos.
 - **„Rücknahme löst alles.“** Sie hilft nur, wenn die Jeans recycelbar gebaut ist und der Hersteller bleibt. Beides ist nicht selbstverständlich.
