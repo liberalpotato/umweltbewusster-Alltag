@@ -10,6 +10,7 @@ preis: "267 bis 277 € bei Otto, UVP 459 € (Dezember 2026)"
 shop:
   name: otto.de
   url: https://www.otto.de/p/waschmaschine-my-time-pwfa-854a-my-time-de-8-kg-1400-u-min-mehrfachwasserschutzplus-1926998841/
+punkte: 4
 kriterien:
   funktion:
     status: teilweise
@@ -44,6 +45,7 @@ minuspunkte:
   - "Kein Dauertest, Hersteller und Herkunft unklar"
   - "Schwerer zu reparieren als bekannte Marken (Einschätzung)"
   - "Pro Nutzungsjahr kaum günstiger als eine langlebige Maschine"
+entwurf: false
 stand: 2026-12-13
 quellen:
   - titel: "vzbv: Ersatzteile gesucht (24.01.2024)"
