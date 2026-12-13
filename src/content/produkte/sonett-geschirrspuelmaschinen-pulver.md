@@ -3,7 +3,7 @@ name: "Geschirrspülmaschinen-Pulver"
 marke: "Sonett"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinenpulver
-beschreibung: "Sonett Pulver im Check: ohne Duft, ohne Enzyme, ohne Folie und genau dosierbar. Braucht Salz und Klarspüler, Packung mit PE-Innentüte."
+beschreibung: "Spülmaschinenpulver Sonett im Check: ohne Duft, ohne Enzyme, ohne Folie und genau dosierbar. Braucht Salz und Klarspüler, Packung mit PE-Innentüte."
 kurz: "Das Pulver von Sonett hat eine noch kürzere Liste von Inhaltsstoffen als die Tabs. Du dosierst es mit dem Messbecher nach Bedarf. Salz und Klarspüler brauchst du extra."
 material: "Natriumsilikat, Natriumcitrat, Natriumpercarbonat, Soda, Natriummetasilikat"
 preis: "15,99 € für 3 kg, bei 30 ml pro Spülgang laut Händler (memolife, Dezember 2026)"

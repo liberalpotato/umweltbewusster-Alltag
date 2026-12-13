@@ -3,7 +3,7 @@ name: "Spülmaschinen-Tabs"
 marke: "Sodasan"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
-beschreibung: "Sodasan Tabs im Check: ohne Duft und Enzyme, mit Zuckertensid. Aber jeder Tab steckt in Folie, und unabhängig getestet sind sie nicht."
+beschreibung: "Spülmaschinentabs Sodasan im Check: ohne Duft und Enzyme, mit Zuckertensid. Aber jeder Tab steckt in Folie, und unabhängig getestet sind sie nicht."
 kurz: "Sodasan aus Niedersachsen stellt ökologische Wasch- und Reinigungsmittel her. Die Tabs folgen einem Baukasten-Prinzip: Salz und Klarspüler füllst du getrennt ein."
 material: "Soda, Trinatriumcitrat, Natriumpercarbonat, Natriumsilikat, Natriumsulfat, Sorbit, Citronensäure, Natriumgluconat, Zuckertensid"
 preis: "10,19 € für 50 Tabs, etwa 0,20 € pro Tab (violey, Dezember 2026)"

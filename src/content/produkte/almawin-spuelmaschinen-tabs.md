@@ -3,7 +3,7 @@ name: "Spülmaschinen-Tabs Powerformel"
 marke: "AlmaWin"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
-beschreibung: "AlmaWin Tabs im Check: Zuckertenside und Ecocert, aber mit Duftstoffen und Enzymen. Nicht unabhängig getestet."
+beschreibung: "Spülmaschinentabs AlmaWin im Check: Zuckertenside und Ecocert, aber mit Duftstoffen und Enzymen. Nicht unabhängig getestet."
 kurz: "AlmaWin aus Winterbach bei Stuttgart stellt Öko-Reinigungsmittel her und hat mit Klar auch eine duftfreie Linie. Die Tabs sind mit Ecocert zertifiziert."
 material: "Soda, Citrat, Natriumpercarbonat, MGDA, TAED, Silikate, Zuckertenside, Natriumpolyaspartat, Enzyme, Parfums, Limonen"
 preis: "7,09 € für 25 Tabs, etwa 0,28 € pro Tab (eBay, Dezember 2026)"

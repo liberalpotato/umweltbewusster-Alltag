@@ -3,7 +3,7 @@ name: "Spülmaschinen-Tabs All in One"
 marke: "everdrop"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
-beschreibung: "everdrop All in One im Check: Die Marke ist für Tabs ohne Plastikfolie bekannt, doch dieser Tab steckt in PVA-Folie. Mit Parfum und Enzymen."
+beschreibung: "Spülmaschinentabs everdrop All in One im Check: Die Marke ist für Tabs ohne Plastikfolie bekannt, doch dieser Tab steckt in PVA-Folie. Mit Parfum und Enzymen."
 kurz: "Neben dem folienfreien Classic-Tab verkauft everdrop einen All-in-One-Tab. Dieser steckt in wasserlöslicher Folie aus PVA, wie die Tabs großer Marken. Unabhängig getestet ist er nicht."
 material: "Natriumcitrat, Soda, Natriumpercarbonat, TAED, Polyacrylat-Copolymere, MGDA, Polyvinylalkohol (Folie), PEG, Enzyme, Parfum, Farbstoff"
 preis: "5,95 € für 30 Tabs, 0,20 € pro Tab (dm, Dezember 2026)"

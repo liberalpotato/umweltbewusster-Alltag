@@ -3,7 +3,7 @@ name: "All-in-One Zero Spülmaschinentabs"
 marke: "Ecover"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
-beschreibung: "Ecover Zero im Check: beworben ohne Duftstoffe, doch dm nennt Limonen. Tabs zum Auspacken, nicht unabhängig getestet."
+beschreibung: "Spülmaschinentabs Ecover Zero im Check: beworben ohne Duftstoffe, doch dm nennt Limonen. Tabs zum Auspacken, nicht unabhängig getestet."
 kurz: "Die Zero-Linie von Ecover ist für Menschen mit empfindlicher Haut gedacht und wird als „0 % Duft“ beworben. Bei dm steht in der Liste der Inhaltsstoffe trotzdem der Duftstoff Limonen. Die Angaben widersprechen sich."
 material: "Sauerstoffbleiche, Natriumcitrat, Soda, Disilikat, nichtionische Tenside, Enzyme, Bentonit, Rapsöl, Sorbit, Glycerin; laut dm auch Limonen"
 preis: "6,95 € für 24 Tabs, 0,29 € pro Tab (dm, Dezember 2026)"

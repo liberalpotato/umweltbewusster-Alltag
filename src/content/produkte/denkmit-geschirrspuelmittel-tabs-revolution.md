@@ -3,7 +3,7 @@ name: "Geschirrspülmittel-Tabs Revolution"
 marke: "Denkmit"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
-beschreibung: "Denkmit Revolution im Check: „gut“ bei Stiftung Warentest 2026 für 9 Cent. Aber mit Duftstoffen, Enzymen, Polycarboxylaten und PVA-Folie."
+beschreibung: "Spülmaschinentabs Denkmit Revolution im Check: „gut“ bei Stiftung Warentest für 9 Cent. Aber mit Duftstoffen, Enzymen, Polycarboxylaten und PVA-Folie."
 kurz: "Der Revolution-Tab ist kein Öko-Produkt. Ich zeige ihn als Vergleich: Er spült gut und kostet so wenig wie die Testsieger."
 material: "Polycarboxylate, Sauerstoffbleiche, nichtionische Tenside, Enzyme (Protease, Amylase), Duftstoffe"
 preis: "3,75 € für 40 Tabs, 0,09 € pro Tab (dm, Dezember 2026)"

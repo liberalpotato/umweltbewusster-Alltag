@@ -3,7 +3,7 @@ name: "Spülmaschinen-Tabs Lemongrass"
 marke: "Kuno"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
-beschreibung: "Kuno im Check: ohne PVA-Folie und nur 8 Cent pro Tab, nur online bei dm. Aber mit Citral, Limonen, Enzymen und Polycarboxylaten."
+beschreibung: "Spülmaschinentabs Kuno im Check: ohne PVA-Folie und nur 8 Cent pro Tab, nur online bei dm. Aber mit Citral, Limonen, Enzymen und Polycarboxylaten."
 kurz: "Kuno ist eine junge Marke der ECO Operations GmbH aus Bad Homburg. Die Tabs gibt es nur online bei dm, in Packungen mit 120 Stück."
 material: "Sauerstoffbleiche, Polycarboxylate, nichtionische Tenside, Enzyme, Duftstoffe Citral und Limonen"
 preis: "9,95 € für 120 Tabs, 0,08 € pro Tab (dm, nur online, Dezember 2026)"

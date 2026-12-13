@@ -3,7 +3,7 @@ name: "Classic Spül-Tabs Limone"
 marke: "Frosch"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
-beschreibung: "Frosch Classic im Check: „gut“ bei Stiftung Warentest, Karton aus 95 % Altpapier. Aber mit PVA-Folie, Duftstoffen und Enzymen."
+beschreibung: "Spülmaschinentabs Frosch Classic im Check: „gut“ bei Stiftung Warentest, Karton aus 95 % Altpapier. Aber mit PVA-Folie, Duftstoffen und Enzymen."
 kurz: "Frosch von Werner & Mertz aus Mainz ist Marktführer bei Öko-Reinigern. Der Classic-Tab spülte im Test der Stiftung Warentest gut. Salz und Klarspüler brauchst du extra."
 material: "Sauerstoffbleiche, Polycarboxylate (laut Frosch biologisch abbaubar), nichtionische Tenside, Enzyme, Duftstoffe, Limonenextrakt"
 preis: "9,95 € für 70 Tabs, 0,14 € pro Tab (dm, Dezember 2026)"

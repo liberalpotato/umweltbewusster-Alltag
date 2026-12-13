@@ -3,7 +3,7 @@ name: "Tabs für die Geschirrspülmaschine"
 marke: "Sonett"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
-beschreibung: "Sonett Tabs im Check: ohne Duftstoffe, ohne Enzyme, gut abbaubar. Brauchen aber Salz und Klarspüler und sind nicht unabhängig getestet."
+beschreibung: "Spülmaschinentabs Sonett im Check: ohne Duftstoffe, ohne Enzyme, gut abbaubar. Brauchen aber Salz und Klarspüler und sind nicht unabhängig getestet."
 kurz: "Sonett aus Deggenhausen am Bodensee ist ein Pionier für ökologische Reinigungsmittel. Die Tabs gibt es in Bioläden und bei Alnatura. Sie kommen ohne Duftstoffe und ohne Enzyme aus. Dafür musst du Salz und Klarspüler nachfüllen und die Enthärtung der Maschine höher einstellen."
 material: "Soda, Citrat, Natriumpercarbonat, Natriumsilikat, Natriumgluconat, Zuckertensid (Sorbitan Sesquioctanoat), Cellulose, unter 1 % Bio-Pflanzenzusätze"
 preis: "6,99 € für 25 Tabs, etwa 0,28 € pro Tab (violey, Dezember 2026)"

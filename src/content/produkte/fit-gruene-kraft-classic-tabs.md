@@ -3,7 +3,7 @@ name: "Spülmaschinen-Tabs Grüne Kraft Classic"
 marke: "fit"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
-beschreibung: "fit Grüne Kraft im Check: EU Ecolabel und günstig. Aber mit Phosphonaten und PVA-Folie, trotz grünem Namen."
+beschreibung: "Spülmaschinentabs fit Grüne Kraft im Check: EU Ecolabel und günstig. Aber mit Phosphonaten und PVA-Folie, trotz grünem Namen."
 kurz: "fit aus Hirschfelde in Sachsen verkauft die Grüne-Kraft-Linie als umweltfreundliche Variante. Die Tabs tragen das EU Ecolabel und waren 2024 im Test der Stiftung Warentest."
 material: "Bleichmittel auf Sauerstoffbasis (15 bis 30 %), nichtionische Tenside, Polycarboxylate, Phosphonate, Enzyme"
 preis: "4,95 € für 40 Tabs, 0,12 € pro Tab (dm, Dezember 2026)"

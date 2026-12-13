@@ -3,7 +3,7 @@ name: "Spülmaschinen-Tabs Multi Next"
 marke: "claro"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
-beschreibung: "claro Multi Next im Check: ohne Folie, ohne Duftstoffe, mit EU Ecolabel. Aber mit Enzymen und Polycarboxylaten, nicht unabhängig getestet."
+beschreibung: "Spülmaschinentabs claro Multi Next im Check: ohne Folie, ohne Duftstoffe, mit EU Ecolabel. Aber mit Enzymen und Polycarboxylaten, nicht unabhängig getestet."
 kurz: "Der Multi Next ist der neuere All-in-One-Tab von claro. Anders als der Classic kommt er ohne Folie und ohne Duftstoffe aus."
 material: "Sauerstoffbleiche, Polycarboxylate (laut claro biologisch abbaubar), nichtionische Tenside, Enzyme (Protease, Amylase)"
 preis: "4,95 € für 20 Tabs, 0,25 € pro Tab (dm, Dezember 2026)"

@@ -3,7 +3,7 @@ name: "Spülmaschinen-Tabs Classic"
 marke: "claro"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
-beschreibung: "claro Classic im Check: „gut“ bei Stiftung Warentest, EU Ecolabel und günstig. Aber mit PVA-Folie, Phosphonaten, Duftstoffen und Enzymen."
+beschreibung: "Spülmaschinentabs claro Classic im Check: „gut“ bei Stiftung Warentest, EU Ecolabel, günstig. Aber mit PVA-Folie, Phosphonaten, Duftstoffen und Enzymen."
 kurz: "claro ist ein Familienbetrieb aus Anif bei Salzburg. Die Classic-Tabs tragen das EU Ecolabel und das Österreichische Umweltzeichen und spülten im Test der Stiftung Warentest gut."
 material: "Sauerstoffbleiche, nichtionische Tenside, Phosphonate, Enzyme (Protease, Amylase), Duftstoffe"
 preis: "12,85 € für 100 Tabs, 0,13 € pro Tab (dm, Dezember 2026)"

@@ -3,7 +3,7 @@ name: "Spülmaschinen-Tabs"
 marke: "Ulrich natürlich"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
-beschreibung: "Ulrich natürlich im Check: ohne Duft, ohne Folie, nur Papier als Verpackung. Mit Enzymen, ungetestet und mit etwa 50 Cent pro Tab sehr teuer."
+beschreibung: "Spülmaschinentabs Ulrich natürlich im Check: ohne Duft, ohne Folie, nur Papier als Verpackung. Mit Enzymen, ungetestet, etwa 50 Cent pro Tab."
 kurz: "Ulrich natürlich ist eine kleine Marke aus Bayern. Die Tabs liegen lose in einem Papierbeutel in einer Papierschachtel. Das ist die plastikfreieste Verpackung im Check."
 material: "Soda, Natriumcitrat, Natriumpercarbonat, MGDA, Silikate, TAED, Zuckertensid (Coco-Glucoside), Enzyme (Subtilisin, Amylase)"
 preis: "29,99 € für 60 Tabs, etwa 0,50 € pro Tab (wiki-naturwaren, Dezember 2026)"
