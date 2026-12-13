@@ -3,7 +3,7 @@ name: LAUTERS Standleuchte mit LED-Birne der Klasse A
 marke: IKEA
 bereich: wohnen
 unterkategorie: stehlampen
-beschreibung: "IKEA LAUTERS mit LED-Birne der Klasse A im Check: günstig, Birne tauschbar und sehr sparsam, aber Mischmaterial im Schirm und wenig Licht."
+beschreibung: "Stehlampe IKEA LAUTERS mit LED-Birne der Klasse A im Check: günstig, Birne tauschbar und sehr sparsam, aber Mischmaterial im Schirm und wenig Licht."
 kurz: "Eine einfache Stehlampe aus Esche mit normaler E27-Fassung. Mit einer Birne der Energieklasse A ist sie die sparsamste Lampe im Check. Die Birne tauscht man selbst, IKEA nimmt alte zurück."
 material: "Rohr und Fuß massive Esche mit Acryllack, Schirm aus Polyester (mind. 90 % recycelt) und Polypropylen (mind. 50 % recycelt)"
 preis: "49,99 € (Aktion bis 30.11.2026, sonst 59,99 €), dazu Birne Philips Ultra Efficient ab etwa 12 € (November 2026)"

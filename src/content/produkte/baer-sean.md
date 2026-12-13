@@ -3,7 +3,7 @@ name: Sean (Kreppsohle)
 marke: BÄR
 bereich: kleidung
 unterkategorie: schuhe
-beschreibung: "BÄR Sean im Check: Kreppsohle aus 100 % Naturkautschuk, gut zu reparieren, plastikfreier Versand, aber keine Rücknahme."
+beschreibung: "Schuh BÄR Sean im Check: Kreppsohle aus 100 % Naturkautschuk, gut zu reparieren, plastikfreier Versand, aber keine Rücknahme."
 kurz: "Ein Leder-Bootie mit Kreppsohle aus 100 % Naturkautschuk. BÄR rät, die Sohle beim Schuster erneuern zu lassen, und verschickt seit 2022 ohne Plastik. Eine Rücknahme gibt es nicht, und wie das Oberleder gegerbt ist, schreibt BÄR nicht."
 material: "Obermaterial Rindnappaleder, Futter chromfrei gegerbtes Kalbleder, Fußbett mit Lederbezug, Naturkrepp-Sohle aus 100 % Kautschuk"
 preis: "284 € (zuvor 299 €), Versand 5,90 € (November 2026)"

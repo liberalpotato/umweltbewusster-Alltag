@@ -3,7 +3,7 @@ name: Esstisch Thisa (Kernbuche)
 marke: memolife
 bereich: wohnen
 unterkategorie: esstische
-beschreibung: "memolife Thisa im Check: Kernbuche mit FSC und Naturöl zum Nachölen, fairer Preis, aber gefertigt in Polen, keine Rücknahme und keine CO₂-Zahlen."
+beschreibung: "Esstisch memolife Thisa im Check: Kernbuche mit FSC und Naturöl zum Nachölen, fairer Preis, aber gefertigt in Polen, keine Rücknahme und keine CO₂-Zahlen."
 kurz: "Ein Tisch aus Kernbuche mit FSC-Siegel, geölt statt lackiert. Kratzer ölt man selbst aus. Für 2 m Massivholz ist der Preis fair."
 material: "Kernbuche massiv (FSC Mix), natürliches Öl"
 preis: "599 € statt 859 € für 200 x 100 cm (Dezember 2026)"

@@ -21,7 +21,7 @@ const kriterien = kriterienBereich(bereich.slug);
 const kriterienTitel = bereich.slug === 'kleidung' ? 'Worauf ich bei Kleidung achte' : bereich.slug === 'wohnen' ? 'Worauf ich bei Lampen achte' : bereich.slug === 'bad-koerperpflege' ? 'Worauf ich bei Zahnbürsten achte' : bereich.slug === 'freizeit-reisen' ? 'Worauf ich bei Rucksäcken achte' : 'Worauf ich achte';
 ---
 
-<Base titel={bereich.name} beschreibung={`${bereich.name} nachhaltig: Beiträge und Produkte im ehrlichen Check. ${bereich.beschreibung}`} weit>
+<Base titel={`${bereich.name}: nachhaltig im Check`} beschreibung={`${bereich.name} nachhaltig: Beiträge und Produkte im ehrlichen Check. ${bereich.beschreibung}`} weit>
   <SeitenKopf slot="kopf" farbe={bereich.farbe} brotkrumen={[{ name: 'Alltagsgegenstände', href: '/alltag/' }, { name: bereich.name }]} titel={bereich.name} lead={bereich.beschreibung} icon={bereich.icon}>
     <p class="kopf-zahlen"><span><strong>{beitraege.length}</strong> {beitraege.length === 1 ? 'Beitrag' : 'Beiträge'}</span><span><strong>{produkte.length}</strong> {produkte.length === 1 ? 'Produkt' : 'Produkte'} im Check</span></p>
   </SeitenKopf>

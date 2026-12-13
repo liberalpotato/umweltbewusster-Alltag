@@ -9,6 +9,7 @@ import SeitenKopf from '../../components/SeitenKopf.astro';
 import ErfahrungKarte from '../../components/ErfahrungKarte.astro';
 import { findeBereich, findeUnterkategorie, kriterienFuer, lederKriterien, zaehleStatus, type Status } from '../../data/alltag';
 import { sichtbareProdukte, sichtbareErfahrungen, datum } from '../../data/inhalte';
+import { brotkrumen as ldBrotkrumen, HERAUSGEBER, isoDatum, url } from '../../data/seo';
 
 export async function getStaticPaths() {
   const alle = await sichtbareProdukte();
@@ -38,10 +39,33 @@ const lederErfuellt = leder.filter((k) => k.status === 'gut').length;
 const erfahrungen = await sichtbareErfahrungen(eintrag.id);
 const teilenLink = `/erfahrung-teilen/?${new URLSearchParams({ produkt: d.name, marke: d.marke, bereich: d.bereich, seite: eintrag.id })}`;
 const reihenfolge: Status[] = ['gut', 'teilweise', 'fehlt', 'offen'];
+const daten = [
+  {
+    '@type': 'Product',
+    name: `${d.marke} ${d.name}`,
+    brand: { '@type': 'Brand', name: d.marke },
+    description: d.kurz,
+    material: d.material,
+    ...(unter ? { category: unter.name } : {}),
+    url: url(`/produkte/${eintrag.id}/`),
+    review: {
+      '@type': 'Review',
+      name: `${d.marke} ${d.name}: Wie nachhaltig?`,
+      author: HERAUSGEBER,
+      publisher: HERAUSGEBER,
+      datePublished: isoDatum(d.stand),
+      reviewBody: d.beschreibung,
+      ...(d.punkte !== undefined ? { reviewRating: { '@type': 'Rating', ratingValue: d.punkte, bestRating: 10, worstRating: 0 } } : {}),
+      ...(d.pluspunkte.length ? { positiveNotes: { '@type': 'ItemList', itemListElement: d.pluspunkte.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t })) } } : {}),
+      ...(d.minuspunkte.length ? { negativeNotes: { '@type': 'ItemList', itemListElement: d.minuspunkte.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t })) } } : {}),
+    },
+  },
+  ldBrotkrumen(brotkrumen.map((b, i) => (i === brotkrumen.length - 1 ? { name: `${d.marke} ${d.name}` } : b))),
+];
 const woerter: Record<Status, string> = { gut: 'erfüllt', teilweise: 'teilweise erfüllt', fehlt: 'fehlen', offen: 'offen' };
 ---
 
-<Base titel={`${d.marke} ${d.name}: Wie nachhaltig?`} beschreibung={d.beschreibung} weit>
+<Base titel={`${d.marke} ${d.name}: Wie nachhaltig?${d.punkte !== undefined ? ` ${d.punkte}/10 Punkte` : ''}`} beschreibung={d.beschreibung} weit daten={daten}>
   <SeitenKopf slot="kopf" farbe={farbe} brotkrumen={brotkrumen} rubrik={d.marke} titel={d.name} lead={d.kurz}>
     {d.entwurf && <p class="entwurf-banner"><strong>Entwurf:</strong> Diese Seite ist nur in der Vorschau sichtbar und noch nicht veröffentlicht.</p>}
     <dl class="fakten-zeile">

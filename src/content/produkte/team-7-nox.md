@@ -3,7 +3,7 @@ name: Esstisch nox
 marke: TEAM 7
 bereich: wohnen
 unterkategorie: esstische
-beschreibung: "TEAM 7 nox im Check: Massivholz mit Naturöl, Weißleim und Umweltzeichen, Holzteile nachbestellbar, aber sehr teuer und keine Rücknahme."
+beschreibung: "Esstisch TEAM 7 nox im Check: Massivholz mit Naturöl, Weißleim und Umweltzeichen, Holzteile nachbestellbar, aber sehr teuer und keine Rücknahme."
 kurz: "TEAM 7 baut in Österreich Tische aus europäischem Laubholz, geölt statt lackiert, vom eigenen Sägewerk bis zum fertigen Möbel. Holzteile kann man nachbestellen. Der nox kostet aber schnell über 5.000 €."
 material: "Massivholz (Eiche, Nussbaum, Erle, Kirsche, Buche u. a.) mit Naturöl aus Sojaöl und Bienenwachs, Weißleim, Gestellteile aus Stahl"
 preis: "Zum Beispiel 5.699 € für 200 x 90 cm in Wildnuss beim Händler (Dezember 2026)"

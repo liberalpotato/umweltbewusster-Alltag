@@ -3,7 +3,7 @@ name: D-Compose Socken (2er-Pack)
 marke: DillySocks
 bereich: kleidung
 unterkategorie: socken
-beschreibung: "DillySocks D-Compose im Check: laut Hersteller kompostierbar, Materialien mit C2C-Zertifikat, aber ohne Rücknahme und Anleitung."
+beschreibung: "Socken DillySocks D-Compose im Check: laut Hersteller kompostierbar, Materialien mit C2C-Zertifikat, aber ohne Rücknahme und Anleitung."
 kurz: "Socken aus mindestens 98 % Bio-Baumwolle, bei denen auch Polyester und Elasthan abbaubar sein sollen. Zwei der Materialien sind Cradle to Cradle zertifiziert, die Socke selbst steht nicht im offiziellen Register. Wie man sie kompostiert, erklärt DillySocks nicht, und eine Rücknahme gibt es nicht."
 material: "mind. 98 % Bio-Baumwolle, 1 % naNea (abbaubares Polyester von OceanSafe), 1 % ROICA™ (Elasthan)"
 preis: "17,90 € im 2er-Pack (8,95 € pro Paar), im Angebot 14,30 €"

@@ -3,7 +3,7 @@ name: MÖRBYLÅNGA Tisch
 marke: IKEA
 bereich: wohnen
 unterkategorie: esstische
-beschreibung: "IKEA MÖRBYLÅNGA im Check: Eichenfurnier auf Spanplatte mit Acryllack, 365 Tage Rückgabe, Rückkauf über Zweite Chance, aber kein Massivholz."
+beschreibung: "Esstisch IKEA MÖRBYLÅNGA im Check: Eichenfurnier auf Spanplatte mit Acryllack, 365 Tage Rückgabe, Rückkauf über Zweite Chance, aber kein Massivholz."
 kurz: "Der normale Esstisch zum Vergleich. Er sieht aus wie Eiche, die Platte ist aber Spanplatte mit Eichenfurnier und Acryllack. IKEA kauft Tische über „Zweite Chance“ gegen Gutschein zurück."
 material: "Platte: Spanplatte mit Eichenfurnier, Beize und getöntem Acryllack; Gestell: massive Eiche, Spanplatte, Eichenfurnier"
 preis: "599 € für 140 x 85 cm (Dezember 2026)"

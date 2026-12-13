@@ -3,7 +3,7 @@ name: Redmont Hemp T-Shirt
 marke: Vaude
 bereich: kleidung
 unterkategorie: t-shirts
-beschreibung: "Vaude Redmont Hemp im Check: Hanf, Grüner Knopf und Green Shape, aber eine Mischung mit Polyester, die in keinen Kreislauf passt."
+beschreibung: "T-Shirt Vaude Redmont Hemp im Check: Hanf, Grüner Knopf und Green Shape, aber eine Mischung mit Polyester, die in keinen Kreislauf passt."
 kurz: "Ein Shirt mit 55 % Hanf, dazu recyceltes Polyester und Lyocell. Vaude hat den Grünen Knopf und das eigene Label Green Shape. Die Mischung aus drei Fasern kann aber weder in die Natur zurück noch einfach recycelt werden."
 material: "55 % Hanf, 35 % recyceltes Polyester, 10 % Lyocell (TENCEL™)"
 preis: "34,99 €"

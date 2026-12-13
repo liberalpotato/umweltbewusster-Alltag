@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import Quellen from '../../components/Quellen.astro';
 import SeitenKopf from '../../components/SeitenKopf.astro';
 import { datum, lesezeit } from '../../data/inhalte';
+import { brotkrumen as ldBrotkrumen, HERAUSGEBER, isoDatum, url } from '../../data/seo';
 
 export async function getStaticPaths() {
   const alle = await getCollection('lexikon');
@@ -14,9 +15,30 @@ const { eintrag } = Astro.props;
 const { Content, headings } = await render(eintrag);
 const d = eintrag.data;
 const kapitel = headings.filter((h) => h.depth === 2);
+const daten = [
+  {
+    '@type': 'DefinedTerm',
+    name: d.begriff,
+    description: d.beschreibung,
+    url: url(`/lexikon/${eintrag.id}/`),
+    inDefinedTermSet: { '@type': 'DefinedTermSet', name: 'Lexikon: Umweltbewusster Alltag', url: url('/lexikon/') },
+  },
+  {
+    '@type': 'Article',
+    headline: d.begriff,
+    description: d.beschreibung,
+    inLanguage: 'de-DE',
+    dateModified: isoDatum(d.stand),
+    author: { '@type': 'Person', name: 'Florian', url: url('/ueber/') },
+    publisher: HERAUSGEBER,
+    mainEntityOfPage: url(`/lexikon/${eintrag.id}/`),
+    citation: d.quellen.map((q) => q.url),
+  },
+  ldBrotkrumen([{ name: 'Lexikon', href: '/lexikon/' }, { name: d.begriff }]),
+];
 ---
 
-<Base titel={d.begriff} beschreibung={d.beschreibung} weit lesefortschritt>
+<Base titel={`${d.begriff} einfach erklärt`} beschreibung={d.beschreibung} weit lesefortschritt daten={daten} ogTyp="article">
   <SeitenKopf slot="kopf" farbe="himmel" rubrik="Lexikon" rubrikLink="/lexikon/" titel={d.begriff} lead={d.beschreibung} bild={d.titelbild} bildAlt={d.titelbildAlt}>
     <p class="autor-zeile">
       <span class="autor-bild" aria-hidden="true">F</span>

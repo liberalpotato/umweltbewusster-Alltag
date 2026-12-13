@@ -3,7 +3,7 @@ name: Einzelsofa Lana
 marke: Grüne Erde
 bereich: wohnen
 unterkategorie: sofas
-beschreibung: "Grüne Erde Lana im Check: ohne Schaum, Metall und Kunstfaser, Bezug aus Schurwolle, 20 Jahre Garantie auf Holz, aber teuer und keine Rücknahme."
+beschreibung: "Sofa Grüne Erde Lana im Check: ohne Schaum, Metall und Kunstfaser, Bezug aus Schurwolle, 20 Jahre Garantie auf Holz, aber teuer und keine Rücknahme."
 kurz: "Grüne Erde baut Sofas ganz ohne Schaumstoff, Metallfedern und Kunstfasern: Massivholz, Naturlatex, Kokoslatex und Schafwolle. Auf das Holz gibt es 20 Jahre Garantie, auf das Polster zehn. Eine Rücknahme gibt es nicht."
 material: "Gestell aus mitteleuropäischem Massivholz, Polster aus Naturlatex, Kokoslatex und Schafschurwolle, Bezug aus Schurwolle (IVN NATURTEXTIL BEST), ohne Metallfedern"
 preis: "2.998 € (160 x 95 cm, österreichischer Shop, Dezember 2026)"

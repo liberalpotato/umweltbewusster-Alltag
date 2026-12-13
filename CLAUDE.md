@@ -54,6 +54,15 @@ Längere Ratgeber und Lexikon-Einträge nie als reinen Fließtext (Florian, 2026
 - Magazin-Look „Modern und farbig“ (Florian, 2026-11-15): Jeder Bereich hat eine Erkennungsfarbe (`farbe` in `src/data/alltag.ts`), Überschriften in Bricolage Grotesque. Gilt für alle Seiten: Jede Seite beginnt mit `SeitenKopf` (farbiger Kopf, `slot="kopf"` in `Base`), Karten haben dunklen Rand mit versetztem Schatten.
 - Bilder nur mit geklärter Lizenz (eigene Fotos, freie Lizenz oder Erlaubnis), sonst eigene Illustration als SVG.
 
+## Für Google und KI-Suche schreiben (Florian, 2026-12-13)
+
+Gilt für alle Texte, auch künftige:
+
+- `beschreibung` nennt die Produktart und das Fazit, z. B. „Nackenkissen dormiente ERGOPILLO MED im Check: …“. Höchstens 160 Zeichen.
+- Lexikon: `beschreibung` beginnt mit einer Definition („Greenwashing heißt: …“). Ratgeber-Titel sind echte Suchfragen.
+- Die Antwort zuerst, dann die Begründung. Kurze, klare Sätze, die man einzeln zitieren kann, mit Zahl und Quelle.
+- Technisch erledigt die Seite den Rest: strukturierte Daten (JSON-LD, `src/data/seo.ts`), Kasten „Kurz gesagt“ auf jeder Kategorieseite und `/llms.txt` entstehen automatisch beim Build.
+
 ## Regeln für Produktseiten
 
 1. Die Punktzahl (`punkte`, 0 bis 10) vergibt nur Florian. Nie selbst eintragen; ohne Punktzahl zeigt die Seite „Bewertung folgt“.

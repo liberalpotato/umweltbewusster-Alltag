@@ -3,7 +3,7 @@ name: Local Wool Commuter
 marke: Doghammer
 bereich: kleidung
 unterkategorie: schuhe
-beschreibung: "Doghammer Local Wool Commuter im Check: Wolle vom Pommerschen Landschaf, Kork aus alten Weinkorken, Reparatur in Rosenheim."
+beschreibung: "Schuh Doghammer Local Wool Commuter im Check: Wolle vom Pommerschen Landschaf, Kork aus alten Weinkorken, Reparatur in Rosenheim."
 kurz: "Ein Woll-Sneaker aus Loden vom Pommerschen Landschaf, einer alten deutschen Rasse. Das Fußbett ist aus recycelten Weinkorken. Doghammer repariert in einer eigenen Werkstatt in Rosenheim. Woraus die Gummisohle genau besteht, gibt Doghammer nicht an."
 material: "Obermaterial Loden vom Pommerschen Landschaf (ungefärbt), herausnehmbares Kork-Fußbett aus recycelten Weinkorken, Gummi-Laufsohle (Zusammensetzung nicht angegeben)"
 preis: "UVP 159,95 €, bei Bergfreunde 137,56 € (November 2026)"

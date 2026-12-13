@@ -3,7 +3,7 @@ name: /29 Cotton Viking Patch T-Shirt
 marke: Norrøna
 bereich: kleidung
 unterkategorie: t-shirts
-beschreibung: "Norrøna /29 Cotton Viking Patch im Check: Bio-Baumwolle mit GOTS, 5 Jahre Garantie, genäht in Portugal, aber teuer und ohne Rücknahme."
+beschreibung: "T-Shirt Norrøna /29 Cotton Viking Patch im Check: Bio-Baumwolle mit GOTS, 5 Jahre Garantie, genäht in Portugal, aber teuer und ohne Rücknahme."
 kurz: "Ein Shirt aus 100 % Bio-Baumwolle vom norwegischen Outdoor-Hersteller Norrøna. Mit 5 Jahren Garantie hat es als einziges Shirt im Vergleich ein Haltbarkeitsversprechen. Eine Rücknahme gibt es nicht, und mit fast 55 € ist es teuer."
 material: "100 % Bio-Baumwolle (GOTS), 165 g/m²"
 preis: "54,95 €"

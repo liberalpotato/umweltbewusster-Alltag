@@ -10,12 +10,22 @@ interface Props {
   weit?: boolean;
   /** Zeigt oben einen Balken, der den Lesefortschritt anzeigt (für Beiträge). */
   lesefortschritt?: boolean;
+  /** Strukturierte Daten (JSON-LD) für Suchmaschinen und KI-Suche, siehe src/data/seo.ts. */
+  daten?: Record<string, unknown>[];
+  /** og:type, z. B. 'article' für Ratgeber und Lexikon. */
+  ogTyp?: string;
 }
 
-const { titel, beschreibung, weit = false, lesefortschritt = false } = Astro.props;
+const { titel, beschreibung, weit = false, lesefortschritt = false, daten = [], ogTyp = 'website' } = Astro.props;
 const seitenTitel = titel === 'Umweltbewusster Alltag' ? titel : `${titel} | Umweltbewusster Alltag`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const pfad = Astro.url.pathname;
+const jsonLd = [
+  ...(pfad === '/'
+    ? [{ '@type': 'WebSite', name: 'Umweltbewusster Alltag', url: `${Astro.site}`, inLanguage: 'de-DE', description: beschreibung }]
+    : []),
+  ...daten,
+];
 
 const navigation = [
   { href: '/alltag/', name: 'Alltagsgegenstände', kurz: 'Alltag', aktiv: pfad.startsWith('/alltag/') || pfad.startsWith('/produkte/') },
@@ -40,9 +50,11 @@ const navigation = [
     <meta name="theme-color" content="#101512" media="(prefers-color-scheme: dark)" />
     <meta property="og:title" content={seitenTitel} />
     <meta property="og:description" content={beschreibung} />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogTyp} />
+    <meta property="og:site_name" content="Umweltbewusster Alltag" />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content="de_DE" />
+    {jsonLd.length > 0 && <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': jsonLd })} />}
   </head>
   <body>
     <a class="sprung" href="#inhalt">Zum Inhalt springen</a>

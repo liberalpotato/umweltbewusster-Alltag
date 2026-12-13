@@ -3,7 +3,7 @@ name: Schallzahnbürste
 marke: SURI
 bereich: bad-koerperpflege
 unterkategorie: elektrische-zahnbuersten
-beschreibung: "SURI im Check: Alu-Griff, Köpfe aus Maisstärke und Rizinus, Reparatur durch den Hersteller. Aber Akku nicht selbst tauschbar, Kopf-Rücknahme nur in UK und USA."
+beschreibung: "Schallzahnbürste SURI im Check: Alu-Griff, Köpfe aus Maisstärke und Rizinus, Reparatur beim Hersteller. Akku nicht selbst tauschbar, Kopf-Rücknahme nur UK/USA."
 kurz: "Meine eigene Zahnbürste und mein Favorit. SURI aus London will die nachhaltige Alternative zu den großen Marken sein. Der Griff ist aus Aluminium, die Köpfe aus Pflanzenmaterial. SURI repariert defekte Zahnbürsten selbst und gibt sie aufbereitet weiter. Die kostenlose Rücknahme der Köpfe gibt es aber nur in Großbritannien und den USA."
 material: "Griff Aluminium, Köpfe aus Maisstärke, Borsten auf Rizinusöl-Basis, Kupferklammer, Lithium-Akku"
 preis: "85 €, 3 Bürstenköpfe 17,35 €, Versand nach Deutschland 10 £ (trysuri.com, November 2026)"
