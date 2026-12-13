@@ -408,11 +408,42 @@ export const alltagsBereiche: AlltagsBereich[] = [
   {
     slug: 'garten',
     name: 'Garten & Balkon',
-    beschreibung: 'Rasenmäher, Werkzeug, Erde und Pflanzen.',
+    beschreibung: 'Rasenmäher, Mähroboter, Werkzeug, Erde und Pflanzen.',
     icon: 'garten',
     farbe: 'mint',
-    aktiv: false,
-    unterkategorien: [],
+    aktiv: true,
+    unterkategorien: [
+      {
+        slug: 'rasenmaeher',
+        name: 'Rasenmäher',
+        wunsch: {
+          text: 'Am wichtigsten ist, dass der Mäher den Rasen sauber schneidet und dir die Arbeit abnimmt, viele Jahre hält und sich bei einem Defekt gut reparieren lässt, zum Beispiel vom Fachhändler um die Ecke. Ideal ist gemähter Rasen als Dienstleistung: Du zahlst fürs Mähen, nicht für das Gerät.',
+          schritte: [
+            'Das Gerät bleibt Eigentum des Herstellers oder Händlers. Du bekommst gemähten Rasen und keine Maschine in der Garage.',
+            'Der Anbieter wartet, schärft und repariert vor Ort oder in der Nähe und ersetzt defekte Teile schnell.',
+            'Akkus und Motoren sind so gebaut, dass sie getauscht, aufbereitet und am Ende in den technischen Kreislauf zurückgeführt werden. Metall, Kunststoff und Akkuzellen trennt der Hersteller sauber.',
+            'Das Gerät ist leise und stößt keine Abgase aus.',
+            'Der Hersteller macht offen, welche Kosten der Mäher der Allgemeinheit aufbürdet: CO₂ aus Herstellung und Strom, Rohstoffe für Akkus, Lärm und Abgase. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+      {
+        slug: 'maehroboter',
+        name: 'Mähroboter',
+        wunsch: {
+          text: 'Ein Mähroboter ist nur dann ein Gewinn, wenn er dir wirklich Arbeit abnimmt. Deshalb ist die beste Lösung gemähter Rasen als Dienstleistung: Ein Anbieter richtet den Roboter für dich ein, wartet ihn und zahlt am besten auch den Strom. Er stellt sich auf dein Leben im Garten ein, nicht umgekehrt.',
+          schritte: [
+            'Du zahlst für gemähten Rasen. Der Roboter bleibt Eigentum des Anbieters.',
+            'Der Anbieter richtet den Roboter nach deinen Wünschen ein: Mähzeiten, Zonen und was im Garten steht. Baust du etwas auf, zum Beispiel ein Trampolin oder ein Beet, passt er die Karte an.',
+            'Der Anbieter übernimmt Wartung, Messerwechsel und Winterlager, repariert schnell und ersetzt den Roboter bei einem Defekt. Den Strom zahlt am besten er.',
+            'Auf Wunsch übernimmt er auch weitere Pflege, zum Beispiel Vertikutieren, Düngen oder Moos. Nur gemähter Rasen ist aber auch in Ordnung.',
+            'Der Roboter schützt Igel und andere Tiere nachweislich, belegt durch einen unabhängigen Test, und mäht nur bei Tageslicht.',
+            'Am Ende bereitet der Anbieter den Roboter auf. Akku und Teile gehen in den technischen Kreislauf.',
+            'Der Anbieter macht offen, welche Kosten der Roboter der Allgemeinheit aufbürdet: CO₂ aus Herstellung und Strom, Rohstoffe für Akkus, Lärm und verletzte Wildtiere. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+    ],
   },
   {
     slug: 'freizeit-reisen',
@@ -611,6 +642,23 @@ export const kriterienWaschmaschine = [
 ] as const;
 
 /**
+ * Kriterien für Rasenmäher und Mähroboter (Florian, 2026-12-13), nach seiner Regel für Haushaltsgeräte:
+ * Am wichtigsten sind, wie gut das Gerät seinen Job macht und entlastet, wie lange es hält
+ * und ob es sich gut reparieren lässt (z. B. vom Fachhändler). Claude hat die Liste vorgeschlagen.
+ */
+export const kriterienRasen = [
+  { key: 'funktion', name: 'Mähleistung & Entlastung', frage: 'Mäht das Gerät den Rasen sauber? Nimmt es dir die Arbeit ab, und was bleibt trotzdem an dir hängen, zum Beispiel Aufsammeln oder der Rand?' },
+  { key: 'aufwand', name: 'Einrichtung & Betreuung', frage: 'Wie viel Arbeit machen Einrichten, Wartung und Winterlager? Übernimmt das jemand für dich?' },
+  { key: 'haltbarkeit', name: 'Haltbarkeit', frage: 'Wie lange hält das Gerät? Gibt es Garantie oder einen unabhängigen Dauertest?' },
+  { key: 'reparatur', name: 'Reparatur & Ersatzteile', frage: 'Lässt sich das Gerät gut reparieren, zum Beispiel vom Fachhändler oder einer Werkstatt? Wie lange gibt es Ersatzteile?' },
+  { key: 'eigentum', name: 'Eigentum & Rücknahme', frage: 'Bleibt das Gerät Eigentum des Anbieters? Nimmt der Hersteller es zurück, bereitet es auf und gibt es weiter?' },
+  { key: 'tiere', name: 'Tiere, Lärm & Abgase', frage: 'Schützt das Gerät Igel und andere Tiere, belegt durch einen unabhängigen Test? Wie laut ist es, und stößt es Abgase aus?' },
+  { key: 'verbrauch', name: 'Strom, Akku & Kraftstoff', frage: 'Was verbraucht das Gerät, und wer bezahlt es? Wie belastend ist der Akku?' },
+  { key: 'klima', name: 'Klima & Umweltkosten', frage: 'Wie viel CO₂ verursacht das Unternehmen, auch bei der Herstellung? Welche weiteren Umweltkosten entstehen, zum Beispiel für Akku-Rohstoffe? Nennt der Hersteller sie und trägt er sie selbst?' },
+  { key: 'preis', name: 'Preis pro Nutzungsjahr', frage: 'Was kostet das Gerät pro Jahr Nutzung, verglichen mit einem günstigen Mäher aus dem Baumarkt?' },
+] as const;
+
+/**
  * Kriterien für Besteck (2026-12-13). Claude hat sie vorgeschlagen.
  * Florian: Wichtig sind Haltbarkeit, Aussehen, Preis und Funktion, und es muss für Verbraucher einfach sein.
  */
@@ -633,6 +681,7 @@ export function kriterienBereich(bereich: string) {
   if (bereich === 'haushalt-putzen') return kriterienSpuelmittel;
   if (bereich === 'schlafen') return kriterienKissen;
   if (bereich === 'haushaltsgeraete') return kriterienWaschmaschine;
+  if (bereich === 'garten') return kriterienRasen;
   if (bereich === 'kueche') return kriterienBesteck;
   return [];
 }
