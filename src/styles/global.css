@@ -428,6 +428,7 @@ th { background: var(--flaeche); }
 .kreislauf-svg.tech .pfeil-spitze { fill: var(--tech); }
 
 .grafik-bild svg { display: block; width: 100%; height: auto; }
+.grafik-bild img { display: block; width: 100%; height: auto; border-radius: 10px; }
 .grafik-bild figcaption { margin-top: 0.6rem; font-size: 0.85rem; line-height: 1.45; color: var(--text-leise); }
 
 /* =====================================================================

@@ -12,6 +12,9 @@ shop:
   url: https://www.miele.de/product/12703540/w1-waschmaschine-frontlader-wwa120-wcs-8kg-active
 punkte: 7
 kriterien:
+  funktion:
+    status: teilweise
+    text: "Die Waschleistung ist in Verbrauchertests geprüft (zum Beispiel Which? und Test-Achats), die Ergebnisse sind aber nicht frei zugänglich. Die einfachste Miele: keine automatische Dosierung, im Eco-Programm lässt sich die Temperatur nicht wählen."
   eigentum:
     status: fehlt
     text: "Du kaufst die Maschine, sie gehört dir. Miele vermietet keine Waschmaschinen, im Abo gibt es nur Waschmittel. Eine eigene Rücknahme oder Aufbereitung alter Geräte durch Miele habe ich nicht gefunden."
@@ -44,6 +47,12 @@ minuspunkte:
 entwurf: false
 stand: 2026-12-13
 quellen:
+  - titel: "Which?: Miele WWA120 WCS"
+    url: https://www.which.co.uk/reviews/washing-machines/miele-wwa120-wcs
+    hinweis: "Getestet seit Mai 2025, Ergebnisse nur für Mitglieder"
+  - titel: "testberichte.de: Miele WWA120 WCS"
+    url: https://www.testberichte.de/heim-garten/miele-wwa-120-wcs-waschmaschine.html
+    hinweis: "Keine Temperaturwahl im Eco-Programm"
   - titel: "Miele: W1 WWA120 WCS 8 kg Active"
     url: https://www.miele.de/product/12703540/w1-waschmaschine-frontlader-wwa120-wcs-8kg-active
     hinweis: "899 €, A (-10 %), 43 kWh/100 Zyklen, 48 l/Zyklus, abgerufen am 13.12.2026"

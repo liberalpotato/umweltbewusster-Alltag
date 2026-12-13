@@ -32,8 +32,34 @@ export const alltagsBereiche: AlltagsBereich[] = [
     farbe: 'beere',
     aktiv: true,
     unterkategorien: [
-      { slug: 'unterwaesche', name: 'Unterwäsche' },
-      { slug: 'socken', name: 'Socken' },
+      {
+        slug: 'unterwaesche',
+        name: 'Unterwäsche',
+        wunsch: {
+          text: 'Unterwäsche ist ein Verschleißteil, und reparieren will sie niemand. Die ideale Unterhose hält trotzdem lange, trägt sich angenehm und ist so gebaut, dass am Ende jedes Teil in einen Kreislauf kommt. Der Hersteller erklärt offen, wie das funktioniert.',
+          schritte: [
+            'Du trägst eine bequeme Unterhose, die lange hält.',
+            'Stoff und Gummibund lassen sich trennen: Der Stoff gehört in den biologischen Kreislauf, der Bund in den technischen, oder beides ist aus einem Material, das sich wieder zu neuer Unterwäsche verarbeiten lässt.',
+            'Ist sie verschlissen, nimmt der Hersteller sie zurück.',
+            'Der Hersteller erklärt, was daraus wird: neue Unterwäsche aus dem alten Garn oder guter Kompost.',
+            'Der Hersteller macht offen, welche Kosten die Unterhose der Allgemeinheit aufbürdet: CO₂, Wasserverbrauch beim Anbau, Giftstoffe aus Färben und Ausrüsten und Mikroplastik aus Elasthan und Kunstfasern beim Waschen. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+      {
+        slug: 'socken',
+        name: 'Socken',
+        wunsch: {
+          text: 'Socken nutzen sich schnell ab, und beim Tragen und Waschen reiben sie Fasern ab. Die ideale Socke hält lange und besteht nur aus Fasern, die in der Natur unschädlich abgebaut werden. Am Ende macht der Hersteller daraus neue Socken oder guten Kompost und erklärt offen, wie.',
+          schritte: [
+            'Du trägst eine bequeme Socke, die an Ferse und Spitze lange hält.',
+            'Abrieb beim Tragen und Waschen schadet nicht, weil alle Fasern biologisch abbaubar sind. Gefärbt wird ohne Schadstoffe, oder die Socke bleibt naturfarben.',
+            'Ist sie verschlissen, nimmt der Hersteller sie zurück.',
+            'Der Hersteller spinnt aus alten Socken neues Garn für neue Socken. Geht das nicht, kommt das Material nachweisbar in guten Kompost.',
+            'Der Hersteller macht offen, welche Kosten die Socke der Allgemeinheit aufbürdet: CO₂, Wasserverbrauch, Giftstoffe aus dem Färben und Mikroplastik aus Polyamid und Elasthan. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
       {
         slug: 't-shirts',
         name: 'T-Shirts',
@@ -357,11 +383,27 @@ export const alltagsBereiche: AlltagsBereich[] = [
   {
     slug: 'kueche',
     name: 'Küche',
-    beschreibung: 'Geschirr, Flaschen, Vorratsdosen und Küchengeräte.',
+    beschreibung: 'Besteck, Geschirr, Flaschen, Vorratsdosen und Küchengeräte.',
     icon: 'kueche',
     farbe: 'sonne',
-    aktiv: false,
-    unterkategorien: [],
+    aktiv: true,
+    unterkategorien: [
+      {
+        slug: 'besteck',
+        name: 'Besteck',
+        wunsch: {
+          text: 'Das Wichtigste zuerst: Das Besteck liegt gut in der Hand, schneidet, sieht schön aus und hält ein Leben lang. Die meisten geben Besteck nicht ab, weil es kaputt ist, sondern weil ihnen das Aussehen nicht mehr gefällt. Ideal ist deshalb ein Hersteller, der es zurücknimmt, aufbereitet und als „refurbished“ weiterverkauft.',
+          schritte: [
+            'Das Besteck gibt keine Schadstoffe ab, und es gibt eine Variante ohne Nickel für Allergiker. Keine Beschichtung löst sich ab.',
+            'Es hält ein Leben lang und sieht auch nach Jahren gut aus. Fehlende Teile kaufst du jahrzehntelang nach.',
+            'Gefällt dir dein Besteck nicht mehr, schickst du es einfach zurück und bekommst dafür einen Anreiz, zum Beispiel eine Gutschrift auf neues Besteck.',
+            'Der Hersteller schleift die Messer nach, poliert Kratzer weg und verkauft das Besteck als „refurbished“ weiter. WMF Second Life macht das schon, bisher aber nur für Gastronomie.',
+            'Was nicht mehr geht, schmilzt er zu neuem Besteck ein, mit Ökostrom und möglichst viel Schrott. Edelstahl lässt sich ohne Verbundteile beliebig oft recyceln.',
+            'Der Hersteller macht offen, welche Kosten das Besteck der Allgemeinheit aufbürdet: CO₂ aus der Stahlherstellung, Giftstoffe aus dem Abbau von Nickel und Chrom und Energie fürs Polieren. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+    ],
   },
   {
     slug: 'garten',
@@ -585,12 +627,14 @@ export const kriterienBezug = [
 
 /**
  * Kriterien für Waschmaschinen (2026-12-13). Claude hat sie vorgeschlagen, Florian hat zugestimmt.
- * Am wichtigsten: Der Hersteller bleibt Eigentümer (Waschen als Dienstleistung).
+ * Florian (2026-12-13): Bei Haushaltsgeräten zählt vor allem, wie gut sie ihren Job machen und entlasten,
+ * wie lange sie halten und ob es bei einem Defekt eine gute Lösung gibt. Ideal: Hersteller bleibt Eigentümer.
  */
 export const kriterienWaschmaschine = [
+  { key: 'funktion', name: 'Waschleistung & Entlastung', frage: 'Wäscht die Maschine sauber, und wie sehr nimmt sie dir Arbeit ab, zum Beispiel mit automatischer Dosierung oder einem Service, der sich um alles kümmert?' },
   { key: 'eigentum', name: 'Eigentum & Rücknahme', frage: 'Bleibt die Maschine Eigentum des Herstellers? Holt er sie zurück, bereitet sie auf und gibt sie weiter?' },
   { key: 'haltbarkeit', name: 'Haltbarkeit', frage: 'Wie lange hält die Maschine? Gibt es einen unabhängigen Dauertest oder eine lange Garantie?' },
-  { key: 'reparatur', name: 'Reparatur & Ersatzteile', frage: 'Wie lange gibt es Ersatzteile, was kosten sie, und gibt es Reparaturanleitungen?' },
+  { key: 'reparatur', name: 'Reparatur & Ersatzteile', frage: 'Findet sich bei einem Defekt eine gute Lösung, auch durch einen Handwerker für Haushaltsgeräte? Wie lange gibt es Ersatzteile, was kosten sie, und gibt es Reparaturanleitungen?' },
   { key: 'verbrauch', name: 'Strom & Wasser', frage: 'Wie viel Strom und Wasser braucht die Maschine, und wer bezahlt sie?' },
   { key: 'klima', name: 'Klima & Umweltkosten', frage: 'Wie viel CO₂ verursacht das Unternehmen, auch bei der Herstellung? Welche weiteren Umweltkosten entstehen, zum Beispiel Wasser, Elektroschrott oder Mikroplastik aus der Wäsche?' },
   { key: 'transparenz', name: 'Transparenz', frage: 'Erklärt der Anbieter offen, was mit der Maschine nach der Nutzung passiert und wie er repariert?' },
@@ -614,6 +658,20 @@ export const kriterienRasen = [
   { key: 'preis', name: 'Preis pro Nutzungsjahr', frage: 'Was kostet das Gerät pro Jahr Nutzung, verglichen mit einem günstigen Mäher aus dem Baumarkt?' },
 ] as const;
 
+/**
+ * Kriterien für Besteck (2026-12-13). Claude hat sie vorgeschlagen.
+ * Florian: Wichtig sind Haltbarkeit, Aussehen, Preis und Funktion, und es muss für Verbraucher einfach sein.
+ */
+export const kriterienBesteck = [
+  { key: 'funktion', name: 'Funktion', frage: 'Schneiden die Messer, liegt das Besteck gut in der Hand, und ist es spülmaschinenfest?' },
+  { key: 'haltbarkeit', name: 'Haltbarkeit', frage: 'Hält das Besteck ein Leben lang? Gibt es Garantie oder Nachkauf einzelner Teile?' },
+  { key: 'aussehen', name: 'Aussehen', frage: 'Gefällt das Design auch in zehn Jahren noch? Das ist der häufigste Grund, Besteck auszutauschen.' },
+  { key: 'preis', name: 'Preis', frage: 'Was kostet ein Gedeck (Messer, Gabel, Löffel, Teelöffel) im Vergleich zu IKEA?' },
+  { key: 'gesundheit', name: 'Gesundheit', frage: 'Enthält der Stahl Nickel? Gibt es eine Beschichtung, die sich ablösen kann?' },
+  { key: 'kreislauf', name: 'Kreislauf & Rücknahme', frage: 'Nimmt der Hersteller Besteck zurück, bereitet es auf und verkauft es als „refurbished“? Kommt das Material in einen Kreislauf?' },
+  { key: 'klima', name: 'Klima & externe Kosten', frage: 'Wie viel CO₂ steckt im Besteck, zum Beispiel durch den Anteil an Schrott im Stahl? Welche weiteren Kosten trägt die Allgemeinheit? Nennt der Hersteller sie, senkt er sie, trägt er sie selbst?' },
+] as const;
+
 /** Die Kriterien eines Bereichs (alle, ohne Ausnahmen für Unterkategorien). */
 export function kriterienBereich(bereich: string) {
   // Rucksäcke bewertet Florian wie Kleidung (2026-11-29).
@@ -624,6 +682,7 @@ export function kriterienBereich(bereich: string) {
   if (bereich === 'schlafen') return kriterienKissen;
   if (bereich === 'haushaltsgeraete') return kriterienWaschmaschine;
   if (bereich === 'garten') return kriterienRasen;
+  if (bereich === 'kueche') return kriterienBesteck;
   return [];
 }
 

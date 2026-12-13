@@ -12,6 +12,9 @@ shop:
   url: https://www.coolblue.de/produkt/979430/beko-b5wf69410w.html
 punkte: 5
 kriterien:
+  funktion:
+    status: gut
+    text: "Bei Stiftung Warentest insgesamt „gut“ (2,1) laut Beko. Beko wirbt mit 24 Fleckenarten, die die Maschine entfernt (Herstellerangabe). Eine automatische Dosierung hat sie nicht."
   eigentum:
     status: fehlt
     text: "Du kaufst die Maschine. Eine Miete oder Rücknahme durch Beko gibt es in Deutschland nicht, Beko verkauft nicht einmal selbst online. Laut Beko haben eigene Aufbereitungszentren 2025 weltweit über 148.000 Geräte wieder in den Markt gebracht (Herstellerangabe)."
@@ -44,6 +47,9 @@ minuspunkte:
 entwurf: false
 stand: 2026-12-13
 quellen:
+  - titel: "Beko: Stiftung-Warentest-Produkte"
+    url: https://www.beko.com/de-de/stiftung-warentest-produkte
+    hinweis: "24 Fleckenarten (Herstellerangabe)"
   - titel: "Beko: Waschmaschine B5WF69410W"
     url: https://www.beko.com/de-de/produkte/freistehende-waschmaschinen/freistehende-waschmaschine-9-kg-1400-u-min-b5wf69410w
     hinweis: "Energieklasse A, 49 kWh/100 Zyklen, 49 l/Zyklus, 10 Jahre Motorgarantie, kein Online-Händler bei Beko, abgerufen am 13.12.2026"

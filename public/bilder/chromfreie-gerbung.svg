@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360">
+<circle cx="200" cy="180" r="140" fill="#ff8a3d"/>
+<circle cx="58" cy="72" r="15" fill="#3ccf91"/>
+<circle cx="348" cy="296" r="13" fill="#6c4ee0"/>
+<g stroke="#2a1a14" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 150 Q120 120 170 140 Q220 120 250 160 Q260 220 230 270 Q170 290 120 270 Q70 230 80 150 Z" fill="#c8235f" fill-opacity="0.85"/>
+<path d="M280 110 L310 100 L330 280 L300 290 Z" fill="#ff8a3d"/><path d="M290 140 L315 135 M295 190 L320 185 M300 240 L325 235" stroke-width="4"/>
+<path d="M290 90 Q320 50 350 70 Q330 100 290 90 Z" fill="#3ccf91"/>
+<circle cx="110" cy="90" r="34" fill="#ffffff"/><path d="M86 66 L134 114" stroke="#c8235f" stroke-width="8"/>
+</g>
+<text x="110" y="98" font-family="sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#2a1a14">Cr</text>
+</svg>

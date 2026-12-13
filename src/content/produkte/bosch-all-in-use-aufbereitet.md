@@ -12,6 +12,9 @@ shop:
   url: https://www.all-in-plus.com/de-de
 punkte: 8
 kriterien:
+  funktion:
+    status: teilweise
+    text: "Wie gut die Maschine wäscht, hängt vom Modell ab, das du bekommst. Bosch-Maschinen schneiden bei Stiftung Warentest meist „gut“ ab (Herstellerangabe). Dafür nimmt dir Bosch viel Arbeit ab: Lieferung, Anschluss und jede Reparatur sind inklusive."
   eigentum:
     status: gut
     text: "Die Maschine bleibt Eigentum von Bosch und wird schon zum zweiten Mal genutzt. Vertragspartner ist die BSH Hausgeräte GmbH. Am Ende holt Bosch die Maschine ab, bereitet sie erneut auf oder recycelt sie. Laut Bosch werden 91 % der zurückgegebenen Großgeräte aufbereitet (Herstellerangabe)."
