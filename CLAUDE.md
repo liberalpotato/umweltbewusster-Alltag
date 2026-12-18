@@ -25,6 +25,16 @@ Besucher schicken über `/erfahrung-teilen/` (Netlify Forms, Formular `erfahrung
 4. Datei nach `src/content/erfahrungen/_vorlage.md` anlegen. Kontaktdaten (E-Mail/Handy) nie ins Repo schreiben. `zusage: true` und `entwurf: false` erst, wenn Florian die Zustimmung der Person bestätigt.
 5. Berichte gesammelt als einen PR veröffentlichen (Netlify-Credits sparen). Gibt es eine passende Produktseite, `produktSeite` setzen. Leserberichte vergeben keine Punkte.
 
+## Funde aus dem Alltag per Foto (Florian, 2026-12-18)
+
+Florian fotografiert Gegenstände mit Nachhaltigkeitsversprechen (z. B. Kosmetik im Bad) und schickt Foto, optional mit kurzem Text. Daraus entsteht ein Eintrag in `src/content/funde/<marke-produkt>.md` (Vorlage `_vorlage.md`), sichtbar unter /funde/ und auf der Bereichsseite. Kein neuer Ratgeber pro Gegenstand. Gezeigt werden Greenwashing-Beispiele UND wirklich nachhaltige.
+
+1. Foto ansehen, Produkt, Marke, alle Siegel und Aussagen auf der Verpackung ablesen. Bereich aus `src/data/alltag.ts` wählen, `kategorie` frei (gleiche Dinge gleich schreiben). Passt kein Bereich, Florian einen neuen vorschlagen.
+2. Jede Aussage einzeln unter `aussagen`: `art` siegel oder werbeaussage, `status` gut/teilweise/fehlt, Text mit Quelle. Bei Siegeln: Wer vergibt es, was wird wirklich geprüft (Siegel-Kriterien öffnen). Die Quellseiten müssen tatsächlich geöffnet worden sein.
+3. `einstufung`: greenwashing, gemischt oder nachhaltig. Das ist ein Vorschlag, bis Florian bestätigt; `entwurf: true` bleibt bis dahin. Nicht belegbare Aussagen sind `fehlt`, nie „offen“. Fehlt etwas, erst recherchieren, dann Florian gezielt fragen.
+4. Fotos: nur Florians eigene, ohne Personen, freigestellt mit `werkzeuge/freistellen.py` nach `public/funde/`; Siegel müssen lesbar bleiben. Seine Beobachtungen in der Ich-Form im Feld `florian`.
+5. Mehrere Funde gesammelt als ein PR veröffentlichen (Netlify-Credits). Keine Punkte, nur die Einstufung.
+
 ## Bevor ein Text entsteht
 
 Vor jedem Text, der veröffentlicht werden soll, Florian fragen, was ihm bei genau diesem Thema wichtig ist. Erst danach schreiben.

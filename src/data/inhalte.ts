@@ -54,3 +54,20 @@ export function lesezeit(text: string | undefined): number {
   const woerter = ohneHtml.split(/\s+/).filter(Boolean).length;
   return Math.max(1, Math.round(woerter / 200));
 }
+
+/** Alle sichtbaren Funde aus dem Alltag, neueste zuerst. */
+export async function sichtbareFunde() {
+  const alle = await getCollection('funde', ({ data }) => zeigeEntwuerfe || !data.entwurf);
+  return alle.sort((a, b) => b.data.stand.getTime() - a.data.stand.getTime());
+}
+
+export const einstufungen = {
+  greenwashing: { name: 'Greenwashing', status: 'fehlt', kurz: 'Die Versprechen halten nicht.' },
+  gemischt: { name: 'Teils echt, teils Werbung', status: 'teilweise', kurz: 'Einiges ist belegt, anderes nur Werbung.' },
+  nachhaltig: { name: 'Wirklich nachhaltig', status: 'gut', kurz: 'Die Versprechen sind belegt.' },
+} as const;
+
+export const aussagenWort = {
+  siegel: { gut: 'Aussagekräftiges Siegel', teilweise: 'Echtes Siegel, schwacher Anspruch', fehlt: 'Siegel ohne Aussagekraft' },
+  werbeaussage: { gut: 'Belegt', teilweise: 'Nur teilweise belegt', fehlt: 'Nicht belegt oder irreführend' },
+} as const;

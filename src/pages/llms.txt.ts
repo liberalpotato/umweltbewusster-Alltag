@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { alltagsBereiche } from '../data/alltag';
-import { sichtbareProdukte, veroeffentlichteRatgeber } from '../data/inhalte';
+import { sichtbareProdukte, veroeffentlichteRatgeber, sichtbareFunde, einstufungen } from '../data/inhalte';
 import { url } from '../data/seo';
 
 /**
@@ -11,6 +11,7 @@ import { url } from '../data/seo';
 export const GET: APIRoute = async () => {
   const produkte = await sichtbareProdukte();
   const ratgeber = await veroeffentlichteRatgeber();
+  const funde = await sichtbareFunde();
   const lexikon = (await getCollection('lexikon')).sort((a, b) => a.data.begriff.localeCompare(b.data.begriff, 'de'));
   const z: string[] = [
     '# Umweltbewusster Alltag',
@@ -31,6 +32,11 @@ export const GET: APIRoute = async () => {
       }
       z.push('');
     }
+  }
+  if (funde.length) {
+    z.push('## Funde aus dem Alltag (Greenwashing-Check)', '', `- [Alle Funde](${url('/funde/')})`);
+    for (const f of funde) z.push(`- [${f.data.marke} ${f.data.name} (${einstufungen[f.data.einstufung].name})](${url(`/funde/${f.id}/`)}): ${f.data.beschreibung}`);
+    z.push('');
   }
   if (ratgeber.length) {
     z.push('## Ratgeber', '');

@@ -1,0 +1,108 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import SeitenKopf from '../../components/SeitenKopf.astro';
+import StatusChip from '../../components/StatusChip.astro';
+import Quellen from '../../components/Quellen.astro';
+import { findeBereich } from '../../data/alltag';
+import { sichtbareFunde, einstufungen, aussagenWort, datum } from '../../data/inhalte';
+import { brotkrumen as ldBrotkrumen, HERAUSGEBER, isoDatum, url } from '../../data/seo';
+
+export async function getStaticPaths() {
+  const alle = await sichtbareFunde();
+  return alle.map((eintrag) => ({ params: { id: eintrag.id }, props: { eintrag } }));
+}
+
+const { eintrag } = Astro.props;
+const d = eintrag.data;
+const { Content } = await render(eintrag);
+const hatText = (eintrag.body ?? '').trim().length > 0;
+const bereich = findeBereich(d.bereich);
+const farbe = bereich?.farbe ?? 'mint';
+const e = einstufungen[d.einstufung];
+const brotkrumen = [{ name: 'Funde', href: '/funde/' }, { name: `${d.marke} ${d.name}` }];
+const daten = [
+  {
+    '@type': 'Review',
+    name: `${d.marke} ${d.name}: ${e.name}`,
+    itemReviewed: { '@type': 'Product', name: `${d.marke} ${d.name}`, brand: { '@type': 'Brand', name: d.marke }, category: d.kategorie },
+    author: HERAUSGEBER,
+    publisher: HERAUSGEBER,
+    datePublished: isoDatum(d.stand),
+    reviewBody: d.kurz,
+    url: url(`/funde/${eintrag.id}/`),
+  },
+  ldBrotkrumen(brotkrumen),
+];
+---
+
+<Base titel={`${d.marke} ${d.name}: ${e.name}?`} beschreibung={d.beschreibung} weit daten={daten}>
+  <SeitenKopf slot="kopf" farbe={farbe} brotkrumen={brotkrumen} rubrik={`${d.marke} · ${d.kategorie}`} titel={d.name} lead={d.kurz}>
+    {d.entwurf && <p class="entwurf-banner"><strong>Entwurf:</strong> Diese Seite ist nur in der Vorschau sichtbar und noch nicht veröffentlicht.</p>}
+    <dl class="fakten-zeile">
+      <div><dt>Einstufung</dt><dd><StatusChip status={e.status} text={e.name} /></dd></div>
+      {d.preis && <div><dt>Preis</dt><dd>{d.preis}</dd></div>}
+      <div><dt>Stand</dt><dd>{datum(d.stand)}</dd></div>
+    </dl>
+    <div slot="rechts" class="produkt-kopf-rechts">
+      {d.bilder[0] && (
+        <figure class="produkt-foto">
+          <img src={d.bilder[0].src} alt={d.bilder[0].alt} loading="eager" />
+          <figcaption>Mein eigenes Foto</figcaption>
+        </figure>
+      )}
+    </div>
+  </SeitenKopf>
+
+  <article class:list={['produkt-seite', `farbe-${farbe}`]}>
+    {d.florian && <p class="tipp"><strong>Mein Eindruck:</strong> {d.florian}</p>}
+
+    {d.bilder.length > 1 && (
+      <figure class="produkt-fotos">
+        <ul class="erfahrung-bilder">
+          {d.bilder.slice(1).map((b) => <li><img src={b.src} alt={b.alt} loading="lazy" /></li>)}
+        </ul>
+        <figcaption>Weitere eigene Fotos.</figcaption>
+      </figure>
+    )}
+
+    <div class="abschnitt-kopf abschnitt-kopf-oben">
+      <h2>Was steht drauf, und stimmt es?</h2>
+      <p>Jede Aussage und jedes Siegel einzeln geprüft.</p>
+    </div>
+    <ol class="kriterien">
+      {d.aussagen.map((a) => (
+        <li class:list={['kriterium', `kriterium-${a.status}`]}>
+          <div>
+            <div class="kriterium-kopf">
+              <h3>„{a.aussage}“</h3>
+              <StatusChip status={a.status} text={aussagenWort[a.art][a.status]} />
+            </div>
+            <p class="kriterium-frage">{a.art === 'siegel' ? 'Siegel' : 'Werbeaussage'}</p>
+            <p class="kriterium-text">{a.text}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+
+    {(d.pluspunkte.length > 0 || d.minuspunkte.length > 0) && (
+      <div class="pro-contra">
+        <div class="pro">
+          <h3>Das stimmt</h3>
+          <ul>{d.pluspunkte.map((p) => <li>{p}</li>)}</ul>
+        </div>
+        <div class="contra">
+          <h3>Das fehlt oder ist Werbung</h3>
+          <ul>{d.minuspunkte.map((p) => <li>{p}</li>)}</ul>
+        </div>
+      </div>
+    )}
+
+    {hatText && <div class="prosa"><Content /></div>}
+
+    <div class="prosa">
+      <Quellen quellen={d.quellen} />
+      <p class="hinweis">Die Einstufung ist meine Einschätzung nach den genannten Quellen, Stand {datum(d.stand)}. Herstellerangaben sind als solche gekennzeichnet. Keine bezahlten Links, keine Kooperationen. Fehler gefunden? Schreib mir über das <a href="/impressum/">Impressum</a>.</p>
+    </div>
+  </article>
+</Base>
