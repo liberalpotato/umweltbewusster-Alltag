@@ -469,6 +469,30 @@ export const alltagsBereiche: AlltagsBereich[] = [
       },
     ],
   },
+  {
+    slug: 'verpackung',
+    name: 'Verpackung für Unternehmen',
+    beschreibung: 'Versandtüten, Polybeutel und anderes Verpackungsmaterial, das Unternehmen einsetzen.',
+    icon: 'reisen',
+    farbe: 'stahl',
+    aktiv: true,
+    unterkategorien: [
+      {
+        slug: 'verpackungsmaterial',
+        name: 'Verpackungsmaterial für gewerbliche Zwecke',
+        wunsch: {
+          text: 'Die nachhaltigste Verpackung ist die, die gar nicht erst anfällt. Wo es nicht ohne geht, wird sie oft benutzt, besteht aus einem einzigen Material und kommt am Ende nachweisbar in einen Kreislauf zurück.',
+          schritte: [
+            'Das Produkt kommt ohne zusätzliche Hülle oder in einer Verpackung, die mehrfach genutzt wird, zum Beispiel für den Rückversand.',
+            'Muss es Einweg sein, besteht die Hülle aus einem einzigen Material: Kunststoff im technischen Kreislauf oder Papier und Fasern im biologischen Kreislauf.',
+            'Den Anteil an Recyclingmaterial prüft eine unabhängige Stelle, und die Nummer des Prüfzeugnisses steht auf der Verpackung, damit jeder sie nachprüfen kann.',
+            'Der Anbieter sammelt die Hülle ein oder erklärt genau, wohin sie gehört und was daraus wird.',
+            'Der Anbieter macht offen, welche Kosten die Verpackung der Allgemeinheit aufbürdet: CO₂ aus Herstellung und Transport sowie Müll und Mikroplastik in der Umwelt. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+    ],
+  },
 ];
 
 /** Slugs aller Bereiche. Ratgeber ordnen sich über `bereich` einem dieser Bereiche zu. */
@@ -672,6 +696,18 @@ export const kriterienBesteck = [
   { key: 'klima', name: 'Klima & externe Kosten', frage: 'Wie viel CO₂ steckt im Besteck, zum Beispiel durch den Anteil an Schrott im Stahl? Welche weiteren Kosten trägt die Allgemeinheit? Nennt der Hersteller sie, senkt er sie, trägt er sie selbst?' },
 ] as const;
 
+/**
+ * Kriterien für Verpackungsmaterial (2026-12-19). Claude hat sie vorgeschlagen, Florian prüft.
+ * Rangfolge wie bei Ratgebern: erst Wiederverwendung, dann Kreislauf, dann Material und Beleg.
+ */
+export const kriterienVerpackung = [
+  { key: 'wiederverwendung', name: 'Wiederverwendung', frage: 'Kann die Verpackung mehrfach genutzt werden, zum Beispiel für den Rückversand? Oder ist sie Einweg?' },
+  { key: 'kreislauf', name: 'Kreislauf & Entsorgung', frage: 'Besteht sie aus einem einzigen Material? Sammelt der Anbieter sie ein, oder sagt er genau, wohin sie gehört und was daraus wird?' },
+  { key: 'material', name: 'Recyclingmaterial & Beleg', frage: 'Wie hoch ist der Anteil an Recyclingmaterial, und belegt eine unabhängige Stelle ihn mit einer Nummer, die man nachprüfen kann?' },
+  { key: 'transparenz', name: 'Transparenz', frage: 'Passen die Aussagen auf der Verpackung zu den Angaben des Unternehmens? Erklärt es offen, was es getan hat und was nicht?' },
+  { key: 'klima', name: 'Klima & externe Kosten', frage: 'Welche CO₂-Emissionen und weiteren Kosten verursacht die Verpackung, ohne dass sie im Preis stecken? Nennt das Unternehmen sie und trägt es sie selbst?' },
+] as const;
+
 /** Die Kriterien eines Bereichs (alle, ohne Ausnahmen für Unterkategorien). */
 export function kriterienBereich(bereich: string) {
   // Rucksäcke bewertet Florian wie Kleidung (2026-11-29).
@@ -683,6 +719,7 @@ export function kriterienBereich(bereich: string) {
   if (bereich === 'haushaltsgeraete') return kriterienWaschmaschine;
   if (bereich === 'garten') return kriterienRasen;
   if (bereich === 'kueche') return kriterienBesteck;
+  if (bereich === 'verpackung') return kriterienVerpackung;
   return [];
 }
 
