@@ -2,7 +2,7 @@
 name: Easy Colour Block Leggings (C2C Gold)
 marke: Wellicious
 bereich: kleidung
-unterkategorie: sporthosen
+unterkategorie: sportkleidung
 beschreibung: "Wellicious Yoga-Leggings im Check: Cradle to Cradle Gold, Bio-Baumwolle mit abbaubarem Elasthan, Rücknahme zum Kompostieren. Teuer und oft ausverkauft."
 kurz: "Die einzige Sporthose im Vergleich mit gültigem Cradle-to-Cradle-Siegel. Sie ist für den biologischen Kreislauf gebaut: Bio-Baumwolle und ein Elasthan, das sich abbauen soll. Alte Stücke nimmt Wellicious zurück und lässt sie kompostieren."
 material: "87 % Bio-Baumwolle (GOTS), 13 % biologisch abbaubares Elasthan"
