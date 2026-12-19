@@ -161,6 +161,48 @@ export const alltagsBereiche: AlltagsBereich[] = [
       },
       { slug: 'accessoires', name: 'Accessoires' },
       {
+        slug: 'muetzen',
+        name: 'Mützen',
+        wunsch: {
+          text: 'Eine Mütze soll warm halten, lange nutzbar sein und am Ende in einen Kreislauf zurückkehren. Der Hersteller erklärt offen, welche Fasern drin sind und wie sie zurückkommen.',
+          schritte: [
+            'Die Mütze besteht aus einer Faser, die sich in der Natur abbaut (zum Beispiel Bio-Baumwolle oder Wolle ohne Tierleid), oder aus Material, das der Hersteller zu neuer Mütze machen kann.',
+            'Keine Mischung aus Natur- und Kunstfaser, die sich nicht mehr trennen lässt.',
+            'Der Hersteller nimmt die alte Mütze zurück und sagt genau, was daraus wird: Kompost oder neues Garn.',
+            'Kunstfaser-Mützen verlieren beim Waschen Mikroplastik. Dafür gibt es bisher keine Lösung, der Hersteller muss erklären, wie er das verhindert.',
+            'Der Hersteller macht offen, welche Kosten die Mütze der Allgemeinheit aufbürdet: CO₂, Wasserverbrauch, Giftstoffe aus dem Färben und Mikroplastik aus Kunstfasern. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+      {
+        slug: 'kappen',
+        name: 'Kappen',
+        wunsch: {
+          text: 'Eine Kappe besteht aus vielen kleinen Teilen: Stoff, Schirm, Verschluss, Garn. Jedes Teil gehört am Ende in einen biologischen oder einen technischen Kreislauf. Der Hersteller erklärt offen, wie das funktioniert.',
+          schritte: [
+            'Stoff aus Bio-Baumwolle oder Wolle für den biologischen Kreislauf, Schirmeinlage und Verschluss so gewählt, dass sie sich abtrennen lassen.',
+            'Der Schirm ist nicht mit dem Stoff verklebt, sondern lässt sich vom Hersteller trennen.',
+            'Der Hersteller nimmt die alte Kappe zurück, trennt die Teile und führt sie in den passenden Kreislauf.',
+            'Wer die Kappe nicht mehr mag, kann sie zurückgeben, der Hersteller verkauft sie weiter oder arbeitet sie auf.',
+            'Der Hersteller macht offen, welche Kosten die Kappe der Allgemeinheit aufbürdet: CO₂, Wasserverbrauch (vor allem Baumwolle), Giftstoffe aus Färben und Beschichten und Mikroplastik aus Kunstfasern. Am besten trägt er diese Kosten selbst. „Bäume pflanzen“ ersetzt diesen Schritt nicht.',
+          ],
+        },
+      },
+      {
+        slug: 'handschuhe',
+        name: 'Handschuhe',
+        wunsch: {
+          text: 'Handschuhe nutzen sich an den Fingerspitzen und Handflächen schnell ab und sind oft aus mehreren Materialien gebaut. Gute Handschuhe sind so gestaltet, dass der Hersteller sie repariert und am Ende jedes Teil in einen Kreislauf zurückführt.',
+          schritte: [
+            'Der Handschuh ist aus einem Material oder aus Materialien, die sich trennen lassen, kein verklebter Mix aus Wolle, Acryl und Polyester.',
+            'Verschleißstellen wie Fingerspitzen und Handfläche sind reparierbar oder austauschbar, der Hersteller bietet das an.',
+            'Technischer Kreislauf: Der Handschuh bleibt Eigentum des Herstellers oder kommt zurück und wird zu neuem Garn. Biologischer Kreislauf: Der Hersteller sagt genau, wie er kompostiert wird.',
+            'Leder nur mit Florians fünf Bedingungen: chromfrei gegerbt, ohne Kunststoffbeschichtung, Abbautest, Rücknahme, tauschbare Teile.',
+            'Der Hersteller macht offen, welche Kosten der Handschuh der Allgemeinheit aufbürdet: CO₂, Wasserverbrauch, Giftstoffe aus Gerben, Färben und Imprägnieren und Mikroplastik aus Kunstfasern. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+      {
         slug: 'taschen',
         name: 'Taschen',
         wunsch: {
@@ -339,6 +381,34 @@ export const alltagsBereiche: AlltagsBereich[] = [
           ],
         },
       },
+      {
+        slug: 'raumspray-bad',
+        name: 'Duftspray fürs Bad (kurzfristig)',
+        wunsch: {
+          text: 'Das Wichtigste zuerst: Ein Spray darf deine Gesundheit nicht belasten. Es soll Geruch wirklich beseitigen, nicht nur überdecken. Ideal ist ein Mittel, das ohne Treibgas und ohne allergene Duftstoffe auskommt und trotzdem schnell wirkt.',
+          schritte: [
+            'Das Spray beseitigt den Geruch, statt ihn mit Duft zu überdecken.',
+            'Es kommt ohne Duftstoffe aus, die Allergien auslösen können, und ohne Treibgas aus Erdöl.',
+            'Alle Inhaltsstoffe sind offen deklariert, auch die Duftstoffe.',
+            'Die Flasche ist nachfüllbar oder besteht aus Altmaterial, und der Hersteller nimmt sie zurück.',
+            'Der Hersteller macht offen, welche Kosten das Spray der Allgemeinheit aufbürdet: CO₂, Belastung der Raumluft und Gewässer durch Duftstoffe und Treibgase, Verpackungsmüll. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+      {
+        slug: 'raumduft-bad',
+        name: 'Raumduft fürs Bad (langfristig)',
+        wunsch: {
+          text: 'Das Wichtigste zuerst: Die Luft im Bad bleibt gesund. Ein Raumduft ersetzt kein Lüften und keine Reinigung. Ideal ist eine Lösung, die Geruchsquellen beseitigt und höchstens sparsam und ohne Allergene duftet.',
+          schritte: [
+            'Die Ursache des Geruchs wird beseitigt: Feuchtigkeit, Abfluss, Reinigung, Lüften.',
+            'Wer trotzdem duften will, nutzt wenige Tropfen eines Öls ohne bekannte Allergene, und alle Stoffe sind offen deklariert.',
+            'Der Duftspender hält viele Jahre und braucht weder Einwegkartuschen noch Strom oder Batterien.',
+            'Nachfüllung kommt in Glas oder Altpapier, oder du füllst beim Hersteller nach.',
+            'Der Hersteller macht offen, welche Kosten der Raumduft der Allgemeinheit aufbürdet: CO₂, flüchtige Stoffe in der Raumluft, Elektroschrott und Verpackungsmüll. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
     ],
   },
   {
@@ -374,6 +444,34 @@ export const alltagsBereiche: AlltagsBereich[] = [
             'Alle Inhaltsstoffe bauen sich in der Kläranlage vollständig ab.',
             'Die Packung ist aus Altpapier, oder du füllst sie beim Hersteller oder im Laden wieder auf.',
             'Der Hersteller macht offen, welche Kosten das Spülmittel der Allgemeinheit aufbürdet: CO₂, Belastung der Gewässer und Rohstoffe wie Palmöl. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+      {
+        slug: 'waschmittel',
+        name: 'Waschmittel',
+        wunsch: {
+          text: 'Das Wichtigste zuerst: Die Wäsche wird zuverlässig sauber, und das Mittel schadet weder deiner Haut noch dem Wasser. Ideal ist ein Waschmittel, das vollständig in den biologischen Kreislauf zurückgeht und ohne Plastik verpackt ist.',
+          schritte: [
+            'Das Waschmittel wäscht so gut wie die Testsieger von Öko-Test und Stiftung Warentest, auch bei 30 °C.',
+            'Es kommt ohne Duftstoffe und ohne andere Stoffe aus, die Allergien auslösen können.',
+            'Alle Inhaltsstoffe bauen sich in der Kläranlage vollständig ab. Keine Phosphonate, keine synthetischen Polymere, kein Mikroplastik.',
+            'Die Verpackung besteht aus Altpapier, oder du füllst beim Hersteller oder im Laden nach.',
+            'Der Hersteller macht offen, welche Kosten das Waschmittel der Allgemeinheit aufbürdet: CO₂, Belastung der Gewässer, Palmöl und Verpackungsmüll. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+      {
+        slug: 'handspuelmittel',
+        name: 'Handspülmittel',
+        wunsch: {
+          text: 'Das Wichtigste zuerst: Das Geschirr wird sauber, und das Mittel ist mild zur Haut. Ideal ist ein Konzentrat ohne Duftstoffe und ohne Konservierungsstoffe, das nach dem Spülen vollständig in den biologischen Kreislauf zurückgeht.',
+          schritte: [
+            'Das Mittel spült so gut wie die Testsieger von Öko-Test und Stiftung Warentest.',
+            'Es kommt ohne Duftstoffe und ohne Konservierungsstoffe aus, die Allergien auslösen können.',
+            'Alle Tenside bauen sich auch ohne Sauerstoff vollständig ab.',
+            'Die Flasche besteht aus Altmaterial und lässt sich nachfüllen, oder du füllst beim Hersteller nach.',
+            'Der Hersteller macht offen, welche Kosten das Spülmittel der Allgemeinheit aufbürdet: CO₂, Belastung der Gewässer, Kunststoff und Rohstoffe wie Palmöl. Am besten trägt er diese Kosten selbst.',
           ],
         },
       },
@@ -601,6 +699,9 @@ export const kriterienSpuelmittel = [
 ] as const;
 
 /** Unterkategorien ohne Akku: Dort entfällt das Kriterium „Akku & Reparatur“. */
+/** Duftspray und Raumduft im Bad haben eigene Kriterien (kriterienRaumduft). */
+export const raumduftUnterkategorien = ['raumspray-bad', 'raumduft-bad'];
+
 export const ohneAkkuUnterkategorien = ['handzahnbuersten'];
 
 /**
@@ -707,6 +808,46 @@ export const kriterienVerpackung = [
   { key: 'klima', name: 'Klima & externe Kosten', frage: 'Welche CO₂-Emissionen und weiteren Kosten verursacht die Verpackung, ohne dass sie im Preis stecken? Nennt das Unternehmen sie und trägt es sie selbst?' },
 ] as const;
 
+/**
+ * Kriterien für Duftspray und Raumduft im Bad (2026-12-19). Claude hat sie vorgeschlagen, Florian prüft.
+ * Am wichtigsten ist die Gesundheit (Allergene, Raumluft), danach, ob der Geruch wirklich verschwindet.
+ */
+export const kriterienRaumduft = [
+  { key: 'gesundheit', name: 'Gesundheit & Raumluft', frage: 'Enthält das Produkt Duftstoffe, die Allergien auslösen können, oder Treibgase? Belastet es die Raumluft?' },
+  { key: 'wirkung', name: 'Wirkung gegen Geruch', frage: 'Beseitigt es den Geruch wirklich, oder überdeckt es ihn nur mit Duft?' },
+  { key: 'umwelt', name: 'Umwelt & Verpackung', frage: 'Aerosoldose, Einwegkartusche, Strom oder Batterien? Oder nachfüllbar und langlebig?' },
+  { key: 'klima', name: 'Klima & externe Kosten', frage: 'Wie viel CO₂ und welche weiteren Schäden verursacht der Hersteller? Nennt er sie, senkt er sie, trägt er sie selbst?' },
+  { key: 'transparenz', name: 'Transparenz', frage: 'Nennt der Hersteller alle Inhaltsstoffe, und stimmen seine Versprechen („natürlich“, „Bio“, „dauerhaft“)?' },
+  { key: 'preis', name: 'Preis', frage: 'Was kostet das Produkt pro Monat Nutzung im Vergleich zu Lüften und Reinigen, das fast nichts kostet?' },
+] as const;
+
+/**
+ * Kriterien für Waschmittel (2026-12-19). Claude hat sie vorgeschlagen, Florian prüft.
+ * Wie bei Spülmitteln: Reinigungsleistung und Gesundheit zuerst.
+ */
+export const kriterienWaschmittel = [
+  { key: 'waschleistung', name: 'Waschleistung', frage: 'Wird die Wäsche sauber? Was sagen unabhängige Tests wie Öko-Test und Stiftung Warentest?' },
+  { key: 'gesundheit', name: 'Gesundheit', frage: 'Kommt das Waschmittel ohne Duftstoffe und Enzyme aus, die Allergien auslösen können?' },
+  { key: 'gewaesser', name: 'Abbaubarkeit & Gewässer', frage: 'Bauen sich alle Inhaltsstoffe ab? Oder enthält es Phosphonate, optische Aufheller, synthetische Polymere (flüssiges Mikroplastik) oder schwer abbaubare Tenside?' },
+  { key: 'verpackung', name: 'Verpackung', frage: 'Ist die Packung aus Altpapier oder aus Plastik? Kann man nachfüllen?' },
+  { key: 'klima', name: 'Klima & externe Kosten', frage: 'Wie viel CO₂ und welche weiteren Schäden verursacht der Hersteller? Nennt er sie, senkt er sie, trägt er sie selbst?' },
+  { key: 'transparenz', name: 'Transparenz', frage: 'Nennt der Hersteller alle Inhaltsstoffe, und stimmen seine Versprechen?' },
+  { key: 'preis', name: 'Preis pro Waschgang', frage: 'Was kostet ein Waschgang im Vergleich zu den günstigen Marken für etwa 16 Cent (Öko-Test 03/2026)?' },
+] as const;
+
+/**
+ * Kriterien für Handspülmittel (2026-12-19). Claude hat sie vorgeschlagen, Florian prüft.
+ */
+export const kriterienHandspuelmittel = [
+  { key: 'spuelleistung', name: 'Spülleistung', frage: 'Löst es Fett zuverlässig? Was sagen unabhängige Tests wie Öko-Test?' },
+  { key: 'gesundheit', name: 'Gesundheit', frage: 'Kommt das Mittel ohne Duftstoffe und Konservierungsstoffe aus, die Allergien auslösen können?' },
+  { key: 'gewaesser', name: 'Abbaubarkeit & Gewässer', frage: 'Bauen sich die Tenside auch ohne Sauerstoff ab? Gibt es Hinweise auf Stoffe, die Wasserorganismen schaden?' },
+  { key: 'verpackung', name: 'Verpackung', frage: 'Ist die Flasche aus Altplastik und nachfüllbar? Oder gibt es Pulver und Nachfüllpacks?' },
+  { key: 'klima', name: 'Klima & externe Kosten', frage: 'Wie viel CO₂ und welche weiteren Schäden verursacht der Hersteller? Nennt er sie, senkt er sie, trägt er sie selbst?' },
+  { key: 'transparenz', name: 'Transparenz', frage: 'Nennt der Hersteller alle Inhaltsstoffe, und stimmen seine Versprechen („natürlich“, „schont die Umwelt“)?' },
+  { key: 'preis', name: 'Preis pro 100 ml', frage: 'Was kostet das Mittel im Vergleich zu den günstigen Testsiegern für etwa 25 Cent pro 100 ml (Öko-Test 04/2026)?' },
+] as const;
+
 /** Die Kriterien eines Bereichs (alle, ohne Ausnahmen für Unterkategorien). */
 export function kriterienBereich(bereich: string) {
   // Rucksäcke bewertet Florian wie Kleidung (2026-11-29).
@@ -728,6 +869,9 @@ export function kriterienFuer(bereich: string, unterkategorie: string): readonly
     return kriterienKleidung.filter((k) => k.key !== 'reparatur' || reparaturUnterkategorien.includes(unterkategorie));
   }
   if (bereich === 'wohnen' && moebelUnterkategorien.includes(unterkategorie)) return kriterienMoebel;
+  if (bereich === 'bad-koerperpflege' && raumduftUnterkategorien.includes(unterkategorie)) return kriterienRaumduft;
+  if (bereich === 'haushalt-putzen' && unterkategorie === 'waschmittel') return kriterienWaschmittel;
+  if (bereich === 'haushalt-putzen' && unterkategorie === 'handspuelmittel') return kriterienHandspuelmittel;
   if (bereich === 'bad-koerperpflege') {
     return kriterienZahnbuerste.filter((k) => k.key !== 'akku' || !ohneAkkuUnterkategorien.includes(unterkategorie));
   }
