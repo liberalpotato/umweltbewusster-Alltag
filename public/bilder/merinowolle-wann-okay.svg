@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360">
+<circle cx="200" cy="175" r="140" fill="#ffd23f"/>
+<circle cx="345" cy="55" r="22" fill="#3ccf91"/>
+<circle cx="55" cy="305" r="18" fill="#ff8a3d"/>
+<g stroke="#2a1a14" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M120 300 V250 M165 300 V250 M245 300 V250 M290 300 V250" fill="none"/>
+<circle cx="130" cy="205" r="42" fill="#fff8ec"/>
+<circle cx="175" cy="180" r="48" fill="#fff8ec"/>
+<circle cx="230" cy="180" r="48" fill="#fff8ec"/>
+<circle cx="275" cy="205" r="42" fill="#fff8ec"/>
+<circle cx="200" cy="225" r="50" fill="#fff8ec"/>
+<ellipse cx="318" cy="165" rx="30" ry="34" fill="#4a3a30"/>
+<circle cx="326" cy="158" r="5" fill="#fff8ec"/>
+</g>
+<text x="60" y="95" font-family="Arial Black, Arial, sans-serif" font-size="80" font-weight="900" fill="#ff5a5f" stroke="#2a1a14" stroke-width="4">?</text>
+</svg>
