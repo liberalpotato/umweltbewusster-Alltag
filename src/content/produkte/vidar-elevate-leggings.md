@@ -2,7 +2,7 @@
 name: ELEVATE Plant-Based Performance Leggings
 marke: VIDAR
 bereich: kleidung
-unterkategorie: sporthosen
+unterkategorie: sportkleidung
 beschreibung: "VIDAR Leggings im Check: Holzfaser statt Polyester, genäht in Griechenland. 11 % Elasthan, kein Abbautest, keine Rücknahme."
 kurz: "Sportleggings bestehen fast immer aus Polyester oder Polyamid. Diese von VIDAR besteht größtenteils aus TENCEL Lyocell aus Buchenholz. Damit sie eng sitzt, enthält sie 11 % Elasthan."
 material: "89 % TENCEL Lyocell, 11 % ROICA Elasthan, 350 g/m²"

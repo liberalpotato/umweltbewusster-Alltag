@@ -2,7 +2,7 @@
 name: Endless Run 7/8 Lauftights
 marke: Patagonia
 bereich: kleidung
-unterkategorie: sporthosen
+unterkategorie: sportkleidung
 beschreibung: "Patagonia Lauftights im Vergleich: recyceltes Nylon aus alten Fischernetzen, offene Klimazahlen. Aber Kunstfaser ohne Rücknahme."
 kurz: "Der Gegenentwurf zu VIDAR: Diese Tights setzen auf Kunstfaser, aber recycelt aus alten Fischernetzen. Patagonia veröffentlicht als eine der wenigen Marken genaue Klimazahlen."
 material: "74 % recyceltes Nylon aus alten Fischernetzen (NetPlus), Rest nicht angegeben (vermutlich Elasthan)"
