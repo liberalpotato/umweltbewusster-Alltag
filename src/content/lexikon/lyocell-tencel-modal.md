@@ -55,6 +55,10 @@ Lyocell fühlt sich weich und glatt an und fällt schön. Laut Wikipedia nimmt e
 
 Einschätzung: Lyocell passt gut in den biologischen Kreislauf. Dafür muss das ganze Produkt dazu passen, also ohne Polyester und Elasthan. Siehe [Elasthan](/lexikon/elasthan/).
 
+## Wo gibt es TENCEL im Schlafzimmer?
+
+Welche Kissenbezüge mit TENCEL es gibt und wie nachhaltig sie sind, steht im Ratgeber [Welcher Kissenbezug ist am nachhaltigsten?](/ratgeber/kissenbezug-tencel-baumwolle-leinen/)
+
 ## Meine Meinung
 
 Bei Nackenkissen ist Naturlatex für mich in Ordnung, Lyocell oder eine Naturfaser wäre mir aber lieber. Wichtig ist, dass nicht nur ein kleiner Teil Lyocell ist und der Rest Polyester. Wer mit TENCEL wirbt und es nur im Bezug verwendet, betreibt für mich Greenwashing.
