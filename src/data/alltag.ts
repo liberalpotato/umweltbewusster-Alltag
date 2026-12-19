@@ -407,11 +407,42 @@ export const alltagsBereiche: AlltagsBereich[] = [
   {
     slug: 'garten',
     name: 'Garten & Balkon',
-    beschreibung: 'Rasenmäher, Werkzeug, Erde und Pflanzen.',
+    beschreibung: 'Rasenmäher, Mähroboter, Werkzeug, Erde und Pflanzen.',
     icon: 'garten',
     farbe: 'mint',
-    aktiv: false,
-    unterkategorien: [],
+    aktiv: true,
+    unterkategorien: [
+      {
+        slug: 'rasenmaeher',
+        name: 'Rasenmäher',
+        wunsch: {
+          text: 'Am wichtigsten ist, dass der Mäher den Rasen sauber schneidet und dir die Arbeit abnimmt, viele Jahre hält und sich bei einem Defekt gut reparieren lässt, zum Beispiel vom Fachhändler um die Ecke. Ideal ist gemähter Rasen als Dienstleistung: Du zahlst fürs Mähen, nicht für das Gerät.',
+          schritte: [
+            'Das Gerät bleibt Eigentum des Herstellers oder Händlers. Du bekommst gemähten Rasen und keine Maschine in der Garage.',
+            'Der Anbieter wartet, schärft und repariert vor Ort oder in der Nähe und ersetzt defekte Teile schnell.',
+            'Akkus und Motoren sind so gebaut, dass sie getauscht, aufbereitet und am Ende in den technischen Kreislauf zurückgeführt werden. Metall, Kunststoff und Akkuzellen trennt der Hersteller sauber.',
+            'Das Gerät ist leise und stößt keine Abgase aus.',
+            'Der Hersteller macht offen, welche Kosten der Mäher der Allgemeinheit aufbürdet: CO₂ aus Herstellung und Strom, Rohstoffe für Akkus, Lärm und Abgase. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+      {
+        slug: 'maehroboter',
+        name: 'Mähroboter',
+        wunsch: {
+          text: 'Ein Mähroboter ist nur dann ein Gewinn, wenn er dir wirklich Arbeit abnimmt. Deshalb ist die beste Lösung gemähter Rasen als Dienstleistung: Ein Anbieter richtet den Roboter für dich ein, wartet ihn und zahlt am besten auch den Strom. Er stellt sich auf dein Leben im Garten ein, nicht umgekehrt.',
+          schritte: [
+            'Du zahlst für gemähten Rasen. Der Roboter bleibt Eigentum des Anbieters.',
+            'Der Anbieter richtet den Roboter nach deinen Wünschen ein: Mähzeiten, Zonen und was im Garten steht. Baust du etwas auf, zum Beispiel ein Trampolin oder ein Beet, passt er die Karte an.',
+            'Der Anbieter übernimmt Wartung, Messerwechsel und Winterlager, repariert schnell und ersetzt den Roboter bei einem Defekt. Den Strom zahlt am besten er.',
+            'Auf Wunsch übernimmt er auch weitere Pflege, zum Beispiel Vertikutieren, Düngen oder Moos. Nur gemähter Rasen ist aber auch in Ordnung.',
+            'Der Roboter schützt Igel und andere Tiere nachweislich, belegt durch einen unabhängigen Test, und mäht nur bei Tageslicht.',
+            'Am Ende bereitet der Anbieter den Roboter auf. Akku und Teile gehen in den technischen Kreislauf.',
+            'Der Anbieter macht offen, welche Kosten der Roboter der Allgemeinheit aufbürdet: CO₂ aus Herstellung und Strom, Rohstoffe für Akkus, Lärm und verletzte Wildtiere. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+    ],
   },
   {
     slug: 'freizeit-reisen',
@@ -432,6 +463,30 @@ export const alltagsBereiche: AlltagsBereich[] = [
             'Brauchst du ihn nicht mehr, gibst du ihn zurück. Der Hersteller prüft ihn und gibt ihn aufbereitet weiter.',
             'Was nicht mehr geht, trennt der Hersteller: Technische Teile werden zu neuem Material, biologische kehren nützlich in die Natur zurück.',
             'Der Hersteller macht offen, welche Kosten der Rucksack der Allgemeinheit aufbürdet: CO₂, Wasserverbrauch, Mikroplastik aus Kunstfasern und Giftstoffe wie PFAS aus der Imprägnierung. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+    ],
+  },
+  {
+    slug: 'verpackung',
+    name: 'Verpackung für Unternehmen',
+    beschreibung: 'Versandtüten, Polybeutel und anderes Verpackungsmaterial, das Unternehmen einsetzen.',
+    icon: 'reisen',
+    farbe: 'stahl',
+    aktiv: true,
+    unterkategorien: [
+      {
+        slug: 'verpackungsmaterial',
+        name: 'Verpackungsmaterial für gewerbliche Zwecke',
+        wunsch: {
+          text: 'Die nachhaltigste Verpackung ist die, die gar nicht erst anfällt. Wo es nicht ohne geht, wird sie oft benutzt, besteht aus einem einzigen Material und kommt am Ende nachweisbar in einen Kreislauf zurück.',
+          schritte: [
+            'Das Produkt kommt ohne zusätzliche Hülle oder in einer Verpackung, die mehrfach genutzt wird, zum Beispiel für den Rückversand.',
+            'Muss es Einweg sein, besteht die Hülle aus einem einzigen Material: Kunststoff im technischen Kreislauf oder Papier und Fasern im biologischen Kreislauf.',
+            'Den Anteil an Recyclingmaterial prüft eine unabhängige Stelle, und die Nummer des Prüfzeugnisses steht auf der Verpackung, damit jeder sie nachprüfen kann.',
+            'Der Anbieter sammelt die Hülle ein oder erklärt genau, wohin sie gehört und was daraus wird.',
+            'Der Anbieter macht offen, welche Kosten die Verpackung der Allgemeinheit aufbürdet: CO₂ aus Herstellung und Transport sowie Müll und Mikroplastik in der Umwelt. Am besten trägt er diese Kosten selbst.',
           ],
         },
       },
@@ -610,6 +665,23 @@ export const kriterienWaschmaschine = [
 ] as const;
 
 /**
+ * Kriterien für Rasenmäher und Mähroboter (Florian, 2026-12-13), nach seiner Regel für Haushaltsgeräte:
+ * Am wichtigsten sind, wie gut das Gerät seinen Job macht und entlastet, wie lange es hält
+ * und ob es sich gut reparieren lässt (z. B. vom Fachhändler). Claude hat die Liste vorgeschlagen.
+ */
+export const kriterienRasen = [
+  { key: 'funktion', name: 'Mähleistung & Entlastung', frage: 'Mäht das Gerät den Rasen sauber? Nimmt es dir die Arbeit ab, und was bleibt trotzdem an dir hängen, zum Beispiel Aufsammeln oder der Rand?' },
+  { key: 'aufwand', name: 'Einrichtung & Betreuung', frage: 'Wie viel Arbeit machen Einrichten, Wartung und Winterlager? Übernimmt das jemand für dich?' },
+  { key: 'haltbarkeit', name: 'Haltbarkeit', frage: 'Wie lange hält das Gerät? Gibt es Garantie oder einen unabhängigen Dauertest?' },
+  { key: 'reparatur', name: 'Reparatur & Ersatzteile', frage: 'Lässt sich das Gerät gut reparieren, zum Beispiel vom Fachhändler oder einer Werkstatt? Wie lange gibt es Ersatzteile?' },
+  { key: 'eigentum', name: 'Eigentum & Rücknahme', frage: 'Bleibt das Gerät Eigentum des Anbieters? Nimmt der Hersteller es zurück, bereitet es auf und gibt es weiter?' },
+  { key: 'tiere', name: 'Tiere, Lärm & Abgase', frage: 'Schützt das Gerät Igel und andere Tiere, belegt durch einen unabhängigen Test? Wie laut ist es, und stößt es Abgase aus?' },
+  { key: 'verbrauch', name: 'Strom, Akku & Kraftstoff', frage: 'Was verbraucht das Gerät, und wer bezahlt es? Wie belastend ist der Akku?' },
+  { key: 'klima', name: 'Klima & Umweltkosten', frage: 'Wie viel CO₂ verursacht das Unternehmen, auch bei der Herstellung? Welche weiteren Umweltkosten entstehen, zum Beispiel für Akku-Rohstoffe? Nennt der Hersteller sie und trägt er sie selbst?' },
+  { key: 'preis', name: 'Preis pro Nutzungsjahr', frage: 'Was kostet das Gerät pro Jahr Nutzung, verglichen mit einem günstigen Mäher aus dem Baumarkt?' },
+] as const;
+
+/**
  * Kriterien für Besteck (2026-12-13). Claude hat sie vorgeschlagen.
  * Florian: Wichtig sind Haltbarkeit, Aussehen, Preis und Funktion, und es muss für Verbraucher einfach sein.
  */
@@ -623,6 +695,18 @@ export const kriterienBesteck = [
   { key: 'klima', name: 'Klima & externe Kosten', frage: 'Wie viel CO₂ steckt im Besteck, zum Beispiel durch den Anteil an Schrott im Stahl? Welche weiteren Kosten trägt die Allgemeinheit? Nennt der Hersteller sie, senkt er sie, trägt er sie selbst?' },
 ] as const;
 
+/**
+ * Kriterien für Verpackungsmaterial (2026-12-19). Claude hat sie vorgeschlagen, Florian prüft.
+ * Rangfolge wie bei Ratgebern: erst Wiederverwendung, dann Kreislauf, dann Material und Beleg.
+ */
+export const kriterienVerpackung = [
+  { key: 'wiederverwendung', name: 'Wiederverwendung', frage: 'Kann die Verpackung mehrfach genutzt werden, zum Beispiel für den Rückversand? Oder ist sie Einweg?' },
+  { key: 'kreislauf', name: 'Kreislauf & Entsorgung', frage: 'Besteht sie aus einem einzigen Material? Sammelt der Anbieter sie ein, oder sagt er genau, wohin sie gehört und was daraus wird?' },
+  { key: 'material', name: 'Recyclingmaterial & Beleg', frage: 'Wie hoch ist der Anteil an Recyclingmaterial, und belegt eine unabhängige Stelle ihn mit einer Nummer, die man nachprüfen kann?' },
+  { key: 'transparenz', name: 'Transparenz', frage: 'Passen die Aussagen auf der Verpackung zu den Angaben des Unternehmens? Erklärt es offen, was es getan hat und was nicht?' },
+  { key: 'klima', name: 'Klima & externe Kosten', frage: 'Welche CO₂-Emissionen und weiteren Kosten verursacht die Verpackung, ohne dass sie im Preis stecken? Nennt das Unternehmen sie und trägt es sie selbst?' },
+] as const;
+
 /** Die Kriterien eines Bereichs (alle, ohne Ausnahmen für Unterkategorien). */
 export function kriterienBereich(bereich: string) {
   // Rucksäcke bewertet Florian wie Kleidung (2026-11-29).
@@ -632,7 +716,9 @@ export function kriterienBereich(bereich: string) {
   if (bereich === 'haushalt-putzen') return kriterienSpuelmittel;
   if (bereich === 'schlafen') return kriterienKissen;
   if (bereich === 'haushaltsgeraete') return kriterienWaschmaschine;
+  if (bereich === 'garten') return kriterienRasen;
   if (bereich === 'kueche') return kriterienBesteck;
+  if (bereich === 'verpackung') return kriterienVerpackung;
   return [];
 }
 
