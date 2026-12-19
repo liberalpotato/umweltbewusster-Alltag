@@ -4,8 +4,8 @@ marke: "Ecover"
 bereich: haushalt-putzen
 unterkategorie: spuelmaschinentabs
 beschreibung: "Spülmaschinentabs Ecover Zero im Check: neue Box ohne Folie um die Tabs, aber mit dünner Kunststoffschicht in der Box und auf den Tabs."
-kurz: "Die Zero-Linie von Ecover ist für empfindliche Haut gedacht. Die neue Schachtel wirbt mit „No plastic wrappers“: Die Tabs liegen ohne Einzelfolie darin. Die Box hat innen aber eine dünne Kunststoffschicht, und die Tabs tragen eine Beschichtung. Salz und Klarspüler brauchst du laut Ecover nur bei hartem Wasser ab 20 °dH."
-material: "Sauerstoffbleiche, Natriumcitrat, Soda, Disilikat, nichtionische Tenside, Enzyme, Bentonit, Rapsöl, Sorbit, Glycerin; laut dm auch Limonen"
+kurz: "Die Zero-Linie von Ecover ist für empfindliche Haut gedacht, die Zutatenliste nennt keinen Duftstoff. Die neue Schachtel wirbt mit „No plastic wrappers“: Die Tabs liegen ohne Einzelfolie darin. Die Box hat innen aber eine dünne Kunststoffschicht, und die Tabs tragen eine Beschichtung. Salz und Klarspüler brauchst du laut Ecover nur bei hartem Wasser ab 20 °dH."
+material: "Sauerstoffbleiche (Natriumcarbonat-Peroxid) mit Aktivator TAED, nichtionische Tenside, Enzyme (Subtilisin, Amylase), Wasserenthärter (Natriumcitrat, Natriumpolyaspartat, Soda), Füllstoffe wie Bentonit, Kaolin, Dextrin und Cellulose; ohne Duftstoffe (Herstellerangabe, volle Zutatenliste auf der Ecover-Seite)"
 preis: "6,95 € für 24 Tabs, 0,29 € pro Tab (dm, Dezember 2026)"
 shop:
   name: "dm.de"
@@ -22,7 +22,7 @@ kriterien:
     text: "Kein unabhängiger Test gefunden: Weder Stiftung Warentest (Mono-Tabs 02/2024, Multitabs 08/2026) noch andere Tests haben diesen Tab geprüft. Wie gut er spült, ist deshalb nicht belegt."
   gesundheit:
     status: teilweise
-    text: "Auf meiner Schachtel steht „0 % Duft“ und „formuliert, um das Risiko von Hautallergien zu verringern“. Bei dm stand im Dezember 2026 trotzdem Limonen in der Liste. Dazu kommen Enzyme (laut Ecover Subtilisin und Amylase). Laut Warnhinweis kann Subtilisin allergische Reaktionen hervorrufen."
+    text: "Die Zutatenliste auf der Ecover-Seite nennt keinen Duftstoff und keine Limonene, die Schachtel wirbt mit „0 % Duft“ und „formuliert, um das Risiko von Hautallergien zu verringern“ (Herstellerangaben). Enthalten sind aber Enzyme (Subtilisin, Amylase). Laut Warnhinweis kann Subtilisin allergische Reaktionen hervorrufen. Ein Hinweis bei dm auf Limonen aus dem Dezember konnte ich nicht bestätigen, vermutlich eine ältere Rezeptur."
   gewaesser:
     status: teilweise
     text: "Auf der Schachtel: „0 % Phosphonate“ und „biologisch abbaubare Formel“ (Herstellerangaben). Ecover nennt unter anderem Natriumpolyaspartat. Einen Nachweis für alle Stoffe liefert Ecover für diesen Tab nicht."
@@ -37,12 +37,13 @@ kriterien:
     text: "CO₂-Zahlen für die Tabs oder das Unternehmen habe ich nicht gefunden. Ecover gehört seit 2017 zu SC Johnson."
   transparenz:
     status: teilweise
-    text: "Ecover sagt auf der Schachtel selbst, dass Box und Tabs eine Kunststoffschicht haben. Das ist ehrlich. Zwei Widersprüche bleiben: Die Ecover-Webseite und dm sagen noch „Folie abziehen“, obwohl die neue Box keine Folie hat. Bei dm stand zudem Limonen, die Schachtel wirbt mit „0 % Duft“."
+    text: "Ecover veröffentlicht die vollständige Zutatenliste (24 Einträge) und sagt auf der Schachtel selbst, dass Box und Tabs eine Kunststoffschicht haben. Das ist ehrlich. Offen bleibt, aus welchem Kunststoff die Schichten sind. Außerdem sagen Ecover-Seite und Händler noch „Folie abziehen“, obwohl die neue Box keine Folie hat."
   preis:
     status: teilweise
     text: "0,29 € pro Tab, also etwa dreimal so viel wie die Testsieger. Die günstigen Testsieger kosten etwa 9 Cent pro Spülgang (Stiftung Warentest 08/2026)."
 pluspunkte:
   - "Keine Einzelfolie um die Tabs mehr"
+  - "Ohne Duftstoffe laut Zutatenliste"
   - "Ohne Phosphate und Phosphonate"
   - "Ecover benennt die Kunststoffschicht offen"
   - "Für empfindliche Haut gedacht"
@@ -65,7 +66,7 @@ quellen:
     url: https://lebensmittelzeitung.net/industrie/oeko-Putzmittel-SC-Johnson-kauft-Ecover-und-Method-131972
   - titel: "Ecover: All in One Spülmaschinen-Tabs ZERO (Herstellerseite)"
     url: https://de.ecover.com/de/produkte/zero/all-in-one-spuelmaschinen-tabs-zero/
-    hinweis: "Herstellerangaben zu Salz, Klarspüler, 20 °dH, 50 °C, Eco-Modus, Zutaten, recycelter Karton, abgerufen am 19.12.2026"
+    hinweis: "Herstellerangaben zu Salz, Klarspüler, 20 °dH, 50 °C, Eco-Modus, Zutatenliste, recycelter Karton, abgerufen am 19.12.2026"
   - titel: "hausgeraetewissen.com: Braucht der Geschirrspüler trotz Multitabs Salz und Klarspüler?"
     url: https://hausgeraetewissen.com/braucht-ein-geschirrspueler-trotz-multitabs-salz-und-klarspueler/
     hinweis: "Hintergrundartikel, kein unabhängiger Test: Wasserhärte, Geräteanleitung, Salz- und Klarspüleranzeige"
