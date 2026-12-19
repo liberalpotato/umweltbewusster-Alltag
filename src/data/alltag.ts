@@ -74,7 +74,20 @@ export const alltagsBereiche: AlltagsBereich[] = [
           ],
         },
       },
-      { slug: 'pullover-hoodies', name: 'Pullover & Hoodies' },
+      {
+        slug: 'pullover-hoodies',
+        name: 'Pullover & Hoodies',
+        wunsch: {
+          text: 'Pullover und Hoodies sind Gebrauchskleidung für kalte Tage. Der ideale Pullover hält viele Winter, pillt kaum und lässt sich reparieren. Am Ende kommt jedes Teil in einen Kreislauf: Wolle oder Baumwolle in den biologischen, Reißverschluss und Fäden in den technischen oder biologischen. Der Hersteller erklärt offen, wie das geht.',
+          schritte: [
+            'Du trägst einen Pullover oder Hoodie, der viele Winter hält, nicht pillt und seine Form behält.',
+            'Geht etwas kaputt, etwa ein Reißverschluss, ein Loch oder ein Bündchen, repariert der Hersteller es einfach und transparent.',
+            'Jedes Teil ist so gebaut, dass der Hersteller es trennen und zurückführen kann: Wolle und Baumwolle in den biologischen Kreislauf, Reißverschluss und Kunstfasern in den technischen.',
+            'Ist er verschlissen, nimmt der Hersteller ihn zurück und macht aus dem Garn neue Pullover oder aus den Naturfasern guten Kompost.',
+            'Der Hersteller macht offen, welche Kosten der Pullover der Allgemeinheit aufbürdet: CO₂, Wasserverbrauch beim Baumwollanbau, Weidefläche und Methan bei Wolle, Giftstoffe aus Färben und Ausrüsten und Mikroplastik aus Fleece und Mischfasern beim Waschen. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
       {
         slug: 'jeans',
         name: 'Jeans',
