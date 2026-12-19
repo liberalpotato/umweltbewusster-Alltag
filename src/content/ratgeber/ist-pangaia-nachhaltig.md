@@ -69,7 +69,7 @@ Dazu passt: Pangaia ist B-Corp-zertifiziert, und das unabhängige Portal Good On
 
 ## Welche Materialien sind belegt?
 
-Pangaia schreibt, 96 % der Kollektion 2024 bestünden aus Bio-, Recycling-, regenerativen oder biobasierten Materialien (Herstellerangabe). Unabhängig prüfen konnte ich diese Zahl nicht. Für Shirts mit Aufdruck gilt: Beim Bienen-Kapsel-Shirt von 2020 nannte die Presse 100 % GOTS-Bio-Baumwolle. Welches Material dein Shirt genau hat, steht auf dem Etikett.
+Pangaia schreibt, 96 % der Kollektion 2024 bestünden aus Bio-, Recycling-, regenerativen oder biobasierten Materialien (Herstellerangabe). Unabhängig prüfen konnte ich diese Zahl nicht. Mein Beispiel ist das „Mens Bee:Wild Organic Cotton T-Shirt, Undyed“ (ungefärbt), das ich im Juni 2025 für 80 € direkt bei Pangaia gekauft habe. Laut Etikett besteht es aus 100 % Bio-Baumwolle. Ein Zertifikat steht nicht auf dem Etikett. Welcher Standard dahintersteht, habe ich nicht geprüft. Pangaia nennt für ein anderes Bienen-Shirt (Murakami-Kapsel 2020) GOTS.
 
 Zwei Einschränkungen nennt Pangaia in der eigenen Bilanz:
 
@@ -80,7 +80,7 @@ Zwei Einschränkungen nennt Pangaia in der eigenen Bilanz:
 
 ## Was ist mit dem Seegras-Versprechen?
 
-Einige Pangaia-Shirts werben mit Seegras-Fasern. Glossy schreibt, dass Hautpflege-Versprechen von Seegras-Stoffen nicht belegt sind, ein Test der New York Times fand 2007 bei SeaCell keine Hinweise auf Seegras im Stoff. Pangaia selbst sagte laut Glossy, die Faser sei nicht dafür entwickelt, die Haut zu pflegen, und wirbt vor allem mit Nachhaltigkeit. Wie hoch der Seegras-Anteil im Shirt ist, habe ich nicht gefunden. Wer ein Shirt mit Bienen-Aufdruck aus Bio-Baumwolle hat, ist davon nicht betroffen.
+Einige Pangaia-Shirts werben mit Seegras-Fasern. Glossy schreibt, dass Hautpflege-Versprechen von Seegras-Stoffen nicht belegt sind, ein Test der New York Times fand 2007 bei SeaCell keine Hinweise auf Seegras im Stoff. Pangaia selbst sagte laut Glossy, die Faser sei nicht dafür entwickelt, die Haut zu pflegen, und wirbt vor allem mit Nachhaltigkeit. Wie hoch der Seegras-Anteil im Shirt ist, habe ich nicht gefunden. Mein Bee:Wild-Shirt besteht laut Etikett aus 100 % Bio-Baumwolle, also nicht aus der Seegras-Mischung.
 
 ## Wie viel CO₂ verursacht Pangaia?
 
@@ -107,7 +107,7 @@ Trigema nimmt seine C2C-Produkte nach eigener Angabe zum Recycling und zum Kompo
 
 Das ist der Teil, den du ausdrücklich wissen wolltest. Er ist schwer zu prüfen.
 
-- **Wer bekommt Geld?** Auf den Pangaia-Seiten steht „Bee:wild“, ein Verein, den Pangaia mitgegründet hat und der Bestäuber schützen soll. Das Murakami-Bienen-Shirt von 2020 lief laut Presse über den „Bee the Change Fund“ mit der Stiftung Milkywire. Der Impact Report 2022 nennt auch den Tomorrow Tree Fund: 1 Million Bäume und danach noch 144.000 $.
+- **Wer bekommt Geld?** Auf den Pangaia-Seiten steht „Bee:wild“, ein Verein, den Pangaia mitgegründet hat und der Bestäuber schützen soll. Mein Bee:Wild-Shirt gehört zu der Linie, bei der laut Pangaia „ein Teil“ des Erlöses an Bee:wild geht. Das Murakami-Bienen-Shirt von 2020 lief laut Presse über den „Bee the Change Fund“ mit der Stiftung Milkywire. Der Impact Report 2022 nennt auch den Tomorrow Tree Fund: 1 Million Bäume und danach noch 144.000 $.
 - **Wie viel?** Auf Pangaias Seiten zu Bee:wild und zur Philanthropie steht nur: „a portion of all proceeds“. Kein Prozentsatz, kein Gesamtbetrag. Auch Presseberichte zur Murakami-Kapsel nennen keinen Anteil. Für Bee the Change nennt Pangaias Bericht keinen Betrag.
 - **Ist es belegbar?** Für die Bäume gibt es eine Zahl. Für die Bienen habe ich keinen Betrag gefunden. Ob ein bestimmtes Shirt Geld einbringt und wie viel, lässt sich öffentlich nicht nachprüfen.
 
