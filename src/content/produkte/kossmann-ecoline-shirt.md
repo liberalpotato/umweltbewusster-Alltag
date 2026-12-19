@@ -44,7 +44,8 @@ minuspunkte:
   - "Keine Rücknahme gefunden"
   - "Keine CO₂-Zahlen, kein Siegel auf der Seite"
 stand: 2026-12-13
-entwurf: true
+punkte: 3
+entwurf: false
 quellen:
   - titel: "Kossmann: Ecoline Shirt Herren Puddlegrün"
     url: https://shop.andrekossmann.com/products/ecoline-shirt-herren-col-puddlegruen

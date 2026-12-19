@@ -45,7 +45,8 @@ minuspunkte:
   - "Keine CO₂-Zahlen"
   - "Zum Zeitpunkt der Recherche ausverkauft"
 stand: 2026-12-13
-entwurf: true
+punkte: 6
+entwurf: false
 quellen:
   - titel: "Runamics: Never Tired T-Shirt"
     url: https://www.runamics.com/products/never-tired-t-shirt-biobaumwolle-unisex-undyed-1-pack-kaffeebohnen
