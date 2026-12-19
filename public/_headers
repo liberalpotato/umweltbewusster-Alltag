@@ -1,0 +1,11 @@
+# Lange Browser-/CDN-Zwischenspeicherung für Dateien, die sich nie ändern (Dateiname enthält einen Hash).
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Bilder ändern sich selten: eine Woche zwischenspeichern spart Bandbreite.
+/produkte/*
+  Cache-Control: public, max-age=604800
+/bilder/*
+  Cache-Control: public, max-age=604800
+/erfahrungen/*
+  Cache-Control: public, max-age=604800
