@@ -4,8 +4,7 @@ import Icon from '../../../components/Icon.astro';
 import BeitragKarte from '../../../components/BeitragKarte.astro';
 import SeitenKopf from '../../../components/SeitenKopf.astro';
 import { alltagsBereiche, kriterienBereich, type AlltagsBereich } from '../../../data/alltag';
-import FundKarte from '../../../components/FundKarte.astro';
-import { sichtbareProdukte, veroeffentlichteRatgeber, sichtbareFunde } from '../../../data/inhalte';
+import { sichtbareProdukte, veroeffentlichteRatgeber } from '../../../data/inhalte';
 
 export function getStaticPaths() {
   return alltagsBereiche.filter((b) => b.aktiv).map((b) => ({ params: { bereich: b.slug }, props: { bereich: b } }));
@@ -17,7 +16,6 @@ interface Props {
 const { bereich } = Astro.props;
 const produkte = (await sichtbareProdukte()).filter((p) => p.data.bereich === bereich.slug);
 const beitraege = (await veroeffentlichteRatgeber()).filter((r) => r.data.bereich === bereich.slug);
-const funde = (await sichtbareFunde()).filter((f) => f.data.bereich === bereich.slug);
 const anzahl = (slug: string) => produkte.filter((p) => p.data.unterkategorie === slug || p.data.auchIn.includes(slug)).length;
 const kriterien = kriterienBereich(bereich.slug);
 const kriterienTitel = bereich.slug === 'kleidung' ? 'Worauf ich bei Kleidung achte' : bereich.slug === 'wohnen' ? 'Worauf ich bei Lampen achte' : bereich.slug === 'bad-koerperpflege' ? 'Worauf ich bei Zahnbürsten achte' : bereich.slug === 'freizeit-reisen' ? 'Worauf ich bei Rucksäcken achte' : bereich.slug === 'haushalt-putzen' ? 'Worauf ich bei Spülmitteln achte' : bereich.slug === 'haushaltsgeraete' ? 'Worauf ich bei Waschmaschinen achte' : bereich.slug === 'schlafen' ? 'Worauf ich bei Nackenstützkissen achte' : 'Worauf ich achte';
@@ -63,18 +61,6 @@ const kriterienTitel = bereich.slug === 'kleidung' ? 'Worauf ich bei Kleidung ac
     </ul>
   ) : (
     <div class="leer-karte"><p>Der erste Beitrag zu diesem Bereich entsteht gerade.</p></div>
-  )}
-
-  {funde.length > 0 && (
-    <>
-      <div class="abschnitt-kopf">
-        <h2>Funde aus dem Alltag</h2>
-        <p>Greenwashing und wirklich Nachhaltiges, <a href="/funde/">alle Funde</a></p>
-      </div>
-      <ul class:list={["raster", "raster-produkte", `farbe-${bereich.farbe}`]}>
-        {funde.map((f) => <li><FundKarte fund={f} /></li>)}
-      </ul>
-    </>
   )}
 
   {kriterien.length > 0 && (
