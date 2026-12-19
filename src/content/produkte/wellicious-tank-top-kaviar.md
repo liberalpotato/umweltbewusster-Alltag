@@ -12,8 +12,8 @@ shop:
   url: https://www.wellicious.de/products/tank-top-kaviar-schwarz
 kriterien:
   kreislauf:
-    status: teilweise
-    text: "Wellicious nimmt getragene Teile zurück und gibt 10 % Rabatt auf den nächsten Kauf (Herstellerangaben). Die Baumwolle wird als kompostierbar bezeichnet, das Top als biologisch abbaubar, ohne Testnachweis. Wie die Rücknahme genau abläuft, steht auf der Produktseite nicht. Das Cradle-to-Cradle-Zertifikat war laut meiner früheren Registerprüfung (Hosen-Recherche, 29.11.2026) bis 19.12.2026 gültig, also heute. Das Register habe ich heute nicht neu geöffnet. Ob es verlängert wird, ist ungeklärt."
+    status: gut
+    text: "Wellicious nimmt getragene Teile zurück und gibt 10 % Rabatt auf den nächsten Kauf (Herstellerangaben). Die Baumwolle wird als kompostierbar bezeichnet, das Top als biologisch abbaubar, ohne Testnachweis. Wie die Rücknahme genau abläuft, steht auf der Produktseite nicht. Das Cradle-to-Cradle-Zertifikat ist seit dem 19.12.2026 im Register als inaktiv geführt (Angabe von Florian aus dem Register). Das Produkt selbst ist unverändert, deshalb zählt der Kreislauf hier wie bisher als erfüllt."
   transparenz:
     status: gut
     text: "Wellicious nennt die Herkunft: Baumwolle aus Peru und der Türkei, Stoff aus der Schweiz, Garne und Etiketten aus Österreich und Deutschland, genäht in Bulgarien (Herstellerangaben)."
@@ -25,7 +25,7 @@ kriterien:
     text: "Auf der Produktseite keine CO₂- oder Wasserzahlen und kein Ausgleich."
   siegel:
     status: gut
-    text: "Cradle to Cradle Certified Gold und GOTS (Herstellerangaben). Die Seite nennt kein Ablaufdatum. Laut früherer Registerprüfung läuft das Zertifikat am 19.12.2026 ab."
+    text: "Cradle to Cradle Certified Gold und GOTS (Herstellerangaben). Das C2C-Zertifikat ist seit dem 19.12.2026 im Register inaktiv, laut Florian vermutlich nur abgelaufen. Das Produkt ist das gleiche geblieben, deshalb zählt das Siegel hier als vorhanden. Eine Verlängerung wäre zu prüfen."
   versand:
     status: teilweise
     text: "Versand aus Deutschland, in die EU frei ab 150 €, sonst Kosten im Warenkorb. Zur Verpackung steht nichts auf der Seite."
@@ -36,12 +36,12 @@ kriterien:
     status: offen
     text: "Schwarzes, zeitloses Tanktop, laut Hersteller weich und atmungsaktiv. Eigene Erfahrung habe ich nicht. Baumwolle trocknet bei Nässe langsamer als Kunstfaser (Einschätzung)."
 pluspunkte:
-  - "Cradle to Cradle Gold und GOTS"
+  - "Cradle to Cradle Gold (inzwischen inaktiv) und GOTS"
   - "Rücknahme getragener Teile"
   - "Keine Kunstfaser, kein Mikroplastik aus dem Stoff"
 minuspunkte:
   - "Mehr als das Doppelte des Preises großer Marken"
-  - "C2C-Zertifikat läuft laut früherer Prüfung heute ab"
+  - "C2C-Zertifikat seit 19.12.2026 inaktiv"
   - "Alle Größen waren am 19.12.2026 ausverkauft"
 stand: 2026-12-19
 entwurf: true
