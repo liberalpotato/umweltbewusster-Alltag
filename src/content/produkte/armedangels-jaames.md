@@ -7,6 +7,8 @@ beschreibung: "T-Shirt Armedangels JAAMES im Check: Bio-Baumwolle mit GOTS, gen�
 kurz: "Ein Basic-Shirt aus 100 % Bio-Baumwolle, genäht in Portugal. Armedangels nennt die Näherei und verkauft das Shirt auch gebraucht im eigenen Shop. Eine Rücknahme alter Shirts und Zahlen zu CO₂ gibt es nicht."
 material: "100 % Bio-Baumwolle, Jersey"
 preis: "29,90 €, gebraucht ab 18,90 €"
+foto: /produkte/armedangels-jaames.webp
+fotoAlt: "Weißes Armedangels JAAMES T-Shirt mit Rundhals auf dem Bügel, mit Hangtag „Made to make a difference“"
 shop:
   name: armedangels.com
   url: https://www.armedangels.com/products/jaames-black-1
@@ -25,20 +27,21 @@ kriterien:
     text: "Armedangels ist nicht CO₂-negativ und nennt für das Shirt keine CO₂- oder Wasserzahlen. Allgemein schreibt Armedangels, Bio-Baumwolle habe 18 % weniger Treibhauswirkung als andere Anbausysteme, mit Verweis auf Textile Exchange (Herstellerangabe)."
   siegel:
     status: gut
-    text: "GOTS (auf der deutschen Produktseite Lizenz GOTS-21304, auf der EU-Seite CU-1085700, beide Control Union) und PETA-Approved Vegan. Den Grünen Knopf habe ich für dieses Shirt nicht gefunden."
+    text: "GOTS (auf der deutschen Produktseite Lizenz GOTS-21304, auf der EU-Seite CU-1085700, beide Control Union) und PETA-Approved Vegan. Den Grünen Knopf habe ich für dieses Shirt nicht gefunden, und auf dem Hangtag steht kein Siegel."
   versand:
-    status: fehlt
-    text: "Zur Verpackung macht Armedangels auf der Produktseite keine Angaben. Eine wiederverwendbare Versandverpackung gibt es nicht. Versand 4,95 €, für Mitglieder des Kundenclubs ab 39 € kostenlos."
+    status: teilweise
+    text: "Meine Bestellung bei Bergfreunde kam in einem Polybeutel mit dem Aufdruck „This bag is made of 100 percent recycled material“. Das ist Einweg-Plastik, einen Beleg für den Recyclinganteil gibt es nicht, mehr beim Produkt „Armedangels Polybeutel“ im Bereich Verpackung. Der Hangtag besteht laut Aufdruck aus Recyclingpapier und gehört ins Altpapier (Herstellerangabe). Eine wiederverwendbare Versandverpackung gibt es nicht. Versand bei Armedangels 4,95 €, für Mitglieder des Kundenclubs ab 39 € kostenlos."
   preis:
     status: teilweise
     text: "29,90 €, beim Kauf von drei Stück 10 % Rabatt, gebraucht ab 18,90 €. Einfache Baumwoll-Shirts kosten bei großen Modeketten 7,99 bis 12,99 € einzeln (Stand November 2026). Neu liegt Armedangels damit knapp über dem Doppelten, gebraucht darunter."
   aussehen:
     status: teilweise
-    text: "Basic-Shirt im Regular Fit mit Rundhals, in vielen Farben. Laut Käufern eher klein geschnitten. Für ein Basic-Shirt finde ich das Aussehen ok. Wie es sich trägt, teste ich noch."
+    text: "Basic-Shirt im Regular Fit mit Rundhals, in vielen Farben. Laut Käufern eher klein geschnitten. Für ein Basic-Shirt finde ich das Aussehen ok. Auf meinem Foto: weißes Shirt mit breitem Rippen-Rundhals und kleinem Armedangels-Etikett im Nacken. Wie es sich trägt, teste ich noch."
 pluspunkte:
   - "100 % Bio-Baumwolle mit GOTS"
   - "Näherei in Portugal genannt"
   - "Auch gebraucht im eigenen Shop"
+  - "Hangtag aus Recyclingpapier"
 minuspunkte:
   - "Keine Rücknahme alter Shirts"
   - "Keine Zahlen zu CO₂ und Wasser für das Shirt"
@@ -46,7 +49,7 @@ minuspunkte:
   - "Läuft laut einigen Käufern ein"
 punkte: 7
 entwurf: false
-stand: 2026-11-29
+stand: 2026-12-19
 quellen:
   - titel: "Armedangels: JAAMES T-Shirt schwarz (deutsche Seite)"
     url: https://www.armedangels.com/products/jaames-black-1

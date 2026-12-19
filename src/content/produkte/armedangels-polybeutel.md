@@ -10,18 +10,20 @@ preis: "Nicht einzeln zu kaufen, Teil jeder Bestellung"
 bilder:
   - src: /produkte/armedangels-polybeutel-1.webp
     alt: "Armedangels-Polybeutel mit dem Aufdruck „This bag is made of 100 percent recycled material“ und einem Recycling-Symbol"
+  - src: /produkte/armedangels-polybeutel-3.webp
+    alt: "Aufdruck unten auf dem Beutel: LDPE 4, französisches Sortierzeichen mit dem kleinen Text „Emballage comportant au moins 100 % de matières recyclées“, Recicla, gelbe Tonne, Label Plastic"
   - src: /produkte/armedangels-polybeutel-2.webp
     alt: "Aufdruck auf der Rückseite des Beutels: LDPE 4, französisches Sortierzeichen, Hinweis „Recicla“, gelbe Tonne, „Plastic“"
 kriterien:
   wiederverwendung:
     status: fehlt
-    text: "Der Beutel ist Einweg. In den Angaben von Armedangels, die ich geöffnet habe (FAQ, Impact Report 2025), steht zu Verpackung oder Wiederverwendung nichts."
+    text: "Mein Jaames-Shirt kam bei Bergfreunde in diesem Beutel. Der Beutel ist Einweg. In den Angaben von Armedangels, die ich geöffnet habe (FAQ, Impact Report 2025), steht zu Verpackung oder Wiederverwendung nichts."
   kreislauf:
     status: teilweise
     text: "Der Beutel besteht aus einem einzigen Kunststoff (LDPE), das ist gut für das Recycling. Auf der Rückseite stehen Sortierzeichen für Frankreich, Spanien, Italien und Portugal. Für Deutschland steht dort nichts, und eine Rücknahme durch Armedangels ist nicht erkennbar."
   material:
     status: fehlt
-    text: "„100 Percent Recycled Material“ ist alles, was auf dem Beutel steht. Es fehlen die Art des Recyclings (Post- oder Pre-Consumer), ein Siegel wie der Global Recycled Standard und eine Prüfnummer. Der Anteil ist deshalb nicht belegt."
+    text: "„100 Percent Recycled Material“ steht groß auf dem Beutel, dazu klein auf Französisch „Emballage comportant au moins 100 % de matières recyclées“ (mindestens 100 %). Es fehlen die Art des Recyclings (Post- oder Pre-Consumer), ein Siegel wie der Global Recycled Standard und eine Prüfnummer. Der Anteil ist deshalb nicht belegt."
   transparenz:
     status: fehlt
     text: "Armedangels erklärt in FAQ und Impact Report 2025 nicht, woher das Recyclingmaterial der Beutel kommt und wer es prüft. Der Impact Report nennt Zertifizierungen des Lagerstandorts (GOTS, GRS, OCS, RCS), sagt aber nicht, dass sie für Verpackungen gelten."
