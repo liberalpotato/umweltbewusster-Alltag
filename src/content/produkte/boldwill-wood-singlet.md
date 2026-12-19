@@ -44,7 +44,8 @@ minuspunkte:
   - "Keine CO₂-Zahlen"
   - "Lagerstatus auf der Seite unklar"
 stand: 2026-12-19
-entwurf: true
+punkte: 6
+entwurf: false
 quellen:
   - titel: "Boldwill: [PF17.Wood] Singlet Graphite Grey"
     url: https://www.boldwill.com/de/products/pf17-wood-singlet
