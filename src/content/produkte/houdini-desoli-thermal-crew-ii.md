@@ -44,7 +44,8 @@ minuspunkte:
   - "270 € sind ein Vielfaches des Preises großer Marken"
   - "Alle Größen waren am 19.12.2026 nicht lieferbar"
 stand: 2026-12-19
-entwurf: true
+punkte: 5
+entwurf: false
 quellen:
   - titel: "Houdini: M's Desoli Thermal Crew II True Black"
     url: https://houdinisportswear.com/de-eu/products/ms-desoli-thermal-crew-ii-true-black-840076_900

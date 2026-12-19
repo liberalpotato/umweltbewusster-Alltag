@@ -44,7 +44,8 @@ minuspunkte:
   - "C2C-Zertifikat seit 19.12.2026 inaktiv"
   - "Alle Größen waren am 19.12.2026 ausverkauft"
 stand: 2026-12-19
-entwurf: true
+punkte: 6
+entwurf: false
 quellen:
   - titel: "Wellicious: Tank Top Caviar Black"
     url: https://www.wellicious.de/products/tank-top-kaviar-schwarz
