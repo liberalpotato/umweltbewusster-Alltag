@@ -44,7 +44,8 @@ minuspunkte:
   - "Keine Rücknahme"
   - "Keine CO₂-Zahlen"
 stand: 2026-12-13
-entwurf: true
+punkte: 6
+entwurf: false
 quellen:
   - titel: "VIDAR: CHANGE Plant-Based Training Tee Black"
     url: https://www.vidar-sport.de/products/change-i-natural-sport-tee-schwarz

@@ -4,7 +4,7 @@ beschreibung: "Sportkleidung aus Pflanzenfasern wie Tencel riecht weniger und ba
 bereich: kleidung
 fazit: "Für den Alltag und für Sportarten ohne extreme Nässe ist Sportkleidung aus Pflanzenfasern wie Tencel Lyocell oder Bio-Baumwolle die beste Wahl: Sie riecht nach dem Schwitzen weniger und baut sich in der Natur ab. Kunstfaser ist funktional stark, gibt aber beim Waschen Mikroplastik ab, und dafür gibt es bisher keine Lösung. Wer sie braucht, sollte sie lange tragen, selten waschen und einen Hersteller mit Rücknahme wählen."
 stand: 2026-12-13
-entwurf: true
+entwurf: false
 quellen:
   - titel: "Callewaert et al. 2014 (Applied and Environmental Microbiology 80): Micrococcus auf Polyester und Baumwolle"
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4249026
