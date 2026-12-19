@@ -45,6 +45,7 @@ minuspunkte:
   - "Kein Hersteller genannt"
   - "Keine Rücknahme, keine CO₂-Zahlen"
   - "Auf der Seite nur Größe 65 x 100 cm, kein Standard-Kissenbezug"
+punkte: 7
 entwurf: false
 stand: 2026-12-19
 quellen:
