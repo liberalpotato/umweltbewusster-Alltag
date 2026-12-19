@@ -24,3 +24,17 @@ export function brotkrumen(liste: { name: string; href?: string }[]) {
 export function isoDatum(d: Date) {
   return d.toISOString().slice(0, 10);
 }
+
+/** Marke + Name, ohne die Marke doppelt zu nennen (z. B. „WMF WMF Silk“). */
+export function produktName(marke: string, name: string) {
+  return name.toLowerCase().includes(marke.toLowerCase()) ? name : `${marke} ${name}`;
+}
+
+/** Produkt-Titel für Google: Klammerzusatz weglassen, wenn der Titel sonst über etwa 60 Zeichen geht. */
+export function produktTitel(marke: string, name: string, punkte?: number) {
+  const ende = ` nachhaltig?${punkte !== undefined ? ` ${punkte}/10 Punkte` : ' Der Check'}`;
+  const voll = produktName(marke, name) + ende;
+  if (voll.length <= 60) return voll;
+  const kurz = produktName(marke, name.replace(/\s*\([^)]*\)\s*/g, ' ').trim()) + ende;
+  return kurz;
+}

@@ -67,6 +67,7 @@ Gilt für alle Texte, auch künftige:
 - `beschreibung` nennt die Produktart und das Fazit, z. B. „Nackenkissen dormiente ERGOPILLO MED im Check: …“. Höchstens 160 Zeichen.
 - Lexikon: `beschreibung` beginnt mit einer Definition („Greenwashing heißt: …“). Ratgeber-Titel sind echte Suchfragen.
 - Die Antwort zuerst, dann die Begründung. Kurze, klare Sätze, die man einzeln zitieren kann, mit Zahl und Quelle.
+- Titel höchstens etwa 60 Zeichen, sonst kürzt Google sie (Florian, 2026-12-19): Der Seitenname „| Umweltbewusster Alltag“ wird nur angehängt, wenn er noch passt (`Base.astro`). Suchfrage oder Produktart und Fazit gehören an den Anfang.
 - Technisch erledigt die Seite den Rest: strukturierte Daten (JSON-LD, `src/data/seo.ts`), Kasten „Kurz gesagt“ auf jeder Kategorieseite und `/llms.txt` entstehen automatisch beim Build.
 
 ## Regeln für Produktseiten

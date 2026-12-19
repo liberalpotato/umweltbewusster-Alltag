@@ -5,7 +5,7 @@ import StatusChip from '../../../components/StatusChip.astro';
 import SeitenKopf from '../../../components/SeitenKopf.astro';
 import { alltagsBereiche, kriterienFuer } from '../../../data/alltag';
 import { sichtbareProdukte } from '../../../data/inhalte';
-import { brotkrumen as ldBrotkrumen, url } from '../../../data/seo';
+import { brotkrumen as ldBrotkrumen, produktName, url } from '../../../data/seo';
 
 export async function getStaticPaths() {
   const produkte = await sichtbareProdukte();
@@ -44,7 +44,7 @@ const daten = [
     '@type': 'ItemList',
     name: titel,
     numberOfItems: produkte.length,
-    itemListElement: produkte.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: `${p.data.marke} ${p.data.name}`, url: url(`/produkte/${p.id}/`) })),
+    itemListElement: produkte.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: produktName(p.data.marke, p.data.name), url: url(`/produkte/${p.id}/`) })),
   },
   ldBrotkrumen([{ name: 'Alltagsgegenstände', href: '/alltag/' }, { name: bereich.name, href: `/alltag/${bereich.slug}/` }, { name: unterkategorie.name }]),
 ];

@@ -17,7 +17,10 @@ interface Props {
 }
 
 const { titel, beschreibung, weit = false, lesefortschritt = false, daten = [], ogTyp = 'website' } = Astro.props;
-const seitenTitel = titel === 'Umweltbewusster Alltag' ? titel : `${titel} | Umweltbewusster Alltag`;
+// Google kürzt Titel bei etwa 60 Zeichen. Den Seitennamen hängen wir nur an, wenn er noch passt,
+// damit die Suchfrage und das Fazit im Titel nicht abgeschnitten werden.
+const MARKE = ' | Umweltbewusster Alltag';
+const seitenTitel = titel === 'Umweltbewusster Alltag' || (titel + MARKE).length > 62 ? titel : titel + MARKE;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const pfad = Astro.url.pathname;
 const jsonLd = [
