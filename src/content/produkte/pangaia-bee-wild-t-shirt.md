@@ -18,8 +18,8 @@ kriterien:
     status: teilweise
     text: "Pangaia veröffentlicht Impact Reports mit Ökobilanzen (laut Report 2022 für 96 % der Produkte) und dem Firmen-Fußabdruck. Für dieses Shirt habe ich keine einzelne Ökobilanz, keine Herkunft der Baumwolle und kein Herstellungsland gefunden."
   haltbarkeit:
-    status: teilweise
-    text: "Ich trage das Shirt seit Juni 2025 und bin zufrieden. Der Schnitt ist kein moderner, aber es hat bisher gehalten. Eine Garantie gibt es laut meinen Quellen nicht. Eine längere Waschreihe habe ich noch nicht ausgewertet."
+    status: gut
+    text: "Ich trage das Shirt seit Juni 2025 und bin zufrieden. Das Waschen ging ganz normal, wie bei jedem anderen Baumwoll-Shirt. Der Schnitt ist kein moderner, aber es hat bisher gehalten. Eine Garantie habe ich bei Pangaia nicht gefunden."
   klima:
     status: fehlt
     text: "Pangaia ist nicht CO₂-negativ. Der Firmen-Fußabdruck lag 2022 bei 10.779 t CO₂e, 2023 laut Pangaia 40 % unter dem Wert von 2021 (Herstellerangabe). Eine Zahl pro Shirt nennt Pangaia nicht. Wasser: Pangaia schreibt selbst, man sei beim Wasser noch „early“, eine Reduktionszahl gibt es nicht."
@@ -49,7 +49,7 @@ punkte: 6
 foto: /produkte/pangaia-bee-wild-t-shirt.webp
 fotoAlt: "Mein cremefarbenes Pangaia Bee:Wild T-Shirt mit einem Schwarm fotorealistischer Bienen über Brust und Schulter"
 stand: 2026-12-19
-entwurf: true
+entwurf: false
 quellen:
   - titel: "Mein Bestellbeleg (10.06.2025)"
     url: https://pangaia.com/products/mens-world-bee-day-t-shirt-undyed
