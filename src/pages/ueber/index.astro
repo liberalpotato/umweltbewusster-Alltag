@@ -77,39 +77,8 @@ import Icon from '../../components/Icon.astro';
   <p>Du hast ein Produkt im Alltag getestet? Deine Erfahrung hilft anderen, zum Beispiel wenn eine Naht gerissen ist oder der Hersteller eine Reparatur abgelehnt hat. Auch kleine Erfahrungen zählen.</p>
   <p><a class="knopf knopf-hell" href="/erfahrung-teilen/">Erfahrung teilen <Icon name="pfeil" size={18} /></a></p>
 
-  <h3 id="produkt-vorschlagen">Produkt vorschlagen</h3>
-  <p>Du kennst ein Produkt oder ein Unternehmen, das ich mir genauer ansehen soll? Schreib es mir hier. Du musst keine Kontaktdaten angeben.</p>
-  <form
-    class="formular"
-    name="produktvorschlag"
-    method="POST"
-    action="/ueber/danke/"
-    data-netlify="true"
-    netlify-honeypot="hinweis-feld"
-  >
-    <input type="hidden" name="form-name" value="produktvorschlag" />
-    <p class="falle" aria-hidden="true">
-      <label>Bitte leer lassen: <input name="hinweis-feld" tabindex="-1" autocomplete="off" /></label>
-    </p>
-    <fieldset>
-    <legend>Dein Vorschlag</legend>
-    <div class="feld-reihe">
-      <label class="feld">
-        <span>Produkt <em class="stern" aria-hidden="true">*</em></span>
-        <input name="produkt" required maxlength="150" placeholder="z. B. Regenjacke, Zahnbürste" />
-      </label>
-      <label class="feld">
-        <span>Marke oder Hersteller</span>
-        <input name="marke" maxlength="100" placeholder="z. B. Vaude" />
-      </label>
-    </div>
-    <label class="feld">
-      <span>Warum soll ich es mir ansehen?</span>
-      <textarea name="grund" rows="4" maxlength="2000" placeholder="Zum Beispiel: wirbt mit Kreislauf, klingt zu gut, um wahr zu sein"></textarea>
-    </label>
-    </fieldset>
-    <p class="feld-hilfe">Mehr dazu in der <a href="/datenschutz/#produktvorschlaege">Datenschutzerklärung</a>.</p>
-    <button class="knopf knopf-hell" type="submit">Vorschlag abschicken <Icon name="pfeil" size={18} /></button>
-  </form>
+  <h3 id="produkt-vorschlagen">Produkt prüfen lassen</h3>
+  <p>Du hast ein Produkt mit grünen Siegeln und Versprechen und willst wissen, ob es wirklich nachhaltig ist? Schick mir Fotos und ein paar Worte, ich prüfe es.</p>
+  <p><a class="knopf knopf-hell" href="/produkt-pruefen/">Produkt prüfen lassen <Icon name="pfeil" size={18} /></a></p>
   </div>
 </Base>

@@ -25,6 +25,12 @@ Besucher schicken über `/erfahrung-teilen/` (Netlify Forms, Formular `erfahrung
 4. Datei nach `src/content/erfahrungen/_vorlage.md` anlegen. Kontaktdaten (E-Mail/Handy) nie ins Repo schreiben. `zusage: true` und `entwurf: false` erst, wenn Florian die Zustimmung der Person bestätigt.
 5. Berichte gesammelt als einen PR veröffentlichen (Netlify-Credits sparen). Gibt es eine passende Produktseite, `produktSeite` setzen. Leserberichte vergeben keine Punkte.
 
+## Produkte per Foto und Prüf-Formular (Florian, 2026-12-19)
+
+Florian schickt Claude Fotos von Alltagsgegenständen (z. B. Kosmetik im Bad mit Siegeln), optional mit Text. Daraus entsteht ein normales Produkt in der passenden Kategorie (`src/content/produkte/`, Regeln für Produktseiten), kein neuer Ratgeber und keine eigene Seite. Siegel und Werbeaussagen einzeln prüfen, Quellen wirklich öffnen. Fehlt eine passende Unterkategorie in `src/data/alltag.ts`, diese vorschlagen.
+
+Besucher können über `/produkt-pruefen/` (Netlify Forms, Formular `produktpruefung`) Fotos und Beschreibung schicken. Florian gibt die Einsendung an Claude weiter. Das Häkchen `foto-nutzung` ist freiwillig: Nur mit Häkchen dürfen die Fotos freigestellt (`werkzeuge/freistellen.py`, ohne Personen) auf der Seite erscheinen, sonst nur zur Prüfung nutzen. Kontaktdaten nie ins Repo.
+
 ## Bevor ein Text entsteht
 
 Vor jedem Text, der veröffentlicht werden soll, Florian fragen, was ihm bei genau diesem Thema wichtig ist. Erst danach schreiben.
