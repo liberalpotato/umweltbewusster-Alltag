@@ -46,6 +46,8 @@ minuspunkte:
   - "Sechs- bis zehnmal so teuer wie bei großen Modeketten"
   - "Keine Zahlen pro Shirt zu CO₂ und Wasser"
 punkte: 6
+foto: /produkte/pangaia-bee-wild-t-shirt.webp
+fotoAlt: "Mein cremefarbenes Pangaia Bee:Wild T-Shirt mit einem Schwarm fotorealistischer Bienen über Brust und Schulter"
 stand: 2026-12-19
 entwurf: true
 quellen:
