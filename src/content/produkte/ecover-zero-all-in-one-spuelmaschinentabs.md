@@ -10,7 +10,7 @@ preis: "6,95 € für 24 Tabs, 0,29 € pro Tab (dm, Dezember 2026)"
 shop:
   name: "dm.de"
   url: https://www.dm.de/p/d/3084496/ecover-spuelmaschinen-tabs-all-in-one-zero
-punkte: 3
+punkte: 6
 foto: /produkte/ecover-zero-spuelmaschinentabs.webp
 fotoAlt: "Ecover Zero All-in-One Spülmaschinentabs: Schachtel mit 24 Tabs, ein Tab liegt obenauf"
 bilder:
