@@ -161,6 +161,48 @@ export const alltagsBereiche: AlltagsBereich[] = [
       },
       { slug: 'accessoires', name: 'Accessoires' },
       {
+        slug: 'muetzen',
+        name: 'Mützen',
+        wunsch: {
+          text: 'Eine Mütze soll warm halten, lange nutzbar sein und am Ende in einen Kreislauf zurückkehren. Der Hersteller erklärt offen, welche Fasern drin sind und wie sie zurückkommen.',
+          schritte: [
+            'Die Mütze besteht aus einer Faser, die sich in der Natur abbaut (zum Beispiel Bio-Baumwolle oder Wolle ohne Tierleid), oder aus Material, das der Hersteller zu neuer Mütze machen kann.',
+            'Keine Mischung aus Natur- und Kunstfaser, die sich nicht mehr trennen lässt.',
+            'Der Hersteller nimmt die alte Mütze zurück und sagt genau, was daraus wird: Kompost oder neues Garn.',
+            'Kunstfaser-Mützen verlieren beim Waschen Mikroplastik. Dafür gibt es bisher keine Lösung, der Hersteller muss erklären, wie er das verhindert.',
+            'Der Hersteller macht offen, welche Kosten die Mütze der Allgemeinheit aufbürdet: CO₂, Wasserverbrauch, Giftstoffe aus dem Färben und Mikroplastik aus Kunstfasern. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+      {
+        slug: 'kappen',
+        name: 'Kappen',
+        wunsch: {
+          text: 'Eine Kappe besteht aus vielen kleinen Teilen: Stoff, Schirm, Verschluss, Garn. Jedes Teil gehört am Ende in einen biologischen oder einen technischen Kreislauf. Der Hersteller erklärt offen, wie das funktioniert.',
+          schritte: [
+            'Stoff aus Bio-Baumwolle oder Wolle für den biologischen Kreislauf, Schirmeinlage und Verschluss so gewählt, dass sie sich abtrennen lassen.',
+            'Der Schirm ist nicht mit dem Stoff verklebt, sondern lässt sich vom Hersteller trennen.',
+            'Der Hersteller nimmt die alte Kappe zurück, trennt die Teile und führt sie in den passenden Kreislauf.',
+            'Wer die Kappe nicht mehr mag, kann sie zurückgeben, der Hersteller verkauft sie weiter oder arbeitet sie auf.',
+            'Der Hersteller macht offen, welche Kosten die Kappe der Allgemeinheit aufbürdet: CO₂, Wasserverbrauch (vor allem Baumwolle), Giftstoffe aus Färben und Beschichten und Mikroplastik aus Kunstfasern. Am besten trägt er diese Kosten selbst. „Bäume pflanzen“ ersetzt diesen Schritt nicht.',
+          ],
+        },
+      },
+      {
+        slug: 'handschuhe',
+        name: 'Handschuhe',
+        wunsch: {
+          text: 'Handschuhe nutzen sich an den Fingerspitzen und Handflächen schnell ab und sind oft aus mehreren Materialien gebaut. Gute Handschuhe sind so gestaltet, dass der Hersteller sie repariert und am Ende jedes Teil in einen Kreislauf zurückführt.',
+          schritte: [
+            'Der Handschuh ist aus einem Material oder aus Materialien, die sich trennen lassen, kein verklebter Mix aus Wolle, Acryl und Polyester.',
+            'Verschleißstellen wie Fingerspitzen und Handfläche sind reparierbar oder austauschbar, der Hersteller bietet das an.',
+            'Technischer Kreislauf: Der Handschuh bleibt Eigentum des Herstellers oder kommt zurück und wird zu neuem Garn. Biologischer Kreislauf: Der Hersteller sagt genau, wie er kompostiert wird.',
+            'Leder nur mit Florians fünf Bedingungen: chromfrei gegerbt, ohne Kunststoffbeschichtung, Abbautest, Rücknahme, tauschbare Teile.',
+            'Der Hersteller macht offen, welche Kosten der Handschuh der Allgemeinheit aufbürdet: CO₂, Wasserverbrauch, Giftstoffe aus Gerben, Färben und Imprägnieren und Mikroplastik aus Kunstfasern. Am besten trägt er diese Kosten selbst.',
+          ],
+        },
+      },
+      {
         slug: 'taschen',
         name: 'Taschen',
         wunsch: {
