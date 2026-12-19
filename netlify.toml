@@ -1,6 +1,9 @@
 [build]
   command = "npm run build"
   publish = "dist"
+  # Kein Build (und damit kein Production-Deploy, der Credits kostet), wenn sich nur Dateien ändern,
+  # die nicht auf der Seite landen (CLAUDE.md, README, werkzeuge/). Exit 0 = überspringen.
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- src public astro.config.mjs package.json package-lock.json netlify.toml .nvmrc"
 
 [build.environment]
   NODE_VERSION = "22"
