@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import BereichKachel from '../components/BereichKachel.astro';
+import Suche from '../components/Suche.astro';
 import BeitragKarte from '../components/BeitragKarte.astro';
 import { alltagsBereiche } from '../data/alltag';
 import { veroeffentlichteRatgeber, sichtbareProdukte } from '../data/inhalte';
@@ -44,6 +45,8 @@ const schritte = [
       </ol>
     </aside>
   </section>
+
+  <Suche />
 
   {aufmacher && (
     <>

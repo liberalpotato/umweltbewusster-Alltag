@@ -1,0 +1,161 @@
+---
+/**
+ * Suche auf der Startseite. Lädt den Index (/suche-index.json) erst, wenn man das Feld benutzt.
+ * Läuft komplett im Browser: kein Dienst, keine Netlify-Function.
+ */
+---
+
+<section class="suche" aria-labelledby="suche-titel" data-suche>
+  <h2 id="suche-titel" class="suche-titel">Was suchst du?</h2>
+  <form class="suche-form" role="search" onsubmit="return false">
+    <label class="sr-nur" for="suche-feld">Produkt, Marke, Kategorie oder Ratgeber suchen</label>
+    <input id="suche-feld" type="search" name="q" placeholder="z. B. Zahnbürste, Snocks, Waschmaschine" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-controls="suche-treffer" />
+  </form>
+  <p class="suche-status" id="suche-status" role="status" aria-live="polite"></p>
+  <ul class="suche-treffer" id="suche-treffer"></ul>
+  <noscript><p class="suche-status">Die Suche braucht JavaScript. Ohne geht es über die <a href="/alltag/">Alltagsgegenstände</a>.</p></noscript>
+</section>
+
+<script>
+  type Eintrag = { t: string; n: string; s: string; u: string; p?: number | null; k: string };
+  type Doc = Eintrag & { nt: string[]; kt: string[] };
+
+  const wurzel = document.querySelector<HTMLElement>('[data-suche]')!;
+  const feld = wurzel.querySelector<HTMLInputElement>('input')!;
+  const liste = wurzel.querySelector<HTMLUListElement>('.suche-treffer')!;
+  const status = wurzel.querySelector<HTMLElement>('.suche-status')!;
+  const arten: Record<string, string> = { produkt: 'Produkt', kategorie: 'Kategorie', bereich: 'Bereich', ratgeber: 'Ratgeber', lexikon: 'Lexikon' };
+  const reihenfolge: Record<string, number> = { kategorie: 0, bereich: 0, produkt: 1, ratgeber: 2, lexikon: 3 };
+
+  /** Kleinbuchstaben, ohne Akzente; ä/ö/ü/ß und ae/oe/ue/ss werden gleich behandelt. */
+  function norm(s: string): string {
+    return s
+      .toLowerCase()
+      .replace(/ß/g, 'ss')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/ae/g, 'a')
+      .replace(/oe/g, 'o')
+      .replace(/ue/g, 'u');
+  }
+  const tokens = (s: string) => norm(s).split(/[^a-z0-9]+/).filter(Boolean);
+
+  function abstand(a: string, b: string, max: number): number {
+    if (Math.abs(a.length - b.length) > max) return max + 1;
+    let vor = Array.from({ length: b.length + 1 }, (_, i) => i);
+    for (let i = 1; i <= a.length; i++) {
+      const aktuell = [i];
+      let min = i;
+      for (let j = 1; j <= b.length; j++) {
+        aktuell[j] = Math.min(vor[j] + 1, aktuell[j - 1] + 1, vor[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        min = Math.min(min, aktuell[j]);
+      }
+      if (min > max) return max + 1;
+      vor = aktuell;
+    }
+    return vor[b.length];
+  }
+
+  /** Wie gut passt ein Suchwort zu den Wörtern eines Textes? 0 = gar nicht. */
+  function wortPunkte(q: string, woerter: string[]): number {
+    let beste = 0;
+    const toleranz = q.length >= 8 ? 2 : q.length >= 4 ? 1 : 0;
+    for (const w of woerter) {
+      let p = 0;
+      if (w === q) p = 10;
+      else if (w.startsWith(q)) p = 8;
+      else if (q.length >= 3 && w.includes(q)) p = 5;
+      else if (toleranz) {
+        const d = Math.min(abstand(q, w.slice(0, q.length), toleranz), abstand(q, w, toleranz));
+        if (d <= toleranz) p = 4 - d;
+      }
+      if (p > beste) beste = p;
+    }
+    return beste;
+  }
+
+  let docs: Doc[] | null = null;
+  let laedt: Promise<void> | null = null;
+  function laden(): Promise<void> {
+    if (docs) return Promise.resolve();
+    laedt ??= fetch('/suche-index.json')
+      .then((r) => r.json())
+      .then((daten: Eintrag[]) => {
+        docs = daten.map((d) => ({ ...d, nt: tokens(`${d.n} ${d.s}`), kt: tokens(d.k) }));
+      })
+      .catch(() => {
+        laedt = null;
+        status.textContent = 'Die Suche konnte nicht geladen werden. Bitte Seite neu laden.';
+      });
+    return laedt;
+  }
+
+  function suche(eingabe: string): Doc[] {
+    const q = tokens(eingabe);
+    if (!docs || !q.length) return [];
+    const treffer: { d: Doc; wert: number }[] = [];
+    for (const d of docs) {
+      let wert = 0;
+      let alle = true;
+      for (const w of q) {
+        const imTitel = wortPunkte(w, d.nt);
+        const imText = imTitel ? 0 : Math.floor(wortPunkte(w, d.kt) / 3);
+        if (!imTitel && !imText) { alle = false; break; }
+        wert += imTitel * 2 + imText;
+      }
+      if (alle) treffer.push({ d, wert: wert - (reihenfolge[d.t] ?? 3) * 3 + (d.p ?? 0) * 0.05 });
+    }
+    return treffer.sort((a, b) => b.wert - a.wert).slice(0, 12).map((x) => x.d);
+  }
+
+  function zeichne(treffer: Doc[], eingabe: string) {
+    liste.replaceChildren(
+      ...treffer.map((d) => {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = d.u;
+        a.className = `suche-treffer-link art-${d.t}`;
+        const art = document.createElement('span');
+        art.className = 'suche-art';
+        art.textContent = arten[d.t] ?? '';
+        const text = document.createElement('span');
+        text.className = 'suche-text';
+        const n = document.createElement('strong');
+        n.textContent = d.n;
+        const s = document.createElement('small');
+        s.textContent = d.s;
+        text.append(n, s);
+        a.append(art, text);
+        if (d.t === 'produkt') {
+          const p = document.createElement('span');
+          p.className = 'suche-punkte';
+          p.textContent = d.p == null ? 'Bewertung folgt' : `${d.p.toLocaleString('de-DE')} / 10`;
+          if (d.p != null) p.setAttribute('aria-label', `${d.p.toLocaleString('de-DE')} von 10 Punkten`);
+          a.append(p);
+        }
+        li.append(a);
+        return li;
+      }),
+    );
+    const q = eingabe.trim();
+    status.textContent = !q ? '' : treffer.length ? `${treffer.length} Treffer` : `Nichts gefunden für „${q}“. Versuch es mit einem Oberbegriff, z. B. „Schuhe“.`;
+  }
+
+  async function los() {
+    const eingabe = feld.value;
+    if (!eingabe.trim()) { zeichne([], ''); return; }
+    await laden();
+    if (eingabe === feld.value) zeichne(suche(eingabe), eingabe);
+  }
+
+  feld.addEventListener('focus', () => void laden(), { once: true });
+  feld.addEventListener('input', () => void los());
+  wurzel.addEventListener('keydown', (e) => {
+    const links = Array.from(liste.querySelectorAll<HTMLAnchorElement>('a'));
+    if (!links.length) return;
+    const i = links.indexOf(document.activeElement as HTMLAnchorElement);
+    if (e.key === 'ArrowDown') { e.preventDefault(); links[Math.min(i + 1, links.length - 1)].focus(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); (i <= 0 ? feld : links[i - 1]).focus(); }
+    else if (e.key === 'Enter' && document.activeElement === feld) links[0].click();
+  });
+</script>
