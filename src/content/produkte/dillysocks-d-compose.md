@@ -47,6 +47,8 @@ minuspunkte:
   - "Zum Normalpreis etwas mehr als doppelt so teuer wie bei großen Modeketten"
   - "Die Socke selbst ist nicht C2C-zertifiziert, nur Materialien"
 punkte: 6
+foto: /produkte/dillysocks-d-compose.webp
+fotoAlt: "DillySocks D-Compose Socken in Schwarz, 2er-Pack, mit Papp-Anhänger und Banderole „Biodegradable“"
 entwurf: false
 stand: 2026-11-15
 quellen:
