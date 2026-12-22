@@ -1,8 +1,8 @@
 ---
 titel: "Ist Pandoo wirklich nachhaltig? Bambus-Produkte im Check"
-beschreibung: "Pandoo im Check: Bambusart und Anbauland sind nicht belegt, „klimaneutral“ ist Ausgleich, Recyclingpapier schneidet besser ab. Was stimmt, was fehlt."
+beschreibung: "Pandoo im Check: Moso-Bambus aus China laut Hersteller, Region unklar, „klimaneutral“ ist Ausgleich, Recyclingpapier schneidet besser ab. Was fehlt."
 bereich: bad-koerperpflege
-fazit: "Pandoo ist nicht grundlos schlecht, aber auch nicht so nachhaltig, wie „Bambus“ klingt. Laut Hersteller wird das Papier in der Provinz Chongqing in China hergestellt. Bambusart und Anbauland nennt Pandoo nicht, die FSC-Angabe habe ich nicht in der FSC-Datenbank prüfen können. ÖKO-TEST bewertete die Inhaltsstoffe 2020 nur mit „ausreichend“. „Klimaneutral“ ist Ausgleich, keine Vermeidung. Besser als Bambus ist heute Recyclingpapier, am besten mit Blauem Engel. Auch das ist noch nicht die nachhaltigste Lösung, weil niemand den Verbleib und die externen Kosten übernimmt."
+fazit: "Pandoo ist nicht grundlos schlecht, aber auch nicht so nachhaltig, wie „Bambus“ klingt. Laut Hersteller wird das Papier in der Provinz Chongqing in China hergestellt. Auf Anfrage nennt Pandoo Moso-Bambus aus China, Region und Plantagen bleiben offen, die FSC-Nummer habe ich nicht in der FSC-Datenbank prüfen können. ÖKO-TEST bewertete die Inhaltsstoffe 2020 nur mit „ausreichend“. „Klimaneutral“ ist Ausgleich, keine Vermeidung. Besser als Bambus ist heute Recyclingpapier, am besten mit Blauem Engel. Auch das ist noch nicht die nachhaltigste Lösung, weil niemand den Verbleib und die externen Kosten übernimmt."
 stand: 2026-12-17
 titelbild: /bilder/ist-pandoo-nachhaltig.svg
 titelbildAlt: "Illustration: Eine Papierrolle vor grünen Bambusstängeln, daneben ein großes Fragezeichen"
@@ -28,7 +28,7 @@ quellen:
     hinweis: "Scorecard „Issue with Tissue“, Stand der Seite 15.09.2026: Recycling A, Bambus B, Frischfaser D/F; US-Organisation"
   - titel: "pandoo: Bambus Toilettenpapier 3-lagig (Herstellerseite)"
     url: https://gopandoo.de/products/bambus-toilettenpapier
-    hinweis: "Herstellerangaben: 100 % Bambus, ungebleicht, FSC 100 % (C148195), hergestellt in der Provinz Chongqing, China, Verpackung aus Bambuspapier; keine Bambusart, kein Anbauland"
+    hinweis: "Herstellerangaben: 100 % Bambus, ungebleicht, FSC 100 % (C148195), hergestellt in der Provinz Chongqing, China, Verpackung aus Bambuspapier; keine Bambusart auf der Seite"
   - titel: "pandoo: Bambus Taschentücher 3-lagig (Herstellerseite)"
     url: https://gopandoo.de/products/bambus-taschentuecher
     hinweis: "Herstellerangaben: 100 % Bambusfasern, FSC 100 % (C148195), Herstellungsort Provinz Chongqing, China, Karton"
@@ -44,6 +44,9 @@ quellen:
   - titel: "B2B-Hygiene: Marke pandoo"
     url: https://b2b-hygiene.com/marke/pandoo/
     hinweis: "Händlerportal: nennt FSC, BSCI, TÜV Rheinland und ClimatePartner seit 2019, kein Anbauland"
+  - titel: "pandoo: Antwort auf eine Kundenanfrage per E-Mail (21.12.2026)"
+    url: https://gopandoo.de
+    hinweis: "Herstellerangabe per Mail: Moso-Bambus (Phyllostachys edulis) aus China, Toilettenpapier und Taschentücher zu 100 % aus FSC-zertifiziertem Bambus; keine Region, keine Plantagen; Mail ist nicht öffentlich einsehbar"
   - titel: "lifeverde: pandoo, Wir über uns"
     url: https://www.lifeverde.de/gruene-unternehmen/nachhaltig-wohnen-und-leben/pandoo
     hinweis: "Firmenangaben über Dritte: FSC und ClimatePartner, keine Zahlen, kein Anbauland"
@@ -66,11 +69,11 @@ Pandoo verkauft Alltagsprodukte aus Bambus, zum Beispiel Toilettenpapier, Tasche
 
 ## Woher kommt der Bambus von Pandoo?
 
-Pandoo nennt China, aber kein Anbauland im Detail und keine Bambusart. Das habe ich geprüft:
+Pandoo nennt auf Anfrage Moso-Bambus aus China, aber keine Region und keine Plantagen. Das habe ich geprüft:
 
 - **Herstellung:** Auf den Produktseiten von Toilettenpapier und Taschentüchern steht „Chongqing Provinz, China“ als Herstellungsort (Herstellerangabe).
 - **Bambus:** Im Pandoo-Blog heißt es, der Bambus für die Hygienepapiere stamme „aus China“ und werde dort zu Zellstoff und Papier verarbeitet (Herstellerangabe). Provinz, Plantage und Lieferant nennt Pandoo nicht.
-- **Art:** Keine Bambusart auf den Produktseiten. Der Blog nennt Moso-Bambus nur als allgemeines Beispiel, ohne Bezug zu den Produkten. Ich schreibe deshalb nicht, dass Pandoo Moso verwendet.
+- **Art:** Auf den Produktseiten steht keine Bambusart. Auf eine Kundenanfrage antwortete Pandoo am 21.12.2026 per Mail: Für Toilettenpapier und Taschentücher verwende man Moso-Bambus (Phyllostachys edulis), der Bambus stamme aus China, beides zu 100 % aus FSC-zertifiziertem Bambus (Herstellerangabe, die Mail ist nicht öffentlich). Region und Plantagen nannte Pandoo nicht.
 - **Firma:** pandoo GmbH, Sitz laut Handelsregister in Reichenau, Zweck „Handel mit Naturprodukten aus Bambus“ (HRB 716634, Amtsgericht Freiburg).
 
 Unabhängig bestätigt ÖKO-TEST: Zellstoff und Herstellung kamen 2020 aus China. Das ist ein Test von 2020.
@@ -79,8 +82,8 @@ Unabhängig bestätigt ÖKO-TEST: Zellstoff und Herstellung kamen 2020 aus China
 <p class="grafik-titel">Pandoo: Versprechen und Beleg</p>
 <ol class="stufen">
 <li><span>Herstellung in China, Provinz Chongqing<small>Herstellerangabe</small></span></li>
-<li><span>Bambusart und Anbauland<small>nicht angegeben</small></span></li>
-<li><span>100 % Bambus<small>Herstellerangabe, nie unabhängig geprüft</small></span></li>
+<li><span>Moso-Bambus aus China<small>Herstellerangabe per Mail, keine Region</small></span></li>
+<li><span>100 % FSC-zertifizierter Bambus<small>Herstellerangabe, nie unabhängig geprüft</small></span></li>
 <li><span>FSC 100 % (C148195)<small>Herstellerangabe, Lizenz nicht in der FSC-Datenbank geprüft</small></span></li>
 <li><span>„Klimaneutral“<small>Ausgleich über ClimatePartner</small></span></li>
 </ol>
@@ -141,7 +144,7 @@ Auch die Regalauswahl ist eng. Nach UBA ist der Altpapieranteil in der Hygienepa
 
 ## Was fehlt zur nachhaltigsten Lösung?
 
-Pandoo und Recyclingpapier haben dasselbe Problem: Ich habe keinen Hersteller gefunden, der offenlegt, welche Kosten das Produkt der Allgemeinheit aufbürdet, und sie selbst trägt. Bei Pandoo fehlen vier Belege: Bambusart, Anbauland und Plantage, ein Fußabdruck von Anbau bis Transport und eine unabhängige Prüfung, wie viel Bambus wirklich im Papier steckt. Bei Recycling fehlt ein Konzept, das über den Einmalgebrauch hinausgeht.
+Pandoo und Recyclingpapier haben dasselbe Problem: Ich habe keinen Hersteller gefunden, der offenlegt, welche Kosten das Produkt der Allgemeinheit aufbürdet, und sie selbst trägt. Bei Pandoo fehlen drei Belege: Region und Plantagen, ein Fußabdruck von Anbau bis Transport und eine unabhängige Prüfung, wie viel Bambus wirklich im Papier steckt. Bei Recycling fehlt ein Konzept, das über den Einmalgebrauch hinausgeht.
 
 ## Typische Irrtümer
 
