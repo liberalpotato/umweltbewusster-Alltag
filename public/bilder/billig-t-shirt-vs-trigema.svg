@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360">
+<circle cx="200" cy="175" r="140" fill="#ffd23f"/>
+<circle cx="56" cy="64" r="18" fill="#c8235f"/>
+<circle cx="350" cy="308" r="22" fill="#3ccf91"/>
+<g transform="rotate(-8 130 190)">
+<path d="M90 90 C100 104 142 104 152 90 L196 108 L214 150 L184 163 L174 144 L174 262 L68 262 L68 144 L58 163 L28 150 L46 108 Z" fill="#fff8ec" stroke="#2a1a14" stroke-width="5" stroke-linejoin="round"/>
+<path d="M90 90 C100 110 142 110 152 90" fill="none" stroke="#2a1a14" stroke-width="4"/>
+<rect x="76" y="168" width="90" height="40" rx="8" fill="#c8235f" stroke="#2a1a14" stroke-width="4"/>
+<text x="121" y="196" font-size="26" font-weight="800" text-anchor="middle" fill="#fff8ec" font-family="sans-serif">3 €</text>
+</g>
+<g transform="rotate(7 285 190)">
+<path d="M245 90 C255 104 297 104 307 90 L351 108 L369 150 L339 163 L329 144 L329 262 L223 262 L223 144 L213 163 L183 150 L201 108 Z" fill="#fff8ec" stroke="#2a1a14" stroke-width="5" stroke-linejoin="round" transform="translate(-14 10) scale(1)"/>
+<path d="M231 100 C241 120 283 120 293 100" fill="none" stroke="#2a1a14" stroke-width="4"/>
+<rect x="222" y="178" width="90" height="40" rx="8" fill="#3ccf91" stroke="#2a1a14" stroke-width="4"/>
+<text x="267" y="206" font-size="26" font-weight="800" text-anchor="middle" fill="#2a1a14" font-family="sans-serif">36 €</text>
+</g>
+</svg>
